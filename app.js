@@ -34,7 +34,26 @@
         s.events.length + " scheduled events. Overnight maintenance 11:30 PM–3:00 AM.";
     }
     var table = document.getElementById("schedule-table");
-    if (table) {
+    if (table && s.guide) {
+      // One listing per program at block start; movies listed once,
+      // continuous across blocks (no bumper interrupt, no segment repeats).
+      var early = s.blocks.filter(function (b) { return b.start_min < 900; })
+        .map(function (b) {
+          return "<tr><td>" + b.start_label + "</td><td><strong>" +
+            esc(b.headline) + "</strong></td><td></td></tr>";
+        }).join("");
+      var rows = early + s.guide.map(function (g) {
+        var isNow = !state.offAir && state.event &&
+                    state.event.title === g.title;
+        return "<tr" + (isNow ? ' class="now"' : "") + "><td>" +
+          g.start_label + "</td><td><strong>" + esc(g.title) +
+          "</strong></td><td>" + esc(g.rating || "") + "</td></tr>";
+      }).join("");
+      table.innerHTML = "<table><tr><th>Time (ET)</th><th>Programming</th>" +
+        "<th>Rating</th></tr>" + rows +
+        '<tr><td>11:30 pm</td><td><strong>Off Air</strong><br>Overnight ' +
+        "maintenance until 3:00 AM sign-on.</td><td></td></tr></table>";
+    } else if (table) {
       var rows = s.blocks.map(function (b) {
         var progs = b.events.filter(function (e) {
           return e.type === "program" || e.type === "weather" || e.type === "ceremony";

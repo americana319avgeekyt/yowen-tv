@@ -149,8 +149,16 @@
               (e.episode ? " · " + e.episode : "") +
               " · started " + e.start_label + " ET");
       setText("now-rating", e.rating || "");
-      setText("next-line", state.next ?
-        "Next: " + state.next.title + " at " + state.next.start_label + " ET" : "");
+      var nextProg = null;
+      if (schedule && state.index !== undefined) {
+        for (var j = state.index + 1; j < schedule.events.length; j++) {
+          var ne = schedule.events[j];
+          if (["program", "weather", "ceremony"].indexOf(ne.type) >= 0 &&
+              ne.title !== e.title) { nextProg = ne; break; }
+        }
+      }
+      setText("next-line", nextProg ?
+        "Next: " + nextProg.title + " at " + nextProg.start_label + " ET" : "");
     }
     // Weather slots: honest slate + link to the live desk(s), same
     // github.io origin family. No forecast content is invented here.
@@ -179,9 +187,9 @@
       for (var i = state.index + 1; i < schedule.events.length && upcoming.length < 8; i++) {
         var ev = schedule.events[i];
         if (["program", "weather", "ceremony"].indexOf(ev.type) < 0) continue;
-        var key = ev.title + "@" + ev.start_label;
-        if (seen[key]) continue;
-        seen[key] = 1; upcoming.push(ev);
+        if (upcoming.length && upcoming[upcoming.length - 1].title === ev.title) continue;
+        if (state.event && ev.title === state.event.title && !upcoming.length) continue;
+        upcoming.push(ev);
       }
       var rows = upcoming
         .map(function (e) {
