@@ -257,7 +257,21 @@
     log("master_control", cmd);
     if (!schedule) return;
     var state = C.eventAt(schedule, nowSec());
-    if (cmd === "play-bumper") {
+    if (cmd && cmd.indexOf("play-alert") === 0) {
+      holdMode = "alert";
+      var alertEvent = { event_id: "ALERT-NOW", type: "weather",
+        title: "YOwen TV Weather Alert \u2014 Winter Weather Advisory",
+        show: "Acadia Weather", episode: "NWS Caribou Winter Weather Advisory",
+        rating: "TV-G", asset: "media/weather-alert-bulletin.mp4",
+        duration: 150, asset_start_s: 0, loop: false,
+        note: "Not an official EAS activation. Source labelled." };
+      playEvent({ offAir: false, event: alertEvent, next: state.event,
+                  offset: 0, endsIn: 150, index: state.index },
+                "master-play-alert");
+      setText("air-badge", "\u25cf WEATHER ALERT");
+      setTimeout(function () { holdMode = null; sync("alert-done"); },
+                 150000 / simSpeed);
+    } else if (cmd === "play-bumper") {
       holdMode = "bumper";
       var block = schedule.blocks.filter(function (b) {
         return nowSec() >= b.start_min * 60 && nowSec() < b.start_min * 60 + 1800;
