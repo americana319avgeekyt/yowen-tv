@@ -1,5 +1,5 @@
 {
  "active": true,
- "command": "play-alert-20261223-1755",
- "note": "Re-air after iOS black-video fix (yuv420p re-encode) Dec 23 2026 5:55 PM ET. Plays once 150s then resumes. Clear active after airing."
+ "command": "play-alert-20261223-1806",
+ "note": "Re-air Winter Weather Advisory alert Dec 23 2026 6:06 PM ET after player poll/preload fix. Plays once 150s then resumes."
 }

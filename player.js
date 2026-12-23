@@ -101,14 +101,9 @@
       seekAndPlay();
     }
     // Preload the next asset so the transition has no stall.
-    if (state.next) {
-      var nxt = C.resolveAsset(state.next, null).asset;
-      if (preloadEl.dataset.src !== nxt) {
-        preloadEl.dataset.src = nxt;
-        preloadEl.src = nxt;
-        preloadEl.load();
-      }
-    }
+    /* Preload-next disabled Dec 23 2026: on iOS it competed with the
+       main video for bandwidth/decode and the picture went black
+       while audio kept playing. Transitions still watchdog-forced. */
     render(state);
     armWatchdog(state);
     heartbeat(state);
@@ -255,7 +250,7 @@
   /* Master Control commands (this device's player only). */
   function command(cmd) {
     log("master_control", cmd);
-    if (!schedule) return;
+    if (!schedule) return false;
     var state = C.eventAt(schedule, nowSec());
     if (cmd && cmd.indexOf("play-alert") === 0) {
       holdMode = "alert";
@@ -363,18 +358,20 @@
      an active override is the control action (deploy lag applies); clearing
      it resumes the playlist. Local Master Control tab is immediate. */
   var overrideCmd = null;
-  setInterval(function () {
+  function pollOverride() {
     fetch("override.json?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { return r.json(); })
       .then(function (o) {
         var cmd = o && o.active ? o.command : null;
         if (cmd !== overrideCmd) {
-          overrideCmd = cmd;
           log("override_file", cmd || "cleared -> resume playlist");
-          if (cmd) command(cmd); else { holdMode = null; sync("override-cleared"); }
+          if (cmd) { if (command(cmd) !== false) overrideCmd = cmd; }
+          else { overrideCmd = null; holdMode = null; sync("override-cleared"); }
         }
       }).catch(function () { /* no override file: normal schedule */ });
-  }, 15000);
+  }
+  pollOverride();
+  setInterval(pollOverride, 5000);
 
   fetch("schedule.json").then(function (r) { return r.json(); })
     .then(function (s) {
