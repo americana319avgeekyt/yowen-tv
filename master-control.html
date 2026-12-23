@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master Control · YOwen TV</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="test-broadcast" role="note">TEST BROADCAST — NOT OFFICIAL LAUNCH</div><header><a class="brand" href="index.html">YOwen <span>TV</span></a>
+<div class="slogan">Master Control · operator view · not in public navigation</div>
+<nav><a href="index.html">Home</a><a href="watch.html">Watch Live</a><a href="schedule.html">TV Schedule</a><a href="shows.html">Shows</a><a href="specials.html">Movies and Specials</a><a href="about.html">About YOwen TV</a><a href="contact.html">Contact</a></nav></header><main><p class="override-delay">⚠ Emergency override delay: players poll override.json every 15 seconds, plus GitHub Pages deploy lag. Override is NOT instant — allow at least 15 seconds after publishing before it takes effect on viewers.</p>
+<h1>YOwen TV Master Control</h1>
+<p class="note"><strong>Operator view — not part of the public site navigation.</strong>
+Honest scope of this same-origin model: these controls drive Watch Live players
+open in this browser on this device (BroadcastChannel + localStorage). They cannot
+reach other viewers' devices; every viewer otherwise follows the shared ET schedule.
+Emergency override for all viewers: publish an active <code>override.json</code> (emergency-slate / hold / play-bumper / resume) next to the site files; every player polls it every 15 s. Deploy lag applies — it is not instant, and clearing the override resumes the playlist. Program = what this device's player is actually airing (heartbeat). Preview = the
+next scheduled event; selecting it never changes output until a transition runs.</p>
+<div class="grid">
+<div class="card"><h3>PROGRAM (on air here)</h3><p id="mc-program">No player heartbeat yet — open Watch Live in another tab.</p></div>
+<div class="card"><h3>PREVIEW (next scheduled)</h3><p id="mc-preview">Loading schedule…</p></div>
+<div class="card"><h3>Stream / player health</h3><p id="mc-health">—</p></div>
+</div>
+<h2>Bumper &amp; broadcast control</h2>
+<div class="controls">
+<button data-cmd="start-broadcast">START BROADCAST</button>
+<button data-cmd="stop-broadcast">STOP BROADCAST</button>
+<button data-cmd="play-next">PLAY NEXT</button>
+<button data-cmd="play-bumper">PLAY BUMPER</button>
+<button data-cmd="hold">HOLD PROGRAM</button>
+<button data-cmd="resume">RESUME PLAYLIST</button>
+<button data-cmd="emergency-slate" class="danger">EMERGENCY SLATE</button>
+<button data-cmd="restart-player">RESTART PLAYER</button>
+</div>
+<p class="muted" id="mc-sent"></p>
+<h2>Playlist timeline (today)</h2><div id="mc-playlist"></div>
+<h2>Broadcast log (this device)</h2><pre class="log" id="mc-log">No log entries yet.</pre>
+</main>
+<footer>YOwen TV Master Control · Jarvis AI Broadcast Operations</footer>
+<script src="player-core.js"></script><script src="master.js"></script></body></html>

@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-24",
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "blocks": 41,
+  "bumpers": 41,
+  "events": 455,
+  "programs": 156
+ },
+ "rotation_titles": 25,
+ "rotation_by_show": {
+  "American A319 Avgeek": 13,
+  "Bangor, Maine": 4,
+  "Blue and Zara": 1,
+  "Hunting Masters": 3,
+  "Owen Games": 4
+ },
+ "unique_program_hours": 3.55,
+ "package_bytes": 294009886,
+ "package_mb": 294.0,
+ "pages_limit_mb": 1000,
+ "fits_pages": true,
+ "web_upload_limit_mb": 25,
+ "max_file_mb": 22.47,
+ "reencoded_for_web_upload": [
+  {
+   "file": "media/bangor-s2e3.mp4",
+   "before_mb": 57.0,
+   "after_mb": 18.4,
+   "duration_s": 930.0,
+   "duration_diff_s": 0.0,
+   "resolution": "854x480 (from 1280x720)",
+   "video_kbps_before": 358,
+   "video_kbps_after": 89,
+   "audio_kbps_before": 125,
+   "audio_kbps_after": 62
+  },
+  {
+   "file": "media/games-brookhaven-2.mp4",
+   "before_mb": 56.23,
+   "after_mb": 22.21,
+   "duration_s": 1673.958,
+   "duration_diff_s": 0.009,
+   "resolution": "270x360",
+   "video_kbps_before": 132,
+   "video_kbps_after": 36,
+   "audio_kbps_before": 127,
+   "audio_kbps_after": 64
+  },
+  {
+   "file": "media/games-mario-kart-8.mp4",
+   "before_mb": 54.28,
+   "after_mb": 22.47,
+   "duration_s": 1889.199,
+   "duration_diff_s": 0.0,
+   "resolution": "320x240",
+   "video_kbps_before": 93,
+   "video_kbps_after": 25,
+   "audio_kbps_before": 128,
+   "audio_kbps_after": 63
+  },
+  {
+   "file": "media/games-monopoly.mp4",
+   "before_mb": 33.27,
+   "after_mb": 20.91,
+   "duration_s": 1029.41,
+   "duration_diff_s": 0.0,
+   "resolution": "270x360",
+   "video_kbps_before": 122,
+   "video_kbps_after": 92,
+   "audio_kbps_before": 127,
+   "audio_kbps_after": 64
+  },
+  {
+   "file": "media/games-brookhaven-1.mp4",
+   "before_mb": 33.03,
+   "after_mb": 21.06,
+   "duration_s": 1190.719,
+   "duration_diff_s": 0.0,
+   "resolution": "352x288",
+   "video_kbps_before": 90,
+   "video_kbps_after": 71,
+   "audio_kbps_before": 127,
+   "audio_kbps_after": 64
+  }
+ ],
+ "reencode_verification": {
+  "codec": "H.264+AAC, faststart moov-before-mdat verified all five",
+  "complete_decode": "ffmpeg null-muxer decode exit 0, no errors, all five",
+  "av_sync": "stream start/duration offsets preserved (max A/V duration delta 0.042s; Bangor 0.041667s video start identical to original)",
+  "content_cut": "none; durations unchanged within 0.009s, schedule offsets valid",
+  "audio_priority": "audio held at 64 kbps target (from 128) in all five; video bitrate absorbed the size cut",
+  "originals_backup": "~/workspace/yowen-tv-2/media-originals/ (outside site package)"
+ },
+ "soft_launch_safeguards": {
+  "test_broadcast_notice": "TEST BROADCAST \u2014 NOT OFFICIAL LAUNCH banner on all 8 pages incl. Master Control; remove at public launch",
+  "confidential_audit": "only public contact YOwen@muse.ai; no personal addresses/phone numbers; no EXIF/location metadata in any of 90 media files (only brand/encoder tags); zero external URLs in site code",
+  "master_control_override_delay": "15-second override.json polling + Pages deploy lag displayed prominently on Master Control page"
+ },
+ "rollback_plan": {
+  "previous_verified_package": "pre-reencode originals retained in ~/workspace/yowen-tv-2/media-originals/; this package verified by test suite before publish; keep a dated copy of the last verified site/ tree before every publish/rotation",
+  "revert_unpublish": [
+   "1. Publish override.json emergency-slate immediately if viewers must not see current output (takes effect after 15s poll + deploy lag)",
+   "2. Revert the GitHub repo to the previous verified commit (or re-upload previous verified package) and wait for Pages deploy",
+   "3. If revert fails, disable GitHub Pages / delete the yowen-tv repo to unpublish entirely (site returns 404)",
+   "4. Verify fresh uncached page shows reverted version or 404 before declaring rollback complete"
+  ],
+  "fallback_slate": "media/fallback-slate.mp4 airs automatically on missing/corrupt/external/excluded asset; emergency slate via override.json for manual takeover",
+  "incident_rule": "on-air problem: Jarvis falls back alone, logs it, fixes in 11:30 PM-3 AM maintenance block, morning report; never wake Owen"
+ }
+}

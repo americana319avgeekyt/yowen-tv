@@ -1,0 +1,324 @@
+/* YOwen TV 2.0 Watch Live player.
+   Same-origin assets only, school-safe copy first/default, wall-clock join,
+   preload next, transition watchdog (program stops, bumper takes over, next
+   starts — even if 'ended' never fires), advancing-time verification,
+   fallback slate on failure. Master Control commands arrive via
+   BroadcastChannel/localStorage and drive THIS player only. */
+(function () {
+  "use strict";
+  var C = window.YOwenCore;
+  var video = document.getElementById("channel");
+  var preloadEl = document.getElementById("preload-next");
+  var params = new URLSearchParams(location.search);
+  var simBase = C.parseSim(params.get("sim"));      // preview/test clock (ET)
+  var simSpeed = parseFloat(params.get("speed") || "1");
+  var simStartReal = Date.now();
+  var schedule = null, current = null, watchdog = null, holdMode = null;
+  var lastTime = -1, lastAdvanceCheck = Date.now(), failures = 0;
+
+  function nowSec() {
+    if (simBase !== null) {
+      return (simBase + (Date.now() - simStartReal) / 1000 * simSpeed) % 86400;
+    }
+    return C.etSecondsOfDay(new Date());
+  }
+  function log(kind, detail) {
+    var entry = { t: new Date().toISOString(), et: C.fmtClock(nowSec()),
+                  kind: kind, detail: detail };
+    try {
+      var arr = JSON.parse(localStorage.getItem("yowen-tv-log") || "[]");
+      arr.push(entry); arr = arr.slice(-200);
+      localStorage.setItem("yowen-tv-log", JSON.stringify(arr));
+    } catch (e) { /* private mode: log stays in console */ }
+    if (window.console) console.log("[YOwen TV]", kind, detail);
+  }
+  function heartbeat(state) {
+    try {
+      localStorage.setItem("yowen-tv-heartbeat", JSON.stringify({
+        t: Date.now(), et: C.fmtClock(nowSec()), offAir: state.offAir,
+        event: state.event ? state.event.title : "OFF AIR",
+        type: state.event ? state.event.type : "off-air",
+        rating: state.event ? state.event.rating : null,
+        currentTime: Math.round(video.currentTime * 10) / 10,
+        paused: video.paused, hold: holdMode, failures: failures,
+        src: video.currentSrc.split("/").pop()
+      }));
+    } catch (e) {}
+  }
+
+  function setText(id, txt) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = txt;
+  }
+
+  function playEvent(state, reason) {
+    current = state;
+    var resolved = C.resolveAsset(state.event, null);
+    if (resolved.fallback) {
+      log("alert_fallback", resolved.reason + " for " +
+          (state.event ? state.event.title : "?") + " -> slate");
+      failures++;
+    }
+    log("command_received", (state.event ? state.event.event_id : "OFF-AIR") +
+        " via " + reason);
+    var target = resolved.asset;
+    var needSwap = !video.currentSrc.endsWith("/" + target) &&
+                   !video.currentSrc.endsWith(target);
+    function seekAndPlay() {
+      var off = C.assetOffset(state, video.duration);
+      if (Math.abs(video.currentTime - off) > 1.5) {
+        try { video.currentTime = off; } catch (e) {}
+      }
+      video.loop = !!(state.event && state.event.loop);
+      var p = video.play();
+      if (p && p.catch) p.catch(function () {
+        video.muted = true;               // browser autoplay policy
+        video.play().catch(function () {});
+        setText("player-note", "Playing muted (browser autoplay rule) — tap Sound on. " +
+          "One shared linear channel: you join at the same point as every viewer.");
+      });
+      log("output_switched", target + " @ " + Math.round(off) + "s");
+      lastTime = -1; lastAdvanceCheck = Date.now();
+    }
+    if (needSwap) {
+      video.src = target;
+      video.addEventListener("loadedmetadata", function h() {
+        video.removeEventListener("loadedmetadata", h);
+        log("asset_loaded", target);
+        seekAndPlay();
+      });
+      video.load();
+    } else {
+      seekAndPlay();
+    }
+    // Preload the next asset so the transition has no stall.
+    if (state.next) {
+      var nxt = C.resolveAsset(state.next, null).asset;
+      if (preloadEl.dataset.src !== nxt) {
+        preloadEl.dataset.src = nxt;
+        preloadEl.src = nxt;
+        preloadEl.load();
+      }
+    }
+    render(state);
+    armWatchdog(state);
+    heartbeat(state);
+  }
+
+  function armWatchdog(state) {
+    clearTimeout(watchdog);
+    if (holdMode || state.offAir || !state.event) {
+      // Still re-check the clock so 3 AM sign-on / 11:30 PM sign-off happen.
+      watchdog = setTimeout(function () { sync("clock-check"); }, 5000 / simSpeed);
+      return;
+    }
+    var ms = Math.max(250, state.endsIn * 1000 / simSpeed);
+    watchdog = setTimeout(function () {
+      log("watchdog_transition", state.event.event_id + " ended on schedule; " +
+          "forcing next event (program stops, bumper/next takes over)");
+      sync("watchdog");
+    }, ms);
+  }
+
+  function sync(reason) {
+    if (!schedule || holdMode) return;
+    var state = C.eventAt(schedule, nowSec());
+    var same = current && !state.offAir && !current.offAir &&
+               current.event && state.event &&
+               current.event.event_id === state.event.event_id;
+    if (same && reason === "clock-check") { armWatchdog(state); return; }
+    playEvent(state, reason);
+  }
+
+  function render(state) {
+    var badge = document.getElementById("air-badge");
+    badge.textContent = state.offAir ? "● OFF AIR" : "● ON AIR";
+    badge.className = "badge" + (state.offAir ? " off" : "");
+    setText("clock", C.fmtClock(nowSec()) + " ET" +
+            (simBase !== null ? " (simulated clock)" : ""));
+    if (state.offAir) {
+      setText("now-title", "YOwen TV is off air — overnight maintenance");
+      setText("now-meta", "We return to broadcasting at 3:00 AM Eastern Time.");
+      setText("now-rating", "");
+      setText("next-line", "Sign-on: 3:00 AM ET · " +
+              (state.next ? state.next.title : ""));
+    } else {
+      var e = state.event;
+      setText("now-title", e.title);
+      setText("now-meta", (e.show || e.type) +
+              (e.episode ? " · " + e.episode : "") +
+              " · started " + e.start_label + " ET");
+      setText("now-rating", e.rating || "");
+      setText("next-line", state.next ?
+        "Next: " + state.next.title + " at " + state.next.start_label + " ET" : "");
+    }
+    // Weather slots: honest slate + link to the live desk(s), same
+    // github.io origin family. No forecast content is invented here.
+    var ac = document.getElementById("acadia-link");
+    if (state.event && state.event.type === "weather") {
+      var links = "";
+      if (state.event.show.indexOf("Acadia") >= 0)
+        links += '<a href="../acadia-weather/">Acadia Weather live desk</a> ';
+      if (state.event.show.indexOf("NMW") >= 0)
+        links += '<a href="../weather-in-the-nmw/">Weather in the NMW live desk</a>';
+      ac.innerHTML = '<p class="note">Live data only — never fake readings; ' +
+        'a failed feed shows unavailable, never "no alerts". ' + links +
+        ' (weather segment video is the next build).</p>';
+    } else ac.innerHTML = "";
+    var cer = document.getElementById("ceremony-text");
+    if (state.event && state.event.type === "ceremony") {
+      cer.innerHTML = '<div class="note"><h3>Sign-off announcement</h3><p>' +
+        schedule.announcement_text.replace(/\n\n/g, "</p><p>") + "</p>" +
+        (state.event.note ? "<p class='muted'>" + state.event.note + "</p>" : "") +
+        "</div>";
+    } else cer.innerHTML = "";
+    // Upcoming list: next 8 events.
+    var up = document.getElementById("upcoming");
+    if (schedule && state.index !== undefined) {
+      var rows = schedule.events.slice(state.index + 1, state.index + 9)
+        .map(function (e) {
+          return "<tr><td>" + e.start_label + "</td><td>" + e.title +
+                 "</td><td>" + (e.rating || "") + "</td></tr>";
+        }).join("");
+      up.innerHTML = "<table><tr><th>Time (ET)</th><th>Program</th><th>Rating</th></tr>" +
+                     rows + "</table>";
+    }
+  }
+
+  /* Advancing-time verification: if the picture freezes, fall back and resync
+     instead of sitting at 0:00 (the Show Hub school failure). */
+  setInterval(function () {
+    if (!schedule || holdMode || video.paused) return;
+    var t = video.currentTime;
+    if (t > lastTime + 0.1) {
+      lastTime = t; lastAdvanceCheck = Date.now();
+      if (current) heartbeat(current);
+    } else if (Date.now() - lastAdvanceCheck > 6000) {
+      failures++;
+      log("alert_stall", "currentTime not advancing (" + t + "s); fallback + resync");
+      lastAdvanceCheck = Date.now();
+      video.src = "media/fallback-slate.mp4";
+      video.load();
+      setTimeout(function () { sync("stall-recovery"); }, 1500);
+    }
+  }, 2000);
+  setInterval(function () {  // clock + drift correction
+    if (!schedule || holdMode) return;
+    var state = C.eventAt(schedule, nowSec());
+    if (!current || state.offAir !== current.offAir ||
+        (state.event && current.event &&
+         state.event.event_id !== current.event.event_id)) {
+      sync("clock");
+    } else {
+      setText("clock", C.fmtClock(nowSec()) + " ET" +
+              (simBase !== null ? " (simulated clock)" : ""));
+      heartbeat(state);
+    }
+  }, 1000);
+  video.addEventListener("ended", function () {
+    if (!holdMode) sync("ended");
+  });
+  video.addEventListener("error", function () {
+    if (holdMode) return;
+    failures++;
+    log("alert_media_error", video.currentSrc + " -> fallback slate");
+    video.src = "media/fallback-slate.mp4";
+    video.load(); video.play().catch(function () {});
+    setTimeout(function () { sync("error-recovery"); }, 2000);
+  }, true);
+
+  /* Master Control commands (this device's player only). */
+  function command(cmd) {
+    log("master_control", cmd);
+    if (!schedule) return;
+    var state = C.eventAt(schedule, nowSec());
+    if (cmd === "play-bumper") {
+      holdMode = "bumper";
+      var block = schedule.blocks.filter(function (b) {
+        return nowSec() >= b.start_min * 60 && nowSec() < b.start_min * 60 + 1800;
+      })[0] || schedule.blocks[0];
+      playEvent({ offAir: false, event: block.events[0],
+                  next: block.events[1], offset: 0,
+                  endsIn: block.events[0].duration,
+                  index: schedule.events.indexOf(block.events[0]) },
+                "master-play-bumper");
+      setTimeout(function () { holdMode = null; sync("bumper-done"); },
+                 block.events[0].duration * 1000 / simSpeed);
+    } else if (cmd === "play-next") {
+      holdMode = null;
+      if (state.next) {
+        var idx = schedule.events.indexOf(state.next);
+        playEvent({ offAir: false, event: state.next,
+                    next: schedule.events[idx + 1] || null, offset: 0,
+                    endsIn: state.next.duration, index: idx }, "master-play-next");
+        holdMode = "next";  // hold this event until resume/watchdog of its end
+        setTimeout(function () { holdMode = null; sync("next-done"); },
+                   state.next.duration * 1000 / simSpeed);
+      }
+    } else if (cmd === "hold") {
+      holdMode = "hold"; video.pause();
+      setText("now-meta", "HELD by Master Control (this device only).");
+    } else if (cmd === "resume" || cmd === "start-broadcast") {
+      holdMode = null; sync("master-resume");
+    } else if (cmd === "stop-broadcast" || cmd === "emergency-slate") {
+      holdMode = cmd;
+      video.src = cmd === "emergency-slate" ? "media/fallback-slate.mp4"
+                                            : "media/off-air.mp4";
+      video.loop = true; video.load(); video.play().catch(function () {});
+      setText("now-title", cmd === "emergency-slate" ?
+              "Please Stand By — technical difficulties" : "YOwen TV is off air");
+      setText("air-badge", "● OFF AIR");
+    } else if (cmd === "restart-player") {
+      holdMode = null; current = null; sync("master-restart");
+    }
+  }
+  if ("BroadcastChannel" in window) {
+    new BroadcastChannel("yowen-tv-control").onmessage = function (m) {
+      if (m.data && m.data.cmd) command(m.data.cmd);
+    };
+  }
+  window.addEventListener("storage", function (e) {
+    if (e.key === "yowen-tv-command" && e.newValue) {
+      try { command(JSON.parse(e.newValue).cmd); } catch (err) {}
+    }
+  });
+
+  document.getElementById("unmute").addEventListener("click", function () {
+    video.muted = false; video.volume = 1;
+    video.play().catch(function () {});
+    this.textContent = "🔊 Sound on";
+  });
+  document.getElementById("fullscreen").addEventListener("click", function () {
+    if (video.requestFullscreen) video.requestFullscreen();
+  });
+
+  /* Manual emergency override: same-origin override.json, polled. Publishing
+     an active override is the control action (deploy lag applies); clearing
+     it resumes the playlist. Local Master Control tab is immediate. */
+  var overrideCmd = null;
+  setInterval(function () {
+    fetch("override.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (o) {
+        var cmd = o && o.active ? o.command : null;
+        if (cmd !== overrideCmd) {
+          overrideCmd = cmd;
+          log("override_file", cmd || "cleared -> resume playlist");
+          if (cmd) command(cmd); else { holdMode = null; sync("override-cleared"); }
+        }
+      }).catch(function () { /* no override file: normal schedule */ });
+  }, 15000);
+
+  fetch("schedule.json").then(function (r) { return r.json(); })
+    .then(function (s) {
+      schedule = s;
+      log("schedule_loaded", s.date + " · " + s.events.length + " events");
+      sync("join");
+    })
+    .catch(function (err) {
+      setText("now-title", "Schedule unavailable — please stand by.");
+      video.src = "media/fallback-slate.mp4";
+      video.loop = true; video.play().catch(function () {});
+      log("alert_schedule", String(err));
+    });
+})();

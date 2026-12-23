@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-24",
+ "shows": {
+  "American A319 Avgeek": [
+   {
+    "episode": "0A84jdzz_1Y",
+    "rating": "TV-G",
+    "duration": 126.4,
+    "file": "av-0a84jdzz_1y.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "2SEzic4VIx0",
+    "rating": "TV-G",
+    "duration": 270.2,
+    "file": "av-2sezic4vix0.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "3Ctai6ppVJU",
+    "rating": "TV-G",
+    "duration": 177.4,
+    "file": "av-3ctai6ppvju.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "5Ldw6Yk-byw",
+    "rating": "TV-G",
+    "duration": 37.1,
+    "file": "av-5ldw6yk-byw.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "5q9XC7DZrSY",
+    "rating": "TV-G",
+    "duration": 25.7,
+    "file": "av-5q9xc7dzrsy.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "6L6waQopARk",
+    "rating": "TV-G",
+    "duration": 270.3,
+    "file": "av-6l6waqopark.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "_F2Nc6HpXwM",
+    "rating": "TV-G",
+    "duration": 15.4,
+    "file": "av-_f2nc6hpxwm.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "B8Uvd8jPbNI",
+    "rating": "TV-G",
+    "duration": 83.0,
+    "file": "av-b8uvd8jpbni.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "baby-a3",
+    "rating": "TV-G",
+    "duration": 66.6,
+    "file": "av-baby-a3.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "BwZqscmcBjs",
+    "rating": "TV-G",
+    "duration": 13.3,
+    "file": "av-bwzqscmcbjs.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "El6kpzZwPDM",
+    "rating": "TV-G",
+    "duration": 65.0,
+    "file": "av-el6kpzzwpdm.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "hSUZyrBMWQg",
+    "rating": "TV-G",
+    "duration": 239.0,
+    "file": "av-hsuzyrbmwqg.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "ijwtHR4NA60",
+    "rating": "TV-G",
+    "duration": 140.9,
+    "file": "av-ijwthr4na60.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "j9sdngbAdOk",
+    "rating": "TV-G",
+    "duration": 21.4,
+    "file": "av-j9sdngbadok.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "kcqzyTX2fiQ",
+    "rating": "TV-G",
+    "duration": 61.6,
+    "file": "av-kcqzytx2fiq.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "kdkfe15rFm4",
+    "rating": "TV-G",
+    "duration": 96.3,
+    "file": "av-kdkfe15rfm4.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "KKH8G7wlydI",
+    "rating": "TV-G",
+    "duration": 12.6,
+    "file": "av-kkh8g7wlydi.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "KLAgwdTxmcM",
+    "rating": "TV-G",
+    "duration": 41.1,
+    "file": "av-klagwdtxmcm.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "l3qA-MXhM2c",
+    "rating": "TV-G",
+    "duration": 261.0,
+    "file": "av-l3qa-mxhm2c.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "lGcpiGGHSKc",
+    "rating": "TV-G",
+    "duration": 33.2,
+    "file": "av-lgcpigghskc.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "ltICVvbyq90",
+    "rating": "TV-G",
+    "duration": 274.6,
+    "file": "av-lticvvbyq90.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "mSOmbsNYL_I",
+    "rating": "TV-G",
+    "duration": 225.0,
+    "file": "av-msombsnyl_i.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "OHfzdg0xZuo",
+    "rating": "TV-G",
+    "duration": 193.1,
+    "file": "av-ohfzdg0xzuo.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "p_eRcilmUJ4",
+    "rating": "TV-G",
+    "duration": 26.5,
+    "file": "av-p_ercilmuj4.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "PL-VjJ6R6iw",
+    "rating": "TV-G",
+    "duration": 191.1,
+    "file": "av-pl-vjj6r6iw.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "ptfs-e190",
+    "rating": "TV-G",
+    "duration": 87.3,
+    "file": "av-ptfs-e190.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "qimlkhd252k",
+    "rating": "TV-G",
+    "duration": 60.3,
+    "file": "av-qimlkhd252k.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S-GNiMSjm3Q",
+    "rating": "TV-G",
+    "duration": 164.3,
+    "file": "av-s-gnimsjm3q.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "seCdhlHorus",
+    "rating": "TV-G",
+    "duration": 78.4,
+    "file": "av-secdhlhorus.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "SLlymO0_3eU",
+    "rating": "TV-G",
+    "duration": 12.6,
+    "file": "av-sllymo0_3eu.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "sSu8ZG9smVY",
+    "rating": "TV-G",
+    "duration": 25.1,
+    "file": "av-ssu8zg9smvy.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "VmT8lJjbWs0",
+    "rating": "TV-G",
+    "duration": 140.9,
+    "file": "av-vmt8ljjbws0.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "w8NwGVgDKkc",
+    "rating": "TV-G",
+    "duration": 242.7,
+    "file": "av-w8nwgvgdkkc.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "Wg0t5TZfzV4",
+    "rating": "TV-G",
+    "duration": 351.6,
+    "file": "av-wg0t5tzfzv4.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "X29N5ZzibJA",
+    "rating": "TV-G",
+    "duration": 40.8,
+    "file": "av-x29n5zzibja.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "xeu7-uJN7Lk",
+    "rating": "TV-G",
+    "duration": 320.9,
+    "file": "av-xeu7-ujn7lk.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "ZIAKO_6lmZs",
+    "rating": "TV-G",
+    "duration": 6.0,
+    "file": "av-ziako_6lmzs.mp4",
+    "in_today_rotation": true
+   }
+  ],
+  "Owen Games": [
+   {
+    "episode": "Adopt Me on Roblox",
+    "rating": "TV-G",
+    "duration": 693.6,
+    "file": "games-adopt-me.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "AEW Battle",
+    "rating": "TV-PG",
+    "duration": 238.3,
+    "file": "games-aew-battle.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "Brookhaven on Roblox",
+    "rating": "TV-G",
+    "duration": 1190.7,
+    "file": "games-brookhaven-1.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "Brookhaven on Roblox 2",
+    "rating": "TV-G",
+    "duration": 1673.9,
+    "file": "games-brookhaven-2.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "Mario Kart 8 for Nintendo Switch",
+    "rating": "TV-G",
+    "duration": 1889.2,
+    "file": "games-mario-kart-8.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "Monopoly for Nintendo Switch",
+    "rating": "TV-G",
+    "duration": 1029.4,
+    "file": "games-monopoly.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "Pok\u00e9mon Sword for Nintendo Switch",
+    "rating": "TV-G",
+    "duration": 1436.1,
+    "file": "games-pokemon-sword.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "WWF No Mercy \u2014 Music",
+    "rating": "TV-PG",
+    "duration": 149.0,
+    "file": "games-wwf-no-mercy.mp4",
+    "in_today_rotation": false
+   }
+  ],
+  "Hunting Masters": [
+   {
+    "episode": "S1A E1 \u00b7 Season 1A Episode 1",
+    "rating": "TV-14 L",
+    "duration": 1267.9,
+    "file": "hunting-s1a-e1.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1A E2 \u00b7 Season 1A Episode 2",
+    "rating": "TV-14 L",
+    "duration": 338.7,
+    "file": "hunting-s1a-e2.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E1 \u00b7 Nature's Prank",
+    "rating": "TV-14 L",
+    "duration": 352.8,
+    "file": "hunting-s1e1-natures-prank.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "S1 E2 \u00b7 Deer",
+    "rating": "TV-14 L",
+    "duration": 249.8,
+    "file": "hunting-s1e2-deer.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "S1 E3 \u00b7 Unexpected Finding",
+    "rating": "TV-14 L",
+    "duration": 886.7,
+    "file": "hunting-s1e3-unexpected-finding.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E4 \u00b7 Taking Down Madawaska Cam",
+    "rating": "TV-14 L",
+    "duration": 900.7,
+    "file": "hunting-s1e4-madawaska-cam.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "S1 E5 \u00b7 Lost Footage",
+    "rating": "TV-14 L",
+    "duration": 242.3,
+    "file": "hunting-s1e5-lost-footage.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E6 \u00b7 Snow",
+    "rating": "TV-14 L",
+    "duration": 927.8,
+    "file": "hunting-s1e6-snow.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E7 \u00b7 Square Lake Rd",
+    "rating": "TV-14 L",
+    "duration": 942.4,
+    "file": "hunting-s1e7-square-lake-rd.mp4",
+    "in_today_rotation": false
+   }
+  ],
+  "Bangor, Maine": [
+   {
+    "episode": "S1 E1 \u00b7 Bangor vs. Brewer",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e1.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "S1 E2 \u00b7 The Bridge Toll",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e2.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E3 \u00b7 631 F*** You Way",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e3.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "S1 E4 \u00b7 Newport",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e4.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E5 \u00b7 Eddington",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e5.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E6 \u00b7 Holden",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e6.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E7 \u00b7 Famous",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e7.mp4",
+    "in_today_rotation": true
+   },
+   {
+    "episode": "S1 E8 \u00b7 The Bridge",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e8.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S1 E9 \u00b7 The Trapple Watch",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-e9.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S2 E2 \u00b7 Bollywood",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-s2e2.mp4",
+    "in_today_rotation": false
+   },
+   {
+    "episode": "S2 E3 \u00b7 The Police Raids the Mini House",
+    "rating": "TV-MA",
+    "duration": 930.0,
+    "file": "bangor-s2e3.mp4",
+    "in_today_rotation": true
+   }
+  ],
+  "Blue and Zara": [
+   {
+    "episode": "Season 1 Trailer",
+    "rating": "TV-PG",
+    "duration": 69.0,
+    "file": "blue-zara-trailer.mp4",
+    "in_today_rotation": true
+   }
+  ]
+ },
+ "in_production": [
+  {
+   "show": "Bangor, Maine",
+   "episode": "S2 E1 \u00b7 Demolition on I-395",
+   "status": "in production \u2014 realistic cut not finished, not scheduled"
+  }
+ ]
+}
