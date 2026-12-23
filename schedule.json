@@ -17674,18 +17674,18 @@
   },
   {
    "event_id": "FIX-356-ALERT",
-   "type": "weather",
-   "title": "YOwen TV Weather Alert \u2014 Winter Weather Advisory",
+   "type": "promo",
+   "title": "Promo Break",
    "show": "Acadia Weather",
    "episode": "NWS Caribou + Acadia Weather alerts",
-   "rating": "TV-G",
-   "asset": "media/weather-alert-bulletin.mp4",
+   "rating": null,
+   "asset": "media/promo-coming-up-next.mp4",
    "start_s": 81958.0,
    "start_label": "10:45 pm",
    "duration": 150,
    "trimmed_filler": false,
    "asset_start_s": 0,
-   "loop": false,
+   "loop": true,
    "note": "Not an official EAS activation. Source labelled."
   },
   {
