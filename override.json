@@ -1,5 +1,5 @@
 {
- "active": true,
- "command": "play-alert-20261223-1806",
- "note": "Re-air Winter Weather Advisory alert Dec 23 2026 6:06 PM ET after player poll/preload fix. Plays once 150s then resumes."
+ "active": false,
+ "command": null,
+ "note": "Winter Weather Advisory alert aired Dec 23 2026 evening and verified on Owen's phone 6:07 PM ET. Set active=true and command to play-alert-<unique-id> / emergency-slate / hold / play-bumper / resume and publish to take manual control."
 }
