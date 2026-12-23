@@ -15128,19 +15128,19 @@
   },
   {
    "event_id": "FIX-201",
-   "type": "weather",
-   "title": "Acadia Weather Outlook \u2014 8:00 PM Anchor",
+   "type": "promo",
+   "title": "Promo Break",
    "show": "Acadia Weather Outlook",
    "episode": "8:00 PM Anchor",
    "rating": "TV-G",
-   "asset": "media/acadia-outlook-slate.mp4",
+   "asset": "media/promo-coming-up-next.mp4",
    "start_s": 72028,
    "start_label": "8:00 pm",
    "duration": 1772,
    "trimmed_filler": false,
    "asset_start_s": 0,
    "loop": true,
-   "note": "Outlook segment in production; ad/promo break rule applies until segment ready. Live data only, failed feed = unavailable."
+   "note": "Evening Report is also Acadia Outlook, Owen Dec 23"
   },
   {
    "event_id": "FIX-202",
@@ -18492,8 +18492,9 @@
   {
    "start_s": 72000,
    "start_label": "8:00 pm",
-   "title": "Acadia Weather Outlook \u2014 8:00 PM Anchor",
-   "rating": "TV-G"
+   "title": "Promo Break",
+   "rating": "TV-G",
+   "ends_s": 73800
   },
   {
    "start_s": 73800,
