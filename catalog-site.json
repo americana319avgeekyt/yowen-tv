@@ -274,15 +274,6 @@
     "grouping": "by movie number, whole movie as one unit"
    },
    {
-    "episode": "Owen's 6th Movie",
-    "movie_number": 6,
-    "rating": "TV-G",
-    "duration": 2515,
-    "file": null,
-    "in_today_rotation": true,
-    "grouping": "by movie number, whole movie as one unit"
-   },
-   {
     "episode": "My 2 Fun Days (Owen's 7th Movie)",
     "movie_number": 7,
     "rating": "TV-PG",
