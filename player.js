@@ -70,13 +70,13 @@
         try { video.currentTime = off; } catch (e) {}
       }
       video.loop = !!(state.event && state.event.loop);
+      if (!window.__yowenSoundOn) video.muted = true; // muted autoplay first (iOS)
       var p = video.play();
       if (p && p.catch) p.catch(function () {
-        video.muted = true;               // browser autoplay policy
-        video.play().catch(function () {});
-        setText("player-note", "Playing muted (browser autoplay rule) — tap Sound on. " +
-          "One shared linear channel: you join at the same point as every viewer.");
+        video.muted = true;
+        video.play().catch(function () { showBigPlay(); });
       });
+      setTimeout(function () { if (video.paused) showBigPlay(); }, 2500);
       log("output_switched", target + " @ " + Math.round(off) + "s");
       lastTime = -1; lastAdvanceCheck = Date.now();
     }
@@ -283,9 +283,37 @@
     }
   });
 
-  document.getElementById("unmute").addEventListener("click", function () {
+  function showBigPlay() {
+    var b = document.getElementById("big-play");
+    if (b) b.style.display = "block";
+  }
+  function hideBigPlay() {
+    var b = document.getElementById("big-play");
+    if (b) b.style.display = "none";
+  }
+  video.addEventListener("playing", hideBigPlay);
+  video.addEventListener("canplay", function () {
+    if (video.paused && !holdMode) video.play().catch(function () {});
+  });
+  var bigPlay = document.getElementById("big-play");
+  if (bigPlay) bigPlay.addEventListener("click", function () {
+    window.__yowenSoundOn = true;
     video.muted = false; video.volume = 1;
     video.play().catch(function () {});
+    hideBigPlay();
+  });
+  video.addEventListener("click", function () {
+    if (video.paused) {
+      window.__yowenSoundOn = true;
+      video.muted = false; video.volume = 1;
+      video.play().catch(function () {});
+    }
+  });
+  document.getElementById("unmute").addEventListener("click", function () {
+    window.__yowenSoundOn = true;
+    video.muted = false; video.volume = 1;
+    video.play().catch(function () {});
+    hideBigPlay();
     this.textContent = "🔊 Sound on";
   });
   document.getElementById("fullscreen").addEventListener("click", function () {

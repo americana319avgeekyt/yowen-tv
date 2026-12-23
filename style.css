@@ -15,7 +15,7 @@ h1{color:var(--white);font-size:34px;margin:8px 0}h2{color:var(--white);margin-t
 .card h3{margin-top:0;color:var(--white)}
 .badge{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--electric);color:#04102e;font-weight:800;font-size:12px}
 .badge.off{background:#5b6b8c;color:#fff}.badge.rating{background:#fff;color:#04102e}
-.player-wrap{background:#000;border:3px solid var(--electric);border-radius:14px;overflow:hidden}
+.player-wrap{position:relative;background:#000;border:3px solid var(--electric);border-radius:14px;overflow:hidden}
 video.channel{width:100%;aspect-ratio:16/9;display:block;background:#04102e;object-fit:contain}
 .nowbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 4px}
 .muted{color:var(--pale)}table{width:100%;border-collapse:collapse;font-size:14px}
