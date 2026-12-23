@@ -1,0 +1,28 @@
+{
+  "file": "media/weather-alert-bulletin.mp4",
+  "duration_s": 150.0,
+  "size_bytes": 2153511,
+  "format": "854x480 H.264+AAC faststart",
+  "header": "YOwen TV WEATHER ALERT",
+  "subhead": "This is not an official Emergency Alert System activation.",
+  "tone": "Full Acadia Weather Radio alert tone (853+1050 / 932.33+659.26+3135.96 Hz pulses + merge) before narration",
+  "narration": "Forecaster Jarvis reading Owen's exact Winter Weather Advisory relay text, 89.3s incl. tone, then screen holds to 150s slot",
+  "eas_builder": {
+    "url": "https://mittensgamedevstuff.itch.io/eas-builder-web-version",
+    "used": true,
+    "template": "DASDEC",
+    "note": "Screen built in EAS Builder in Owen's browser Dec 23 2026; image supplied by Owen."
+  },
+  "alerts": [
+    {
+      "event": "Winter Weather Advisory",
+      "source": "National Weather Service Caribou, Maine",
+      "issued": "2026-12-23T13:21-05:00",
+      "when": "10 PM Dec 23 to 4 AM EST Dec 24",
+      "area": "Northeast Aroostook and Northwest Aroostook Counties"
+    }
+  ],
+  "fetched": "api.weather.gov point 47.25,-68.33, Dec 23 2026 ~3:56 PM ET, 2 active NWS alerts",
+  "screen": "Owen-approved DASDEC screen from EAS Builder (854x480 image supplied Dec 23, 2026 4:09 PM ET), held full bulletin",
+  "approved": "Owen, Dec 23 2026 4:09 PM ET: 'Add that to YOwen TV' (audio + DASDEC screen). Replaces earlier unapproved 5-alert bulletin. Airs in existing schedule slots 4:42 PM and 10:45 PM."
+}
