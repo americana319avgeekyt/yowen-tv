@@ -172,10 +172,18 @@
         (state.event.note ? "<p class='muted'>" + state.event.note + "</p>" : "") +
         "</div>";
     } else cer.innerHTML = "";
-    // Upcoming list: next 8 events.
+    // Upcoming list: next 8 programs (no rating cards/bumpers/promos).
     var up = document.getElementById("upcoming");
     if (schedule && state.index !== undefined) {
-      var rows = schedule.events.slice(state.index + 1, state.index + 9)
+      var seen = {}, upcoming = [];
+      for (var i = state.index + 1; i < schedule.events.length && upcoming.length < 8; i++) {
+        var ev = schedule.events[i];
+        if (["program", "weather", "ceremony"].indexOf(ev.type) < 0) continue;
+        var key = ev.title + "@" + ev.start_label;
+        if (seen[key]) continue;
+        seen[key] = 1; upcoming.push(ev);
+      }
+      var rows = upcoming
         .map(function (e) {
           return "<tr><td>" + e.start_label + "</td><td>" + e.title +
                  "</td><td>" + (e.rating || "") + "</td></tr>";

@@ -1,274 +1,13 @@
 {
  "date": "2026-12-24",
  "shows": {
-  "American A319 Avgeek": [
-   {
-    "episode": "0A84jdzz_1Y",
-    "rating": "TV-G",
-    "duration": 126.4,
-    "file": "av-0a84jdzz_1y.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "2SEzic4VIx0",
-    "rating": "TV-G",
-    "duration": 270.2,
-    "file": "av-2sezic4vix0.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "3Ctai6ppVJU",
-    "rating": "TV-G",
-    "duration": 177.4,
-    "file": "av-3ctai6ppvju.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "5Ldw6Yk-byw",
-    "rating": "TV-G",
-    "duration": 37.1,
-    "file": "av-5ldw6yk-byw.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "5q9XC7DZrSY",
-    "rating": "TV-G",
-    "duration": 25.7,
-    "file": "av-5q9xc7dzrsy.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "6L6waQopARk",
-    "rating": "TV-G",
-    "duration": 270.3,
-    "file": "av-6l6waqopark.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "_F2Nc6HpXwM",
-    "rating": "TV-G",
-    "duration": 15.4,
-    "file": "av-_f2nc6hpxwm.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "B8Uvd8jPbNI",
-    "rating": "TV-G",
-    "duration": 83.0,
-    "file": "av-b8uvd8jpbni.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "baby-a3",
-    "rating": "TV-G",
-    "duration": 66.6,
-    "file": "av-baby-a3.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "BwZqscmcBjs",
-    "rating": "TV-G",
-    "duration": 13.3,
-    "file": "av-bwzqscmcbjs.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "El6kpzZwPDM",
-    "rating": "TV-G",
-    "duration": 65.0,
-    "file": "av-el6kpzzwpdm.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "hSUZyrBMWQg",
-    "rating": "TV-G",
-    "duration": 239.0,
-    "file": "av-hsuzyrbmwqg.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "ijwtHR4NA60",
-    "rating": "TV-G",
-    "duration": 140.9,
-    "file": "av-ijwthr4na60.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "j9sdngbAdOk",
-    "rating": "TV-G",
-    "duration": 21.4,
-    "file": "av-j9sdngbadok.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "kcqzyTX2fiQ",
-    "rating": "TV-G",
-    "duration": 61.6,
-    "file": "av-kcqzytx2fiq.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "kdkfe15rFm4",
-    "rating": "TV-G",
-    "duration": 96.3,
-    "file": "av-kdkfe15rfm4.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "KKH8G7wlydI",
-    "rating": "TV-G",
-    "duration": 12.6,
-    "file": "av-kkh8g7wlydi.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "KLAgwdTxmcM",
-    "rating": "TV-G",
-    "duration": 41.1,
-    "file": "av-klagwdtxmcm.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "l3qA-MXhM2c",
-    "rating": "TV-G",
-    "duration": 261.0,
-    "file": "av-l3qa-mxhm2c.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "lGcpiGGHSKc",
-    "rating": "TV-G",
-    "duration": 33.2,
-    "file": "av-lgcpigghskc.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "ltICVvbyq90",
-    "rating": "TV-G",
-    "duration": 274.6,
-    "file": "av-lticvvbyq90.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "mSOmbsNYL_I",
-    "rating": "TV-G",
-    "duration": 225.0,
-    "file": "av-msombsnyl_i.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "OHfzdg0xZuo",
-    "rating": "TV-G",
-    "duration": 193.1,
-    "file": "av-ohfzdg0xzuo.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "p_eRcilmUJ4",
-    "rating": "TV-G",
-    "duration": 26.5,
-    "file": "av-p_ercilmuj4.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "PL-VjJ6R6iw",
-    "rating": "TV-G",
-    "duration": 191.1,
-    "file": "av-pl-vjj6r6iw.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "ptfs-e190",
-    "rating": "TV-G",
-    "duration": 87.3,
-    "file": "av-ptfs-e190.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "qimlkhd252k",
-    "rating": "TV-G",
-    "duration": 60.3,
-    "file": "av-qimlkhd252k.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "S-GNiMSjm3Q",
-    "rating": "TV-G",
-    "duration": 164.3,
-    "file": "av-s-gnimsjm3q.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "seCdhlHorus",
-    "rating": "TV-G",
-    "duration": 78.4,
-    "file": "av-secdhlhorus.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "SLlymO0_3eU",
-    "rating": "TV-G",
-    "duration": 12.6,
-    "file": "av-sllymo0_3eu.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "sSu8ZG9smVY",
-    "rating": "TV-G",
-    "duration": 25.1,
-    "file": "av-ssu8zg9smvy.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "VmT8lJjbWs0",
-    "rating": "TV-G",
-    "duration": 140.9,
-    "file": "av-vmt8ljjbws0.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "w8NwGVgDKkc",
-    "rating": "TV-G",
-    "duration": 242.7,
-    "file": "av-w8nwgvgdkkc.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "Wg0t5TZfzV4",
-    "rating": "TV-G",
-    "duration": 351.6,
-    "file": "av-wg0t5tzfzv4.mp4",
-    "in_today_rotation": true
-   },
-   {
-    "episode": "X29N5ZzibJA",
-    "rating": "TV-G",
-    "duration": 40.8,
-    "file": "av-x29n5zzibja.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "xeu7-uJN7Lk",
-    "rating": "TV-G",
-    "duration": 320.9,
-    "file": "av-xeu7-ujn7lk.mp4",
-    "in_today_rotation": false
-   },
-   {
-    "episode": "ZIAKO_6lmZs",
-    "rating": "TV-G",
-    "duration": 6.0,
-    "file": "av-ziako_6lmzs.mp4",
-    "in_today_rotation": true
-   }
-  ],
   "Owen Games": [
    {
     "episode": "Adopt Me on Roblox",
     "rating": "TV-G",
     "duration": 693.6,
     "file": "games-adopt-me.mp4",
-    "in_today_rotation": false
+    "in_today_rotation": true
    },
    {
     "episode": "AEW Battle",
@@ -303,7 +42,7 @@
     "rating": "TV-G",
     "duration": 1029.4,
     "file": "games-monopoly.mp4",
-    "in_today_rotation": true
+    "in_today_rotation": false
    },
    {
     "episode": "Pok\u00e9mon Sword for Nintendo Switch",
@@ -326,14 +65,14 @@
     "rating": "TV-14 L",
     "duration": 1267.9,
     "file": "hunting-s1a-e1.mp4",
-    "in_today_rotation": false
+    "in_today_rotation": true
    },
    {
     "episode": "S1A E2 \u00b7 Season 1A Episode 2",
     "rating": "TV-14 L",
     "duration": 338.7,
     "file": "hunting-s1a-e2.mp4",
-    "in_today_rotation": false
+    "in_today_rotation": true
    },
    {
     "episode": "S1 E1 \u00b7 Nature's Prank",
@@ -348,41 +87,56 @@
     "duration": 249.8,
     "file": "hunting-s1e2-deer.mp4",
     "in_today_rotation": true
+   }
+  ],
+  "American A319 Avgeek": [
+   {
+    "episode": "Level 1-100 Trickshots!!! (Full Version)",
+    "rating": "TV-G",
+    "duration": 1839,
+    "file": null,
+    "in_today_rotation": false,
+    "long_form_over_10min": true
    },
    {
-    "episode": "S1 E3 \u00b7 Unexpected Finding",
-    "rating": "TV-14 L",
-    "duration": 886.7,
-    "file": "hunting-s1e3-unexpected-finding.mp4",
-    "in_today_rotation": false
+    "episode": "Real Evolution of Owen Cyr videos\ufffc",
+    "rating": "TV-G",
+    "duration": 777,
+    "file": null,
+    "in_today_rotation": true,
+    "long_form_over_10min": true
    },
    {
-    "episode": "S1 E4 \u00b7 Taking Down Madawaska Cam",
-    "rating": "TV-14 L",
-    "duration": 900.7,
-    "file": "hunting-s1e4-madawaska-cam.mp4",
-    "in_today_rotation": true
+    "episode": "1-100 Trickshots!!! (Part 2)",
+    "rating": "TV-G",
+    "duration": 1039,
+    "file": null,
+    "in_today_rotation": false,
+    "long_form_over_10min": true
    },
    {
-    "episode": "S1 E5 \u00b7 Lost Footage",
-    "rating": "TV-14 L",
-    "duration": 242.3,
-    "file": "hunting-s1e5-lost-footage.mp4",
-    "in_today_rotation": false
+    "episode": "Positions in Baseball",
+    "rating": "TV-G",
+    "duration": 729,
+    "file": null,
+    "in_today_rotation": true,
+    "long_form_over_10min": true
    },
    {
-    "episode": "S1 E6 \u00b7 Snow",
-    "rating": "TV-14 L",
-    "duration": 927.8,
-    "file": "hunting-s1e6-snow.mp4",
-    "in_today_rotation": false
+    "episode": "Basics of baseball tutorials",
+    "rating": "TV-G",
+    "duration": 753,
+    "file": null,
+    "in_today_rotation": true,
+    "long_form_over_10min": true
    },
    {
-    "episode": "S1 E7 \u00b7 Square Lake Rd",
-    "rating": "TV-14 L",
-    "duration": 942.4,
-    "file": "hunting-s1e7-square-lake-rd.mp4",
-    "in_today_rotation": false
+    "episode": "1-100 Trickshots!!! (Part 1)",
+    "rating": "TV-G",
+    "duration": 803,
+    "file": null,
+    "in_today_rotation": false,
+    "long_form_over_10min": true
    }
   ],
   "Bangor, Maine": [
@@ -391,14 +145,14 @@
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e1.mp4",
-    "in_today_rotation": true
+    "in_today_rotation": false
    },
    {
     "episode": "S1 E2 \u00b7 The Bridge Toll",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e2.mp4",
-    "in_today_rotation": false
+    "in_today_rotation": true
    },
    {
     "episode": "S1 E3 \u00b7 631 F*** You Way",
@@ -419,7 +173,7 @@
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e5.mp4",
-    "in_today_rotation": false
+    "in_today_rotation": true
    },
    {
     "episode": "S1 E6 \u00b7 Holden",
@@ -433,7 +187,7 @@
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e7.mp4",
-    "in_today_rotation": true
+    "in_today_rotation": false
    },
    {
     "episode": "S1 E8 \u00b7 The Bridge",
@@ -471,6 +225,236 @@
     "duration": 69.0,
     "file": "blue-zara-trailer.mp4",
     "in_today_rotation": true
+   }
+  ],
+  "YOwen Movies": [
+   {
+    "episode": "Owen's First Movie",
+    "movie_number": 1,
+    "rating": "TV-G",
+    "duration": 2104,
+    "file": null,
+    "in_today_rotation": false,
+    "grouping": "by movie number, whole movie as one unit"
+   },
+   {
+    "episode": "Owen's Second Movie",
+    "movie_number": 2,
+    "rating": "TV-G",
+    "duration": 1909,
+    "file": null,
+    "in_today_rotation": false,
+    "grouping": "by movie number, whole movie as one unit"
+   },
+   {
+    "episode": "Dog In The Kennel The Movie (Owen's Third Movie)",
+    "movie_number": 3,
+    "rating": "TV-G",
+    "duration": 3782,
+    "file": null,
+    "in_today_rotation": false,
+    "grouping": "by movie number, whole movie as one unit"
+   },
+   {
+    "episode": "Owen's 4th Movie",
+    "movie_number": 4,
+    "rating": "TV-G",
+    "duration": 2139,
+    "file": null,
+    "in_today_rotation": false,
+    "grouping": "by movie number, whole movie as one unit"
+   },
+   {
+    "episode": "A Loud House Movie Toy Version (Owen's 5th Movie)",
+    "movie_number": 5,
+    "rating": "TV-G",
+    "duration": 1930,
+    "file": null,
+    "in_today_rotation": false,
+    "grouping": "by movie number, whole movie as one unit"
+   },
+   {
+    "episode": "Owen's 6th Movie",
+    "movie_number": 6,
+    "rating": "TV-G",
+    "duration": 2515,
+    "file": null,
+    "in_today_rotation": true,
+    "grouping": "by movie number, whole movie as one unit"
+   },
+   {
+    "episode": "My 2 Fun Days (Owen's 7th Movie)",
+    "movie_number": 7,
+    "rating": "TV-PG",
+    "duration": 7211,
+    "file": null,
+    "in_today_rotation": true,
+    "grouping": "by movie number, whole movie as one unit"
+   },
+   {
+    "episode": "Owen's 8th Movie",
+    "movie_number": 8,
+    "rating": "TV-G",
+    "duration": 5219,
+    "file": null,
+    "in_today_rotation": false,
+    "grouping": "by movie number, whole movie as one unit"
+   }
+  ],
+  "Owen Read Aloud": [
+   {
+    "episode": "Amelia Bedelia Goes Camping \u2014 Chapter 1",
+    "book": "Amelia Bedelia Goes Camping",
+    "episode_order": 1,
+    "rating": "TV-G",
+    "duration": 429,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Amelia Bedelia Goes Camping \u2014 Chapter 2",
+    "book": "Amelia Bedelia Goes Camping",
+    "episode_order": 2,
+    "rating": "TV-G",
+    "duration": 294,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Amelia Bedelia Goes Camping \u2014 Last Chapter",
+    "book": "Amelia Bedelia Goes Camping",
+    "episode_order": 3,
+    "rating": "TV-G",
+    "duration": 408,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Dog Man: A Tale of Two Kitties \u2014 Full Read Aloud",
+    "book": "Dog Man: A Tale of Two Kitties",
+    "episode_order": 1,
+    "rating": "TV-G",
+    "duration": 4334,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": true,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Holly the Christmas Fairy \u2014 Chapter 1",
+    "book": "Holly the Christmas Fairy",
+    "episode_order": 1,
+    "rating": "TV-G",
+    "duration": 533,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Holly the Christmas Fairy \u2014 Chapter 2",
+    "book": "Holly the Christmas Fairy",
+    "episode_order": 2,
+    "rating": "TV-G",
+    "duration": 813,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": true,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Holly the Christmas Fairy \u2014 Chapter 3",
+    "book": "Holly the Christmas Fairy",
+    "episode_order": 3,
+    "rating": "TV-G",
+    "duration": 479,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Holly the Christmas Fairy \u2014 Chapter 4",
+    "book": "Holly the Christmas Fairy",
+    "episode_order": 4,
+    "rating": "TV-G",
+    "duration": 285,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Holly the Christmas Fairy \u2014 Chapter 5",
+    "book": "Holly the Christmas Fairy",
+    "episode_order": 5,
+    "rating": "TV-G",
+    "duration": 380,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Junie B. Jones Is Almost a Flower Girl \u2014 Chapter 1",
+    "book": "Junie B. Jones Is Almost a Flower Girl",
+    "episode_order": 1,
+    "rating": "TV-G",
+    "duration": 569,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Junie B. Jones Smells Something Fishy \u2014 Chapter 1",
+    "book": "Junie B. Jones Smells Something Fishy",
+    "episode_order": 1,
+    "rating": "TV-G",
+    "duration": 1420,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": true,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Junie B. Jones Smells Something Fishy \u2014 Chapter 2",
+    "book": "Junie B. Jones Smells Something Fishy",
+    "episode_order": 2,
+    "rating": "TV-G",
+    "duration": 1266,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": true,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Pete the Cat: Scuba Cat \u2014 Full Read Aloud",
+    "book": "Pete the Cat: Scuba Cat",
+    "episode_order": 1,
+    "rating": "TV-G",
+    "duration": 409,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
+   },
+   {
+    "episode": "Spring Stinks (A Little Bruce Book) \u2014 Full Read Aloud",
+    "book": "Spring Stinks (A Little Bruce Book)",
+    "episode_order": 1,
+    "rating": "TV-G",
+    "duration": 304,
+    "file": null,
+    "in_today_rotation": false,
+    "qualifies_over_10min": false,
+    "grouping": "by book, episode order within book"
    }
   ]
  },
