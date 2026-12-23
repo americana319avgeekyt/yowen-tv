@@ -82,10 +82,19 @@
     }
     if (needSwap) {
       video.src = target;
-      video.addEventListener("loadedmetadata", function h() {
-        video.removeEventListener("loadedmetadata", h);
+      video.addEventListener("canplay", function h() {
+        video.removeEventListener("canplay", h);
         log("asset_loaded", target);
         seekAndPlay();
+        // iOS can drop a seek issued before data is ready and restart at 0;
+        // verify the join offset actually stuck, re-seek once if not.
+        setTimeout(function () {
+          var want = C.assetOffset(state, video.duration);
+          if (want > 5 && video.currentTime < want - 3) {
+            try { video.currentTime = want; } catch (e) {}
+            log("join_reseek", target + " @ " + Math.round(want) + "s");
+          }
+        }, 1200);
       });
       video.load();
     } else {
@@ -148,7 +157,7 @@
       setText("now-meta", (e.show || e.type) +
               (e.episode ? " · " + e.episode : "") +
               " · started " + e.start_label + " ET");
-      setText("now-rating", e.rating || "");
+      setText("now-rating", e.rating || ""); var bug=document.getElementById("rating-bug"); if(bug){ if(e.rating){bug.textContent=e.rating;bug.style.display="block";} else bug.style.display="none"; }
       var nextProg = null;
       if (schedule && state.index !== undefined) {
         for (var j = state.index + 1; j < schedule.events.length; j++) {
