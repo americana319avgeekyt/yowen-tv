@@ -263,7 +263,7 @@
         title: "YOwen TV Weather Alert \u2014 Winter Weather Advisory",
         show: "Acadia Weather", episode: "NWS Caribou Winter Weather Advisory",
         rating: "TV-G", asset: "media/weather-alert-bulletin.mp4",
-        duration: 150, asset_start_s: 0, loop: false,
+        duration: 150, asset_start_s: 0, loop: false, start_label: "now",
         note: "Not an official EAS activation. Source labelled." };
       playEvent({ offAir: false, event: alertEvent, next: state.event,
                   offset: 0, endsIn: 150, index: state.index },

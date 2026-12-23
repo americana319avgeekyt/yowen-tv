@@ -1,5 +1,5 @@
 {
  "active": true,
- "command": "play-alert-20261223-1747",
- "note": "Owen ordered the Winter Weather Advisory bulletin aired NOW Dec 23 2026 5:47 PM ET (immediate interruption, not scheduled). Player plays media/weather-alert-bulletin.mp4 once (150s) then resumes schedule. Clear active after airing."
+ "command": "play-alert-20261223-1755",
+ "note": "Re-air after iOS black-video fix (yuv420p re-encode) Dec 23 2026 5:55 PM ET. Plays once 150s then resumes. Clear active after airing."
 }
