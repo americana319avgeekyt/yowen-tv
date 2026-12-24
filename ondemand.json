@@ -423,11 +423,21 @@
      "rating": "TV-G",
      "asset": "media/readaloud-amelia-ch2.mp4",
      "thumb": "media/thumbs/readaloud-amelia-ch2.jpg"
+    },
+    {
+     "episode": "Junie B. Jones Smells Something Fishy — Chapter 1",
+     "rating": "TV-G",
+     "asset": "media/readaloud-junie-fishy-ch1-part1.mp4",
+     "thumb": "media/thumbs/readaloud-junie-fishy-ch1.jpg",
+     "parts": [
+      "media/readaloud-junie-fishy-ch1-part1.mp4",
+      "media/readaloud-junie-fishy-ch1-part2.mp4"
+     ]
     }
    ],
-   "episode_count": 4
+   "episode_count": 5
   }
  ],
- "version": "3.0.19",
+ "version": "3.0.20",
  "layout": "series"
 }
