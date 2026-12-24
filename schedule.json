@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
  "seed": "owen-exact-2026-12-24-delayed-resume-0300",
- "version": "3.0.32",
+ "version": "3.0.33",
  "channel": {
   "num": 1,
   "call": "YOWEN",
@@ -20,7 +20,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-01-0300.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-01-0300.mp4?v=3.0.33",
    "start_s": 10800,
    "start_label": "3:00 am",
    "duration": 24,
@@ -132,7 +132,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-02-0330.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-02-0330.mp4?v=3.0.33",
    "start_s": 12600,
    "start_label": "3:30 am",
    "duration": 24,
@@ -196,7 +196,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-03-0400.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-03-0400.mp4?v=3.0.33",
    "start_s": 14400,
    "start_label": "4:00 am",
    "duration": 24,
@@ -1188,7 +1188,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-04-0430.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-04-0430.mp4?v=3.0.33",
    "start_s": 16200,
    "start_label": "4:30 am",
    "duration": 24,
@@ -1316,7 +1316,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-05-0500.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-05-0500.mp4?v=3.0.33",
    "start_s": 18000,
    "start_label": "5:00 am",
    "duration": 24,
@@ -1812,7 +1812,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-06-0530.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-06-0530.mp4?v=3.0.33",
    "start_s": 19800,
    "start_label": "5:30 am",
    "duration": 24,
@@ -2084,7 +2084,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-07-0600.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-07-0600.mp4?v=3.0.33",
    "start_s": 21600,
    "start_label": "6:00 am",
    "duration": 24,
@@ -2692,7 +2692,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-08-0630.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-08-0630.mp4?v=3.0.33",
    "start_s": 23400,
    "start_label": "6:30 am",
    "duration": 24,
@@ -3492,7 +3492,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-09-0700.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-09-0700.mp4?v=3.0.33",
    "start_s": 25200,
    "start_label": "7:00 am",
    "duration": 24,
@@ -4500,7 +4500,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-10-0730.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-10-0730.mp4?v=3.0.33",
    "start_s": 27000,
    "start_label": "7:30 am",
    "duration": 24,
@@ -5508,7 +5508,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-12-0830.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-12-0830.mp4?v=3.0.33",
    "start_s": 30600,
    "start_label": "8:30 am",
    "duration": 24,
@@ -6644,7 +6644,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-14-0930.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-14-0930.mp4?v=3.0.33",
    "start_s": 34200,
    "start_label": "9:30 am",
    "duration": 24,
@@ -7604,7 +7604,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-16-1030.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-16-1030.mp4?v=3.0.33",
    "start_s": 37800,
    "start_label": "10:30 am",
    "duration": 24,
@@ -8724,7 +8724,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-18-1130.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-18-1130.mp4?v=3.0.33",
    "start_s": 41400,
    "start_label": "11:30 am",
    "duration": 24,
@@ -8884,7 +8884,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-20-1230.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-20-1230.mp4?v=3.0.33",
    "start_s": 45000,
    "start_label": "12:30 pm",
    "duration": 24,
@@ -8948,7 +8948,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-21-1300.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-21-1300.mp4?v=3.0.33",
    "start_s": 46800,
    "start_label": "1:00 pm",
    "duration": 24,
@@ -10004,7 +10004,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-22-1330.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-22-1330.mp4?v=3.0.33",
    "start_s": 48600,
    "start_label": "1:30 pm",
    "duration": 24,
@@ -10052,7 +10052,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-23-1400.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-23-1400.mp4?v=3.0.33",
    "start_s": 50400,
    "start_label": "2:00 pm",
    "duration": 24,
@@ -10484,7 +10484,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-24-1430.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-24-1430.mp4?v=3.0.33",
    "start_s": 52200,
    "start_label": "2:30 pm",
    "duration": 24,
@@ -10756,7 +10756,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-25-1500.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-25-1500.mp4?v=3.0.33",
    "start_s": 54000,
    "start_label": "3:00 pm",
    "duration": 24,
@@ -11700,7 +11700,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-26-1530.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-26-1530.mp4?v=3.0.33",
    "start_s": 55800,
    "start_label": "3:30 pm",
    "duration": 24,
@@ -12260,7 +12260,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-27-1600.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-27-1600.mp4?v=3.0.33",
    "start_s": 57600,
    "start_label": "4:00 pm",
    "duration": 24,
@@ -12788,7 +12788,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-28-1630.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-28-1630.mp4?v=3.0.33",
    "start_s": 59400,
    "start_label": "4:30 pm",
    "duration": 24,
@@ -13412,7 +13412,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-29-1700.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-29-1700.mp4?v=3.0.33",
    "start_s": 61200,
    "start_label": "5:00 pm",
    "duration": 24,
@@ -13524,7 +13524,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-30-1730.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-30-1730.mp4?v=3.0.33",
    "start_s": 63000,
    "start_label": "5:30 pm",
    "duration": 24,
@@ -13668,7 +13668,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-31-1800.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-31-1800.mp4?v=3.0.33",
    "start_s": 64800,
    "start_label": "6:00 pm",
    "duration": 24,
@@ -13764,7 +13764,7 @@
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-32-1830.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-32-1830.mp4?v=3.0.33",
    "start_s": 66600,
    "start_label": "6:30 pm",
    "duration": 24,
@@ -13855,86 +13855,38 @@
   },
   {
    "event_id": "CH1-866",
-   "type": "promo",
-   "title": "YOwen TV — Your entertainment. Your channel.",
-   "show": null,
+   "type": "program",
+   "title": "An 2012 Christmas",
+   "show": "YOwen Specials",
    "episode": null,
-   "rating": null,
-   "asset": "media/promo-yowen-house.mp4",
+   "rating": "TV-G",
+   "asset": "media/an-2012-christmas.mp4",
    "start_s": 67993.075,
    "start_label": "6:53 pm",
-   "duration": 30.0,
+   "duration": 134.5,
    "trimmed_filler": false,
    "asset_start_s": 0,
    "loop": false,
-   "note": null
+   "note": "Christmas slideshow, 24 photos"
   },
   {
    "event_id": "CH1-867",
-   "type": "promo",
-   "title": "YOwen TV — Your entertainment. Your channel.",
-   "show": null,
-   "episode": null,
-   "rating": null,
-   "asset": "media/promo-yowen-house.mp4",
-   "start_s": 68023.075,
-   "start_label": "6:53 pm",
-   "duration": 30.0,
-   "trimmed_filler": false,
-   "asset_start_s": 0,
-   "loop": false,
-   "note": null
-  },
-  {
-   "event_id": "CH1-868",
-   "type": "promo",
-   "title": "Ad Break Short — YOwen upload 7",
-   "show": "YOwen Shorts",
-   "episode": null,
-   "rating": null,
-   "asset": "media/promo-short-upload-7.mp4",
-   "start_s": 68053.075,
-   "start_label": "6:54 pm",
-   "duration": 21.783,
-   "trimmed_filler": false,
-   "asset_start_s": 0,
-   "loop": false,
-   "note": null
-  },
-  {
-   "event_id": "CH1-869",
-   "type": "promo",
-   "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
-   "show": "YOwen Shorts",
-   "episode": null,
-   "rating": null,
-   "asset": "media/promo-short-yowen-3.mp4",
-   "start_s": 68074.858,
-   "start_label": "6:54 pm",
-   "duration": 18.5,
-   "trimmed_filler": false,
-   "asset_start_s": 0,
-   "loop": false,
-   "note": null
-  },
-  {
-   "event_id": "CH1-870",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
    "episode": null,
    "rating": null,
    "asset": "media/promo-short-upload-8.mp4",
-   "start_s": 68093.358,
-   "start_label": "6:54 pm",
-   "duration": 40.883,
+   "start_s": 68127.575,
+   "start_label": "6:55 pm",
+   "duration": 6.665999999995812,
    "trimmed_filler": false,
-   "asset_start_s": 0,
+   "asset_start_s": 34.21700000000419,
    "loop": false,
    "note": null
   },
   {
-   "event_id": "CH1-871",
+   "event_id": "CH1-868",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -13950,7 +13902,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-872",
+   "event_id": "CH1-869",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -13966,7 +13918,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-873",
+   "event_id": "CH1-870",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -13982,7 +13934,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-874",
+   "event_id": "CH1-871",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -13998,7 +13950,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-875",
+   "event_id": "CH1-872",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -14014,7 +13966,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-876",
+   "event_id": "CH1-873",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -14030,7 +13982,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-877",
+   "event_id": "CH1-874",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -14046,7 +13998,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-878",
+   "event_id": "CH1-875",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -14062,7 +14014,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-879",
+   "event_id": "CH1-876",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -14078,7 +14030,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-880",
+   "event_id": "CH1-877",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -14094,7 +14046,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-881",
+   "event_id": "CH1-878",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -14103,20 +14055,20 @@
    "asset": "media/promo-short-avgeek-1.mp4",
    "start_s": 68390.88,
    "start_label": "6:59 pm",
-   "duration": 9.12,
+   "duration": 9.119999999995343,
    "trimmed_filler": true,
    "asset_start_s": 0,
    "loop": false,
    "note": null
   },
   {
-   "event_id": "CH1-882",
+   "event_id": "CH1-879",
    "type": "bumper",
    "title": "YOwen TV bumper 7:00 pm",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-33-1900.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-33-1900.mp4?v=3.0.33",
    "start_s": 68400,
    "start_label": "7:00 pm",
    "duration": 24,
@@ -14126,7 +14078,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-883",
+   "event_id": "CH1-880",
    "type": "rating",
    "title": "Rated TV-G",
    "show": null,
@@ -14142,7 +14094,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-884",
+   "event_id": "CH1-881",
    "type": "weather",
    "title": "YOwen News — The Evening Report · Acadia Weather Outlook",
    "show": "YOwen News",
@@ -14158,7 +14110,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-885",
+   "event_id": "CH1-882",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -14174,7 +14126,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-886",
+   "event_id": "CH1-883",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -14190,7 +14142,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-887",
+   "event_id": "CH1-884",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -14206,7 +14158,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-888",
+   "event_id": "CH1-885",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -14222,7 +14174,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-889",
+   "event_id": "CH1-886",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -14238,7 +14190,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-890",
+   "event_id": "CH1-887",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -14254,7 +14206,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-891",
+   "event_id": "CH1-888",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -14270,7 +14222,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-892",
+   "event_id": "CH1-889",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -14286,7 +14238,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-893",
+   "event_id": "CH1-890",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -14302,7 +14254,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-894",
+   "event_id": "CH1-891",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -14318,7 +14270,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-895",
+   "event_id": "CH1-892",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -14334,7 +14286,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-896",
+   "event_id": "CH1-893",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -14350,7 +14302,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-897",
+   "event_id": "CH1-894",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -14366,7 +14318,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-898",
+   "event_id": "CH1-895",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -14382,7 +14334,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-899",
+   "event_id": "CH1-896",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -14398,7 +14350,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-900",
+   "event_id": "CH1-897",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -14414,7 +14366,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-901",
+   "event_id": "CH1-898",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -14430,7 +14382,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-902",
+   "event_id": "CH1-899",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -14446,7 +14398,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-903",
+   "event_id": "CH1-900",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -14462,7 +14414,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-904",
+   "event_id": "CH1-901",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -14478,7 +14430,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-905",
+   "event_id": "CH1-902",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -14494,7 +14446,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-906",
+   "event_id": "CH1-903",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -14510,7 +14462,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-907",
+   "event_id": "CH1-904",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -14526,7 +14478,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-908",
+   "event_id": "CH1-905",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -14542,7 +14494,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-909",
+   "event_id": "CH1-906",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -14558,7 +14510,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-910",
+   "event_id": "CH1-907",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -14574,7 +14526,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-911",
+   "event_id": "CH1-908",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -14590,7 +14542,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-912",
+   "event_id": "CH1-909",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -14606,7 +14558,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-913",
+   "event_id": "CH1-910",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -14622,7 +14574,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-914",
+   "event_id": "CH1-911",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -14638,7 +14590,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-915",
+   "event_id": "CH1-912",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -14654,7 +14606,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-916",
+   "event_id": "CH1-913",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -14670,7 +14622,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-917",
+   "event_id": "CH1-914",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -14686,7 +14638,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-918",
+   "event_id": "CH1-915",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -14702,7 +14654,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-919",
+   "event_id": "CH1-916",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -14718,7 +14670,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-920",
+   "event_id": "CH1-917",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -14734,7 +14686,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-921",
+   "event_id": "CH1-918",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -14750,7 +14702,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-922",
+   "event_id": "CH1-919",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -14766,7 +14718,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-923",
+   "event_id": "CH1-920",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -14782,7 +14734,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-924",
+   "event_id": "CH1-921",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -14798,7 +14750,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-925",
+   "event_id": "CH1-922",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -14814,7 +14766,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-926",
+   "event_id": "CH1-923",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -14830,7 +14782,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-927",
+   "event_id": "CH1-924",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -14846,7 +14798,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-928",
+   "event_id": "CH1-925",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -14862,7 +14814,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-929",
+   "event_id": "CH1-926",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -14878,7 +14830,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-930",
+   "event_id": "CH1-927",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -14894,7 +14846,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-931",
+   "event_id": "CH1-928",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -14910,7 +14862,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-932",
+   "event_id": "CH1-929",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -14926,7 +14878,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-933",
+   "event_id": "CH1-930",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -14942,7 +14894,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-934",
+   "event_id": "CH1-931",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -14958,7 +14910,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-935",
+   "event_id": "CH1-932",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -14974,7 +14926,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-936",
+   "event_id": "CH1-933",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -14990,7 +14942,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-937",
+   "event_id": "CH1-934",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -15006,7 +14958,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-938",
+   "event_id": "CH1-935",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -15022,7 +14974,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-939",
+   "event_id": "CH1-936",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -15038,7 +14990,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-940",
+   "event_id": "CH1-937",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -15054,7 +15006,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-941",
+   "event_id": "CH1-938",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -15070,7 +15022,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-942",
+   "event_id": "CH1-939",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -15086,7 +15038,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-943",
+   "event_id": "CH1-940",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -15102,13 +15054,13 @@
    "note": null
   },
   {
-   "event_id": "CH1-944",
+   "event_id": "CH1-941",
    "type": "bumper",
    "title": "YOwen TV bumper 7:30 pm",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-34-1930.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-34-1930.mp4?v=3.0.33",
    "start_s": 70200,
    "start_label": "7:30 pm",
    "duration": 24,
@@ -15118,7 +15070,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-945",
+   "event_id": "CH1-942",
    "type": "rating",
    "title": "Rated TV-PG",
    "show": null,
@@ -15134,7 +15086,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-946",
+   "event_id": "CH1-943",
    "type": "program",
    "title": "ACADIA: The Story of a People",
    "show": "YOwen Studios",
@@ -15150,7 +15102,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-947",
+   "event_id": "CH1-944",
    "type": "program",
    "title": "ACADIA: The Story of a People",
    "show": "YOwen Studios",
@@ -15166,7 +15118,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-948",
+   "event_id": "CH1-945",
    "type": "program",
    "title": "ACADIA: The Story of a People",
    "show": "YOwen Studios",
@@ -15182,7 +15134,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-949",
+   "event_id": "CH1-946",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -15198,7 +15150,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-950",
+   "event_id": "CH1-947",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -15214,7 +15166,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-951",
+   "event_id": "CH1-948",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -15230,7 +15182,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-952",
+   "event_id": "CH1-949",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -15246,7 +15198,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-953",
+   "event_id": "CH1-950",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -15262,7 +15214,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-954",
+   "event_id": "CH1-951",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -15278,13 +15230,13 @@
    "note": null
   },
   {
-   "event_id": "CH1-955",
+   "event_id": "CH1-952",
    "type": "bumper",
    "title": "YOwen TV bumper 8:30 pm",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-36-2030.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-36-2030.mp4?v=3.0.33",
    "start_s": 73800,
    "start_label": "8:30 pm",
    "duration": 24,
@@ -15294,7 +15246,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-956",
+   "event_id": "CH1-953",
    "type": "rating",
    "title": "Rated TV-G",
    "show": null,
@@ -15310,7 +15262,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-957",
+   "event_id": "CH1-954",
    "type": "program",
    "title": "Owen Games — Brookhaven on Roblox 2",
    "show": "Owen Games",
@@ -15326,7 +15278,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-958",
+   "event_id": "CH1-955",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -15342,7 +15294,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-959",
+   "event_id": "CH1-956",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -15358,7 +15310,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-960",
+   "event_id": "CH1-957",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -15374,7 +15326,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-961",
+   "event_id": "CH1-958",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -15390,7 +15342,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-962",
+   "event_id": "CH1-959",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -15406,13 +15358,13 @@
    "note": null
   },
   {
-   "event_id": "CH1-963",
+   "event_id": "CH1-960",
    "type": "bumper",
    "title": "YOwen TV bumper 9:00 pm",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-37-2100.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-37-2100.mp4?v=3.0.33",
    "start_s": 75600,
    "start_label": "9:00 pm",
    "duration": 24,
@@ -15422,7 +15374,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-964",
+   "event_id": "CH1-961",
    "type": "rating",
    "title": "Rated TV-G",
    "show": null,
@@ -15438,7 +15390,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-965",
+   "event_id": "CH1-962",
    "type": "program",
    "title": "Owen Games — Brookhaven on Roblox",
    "show": "Owen Games",
@@ -15454,7 +15406,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-966",
+   "event_id": "CH1-963",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -15470,7 +15422,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-967",
+   "event_id": "CH1-964",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -15486,7 +15438,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-968",
+   "event_id": "CH1-965",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -15502,7 +15454,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-969",
+   "event_id": "CH1-966",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -15518,7 +15470,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-970",
+   "event_id": "CH1-967",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -15534,7 +15486,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-971",
+   "event_id": "CH1-968",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -15550,7 +15502,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-972",
+   "event_id": "CH1-969",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -15566,7 +15518,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-973",
+   "event_id": "CH1-970",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -15582,7 +15534,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-974",
+   "event_id": "CH1-971",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -15598,7 +15550,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-975",
+   "event_id": "CH1-972",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -15614,7 +15566,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-976",
+   "event_id": "CH1-973",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -15630,7 +15582,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-977",
+   "event_id": "CH1-974",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -15646,7 +15598,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-978",
+   "event_id": "CH1-975",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -15662,7 +15614,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-979",
+   "event_id": "CH1-976",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -15678,7 +15630,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-980",
+   "event_id": "CH1-977",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -15694,7 +15646,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-981",
+   "event_id": "CH1-978",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -15710,7 +15662,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-982",
+   "event_id": "CH1-979",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -15726,7 +15678,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-983",
+   "event_id": "CH1-980",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -15742,7 +15694,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-984",
+   "event_id": "CH1-981",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -15758,7 +15710,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-985",
+   "event_id": "CH1-982",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -15774,7 +15726,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-986",
+   "event_id": "CH1-983",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -15790,13 +15742,13 @@
    "note": null
   },
   {
-   "event_id": "CH1-987",
+   "event_id": "CH1-984",
    "type": "bumper",
    "title": "YOwen TV bumper 9:30 pm",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-38-2130.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-38-2130.mp4?v=3.0.33",
    "start_s": 77400,
    "start_label": "9:30 pm",
    "duration": 24,
@@ -15806,7 +15758,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-988",
+   "event_id": "CH1-985",
    "type": "rating",
    "title": "Rated TV-G",
    "show": null,
@@ -15822,7 +15774,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-989",
+   "event_id": "CH1-986",
    "type": "program",
    "title": "Owen Games — Pokémon Sword for Nintendo Switch",
    "show": "Owen Games",
@@ -15838,7 +15790,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-990",
+   "event_id": "CH1-987",
    "type": "program",
    "title": "Owen Games — Pokémon Sword for Nintendo Switch",
    "show": "Owen Games",
@@ -15854,7 +15806,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-991",
+   "event_id": "CH1-988",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -15870,7 +15822,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-992",
+   "event_id": "CH1-989",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -15886,7 +15838,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-993",
+   "event_id": "CH1-990",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -15902,7 +15854,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-994",
+   "event_id": "CH1-991",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -15918,7 +15870,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-995",
+   "event_id": "CH1-992",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -15934,7 +15886,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-996",
+   "event_id": "CH1-993",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -15950,7 +15902,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-997",
+   "event_id": "CH1-994",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -15966,7 +15918,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-998",
+   "event_id": "CH1-995",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -15982,7 +15934,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-999",
+   "event_id": "CH1-996",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -15998,7 +15950,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1000",
+   "event_id": "CH1-997",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -16014,7 +15966,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1001",
+   "event_id": "CH1-998",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -16030,7 +15982,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1002",
+   "event_id": "CH1-999",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -16046,7 +15998,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1003",
+   "event_id": "CH1-1000",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -16062,7 +16014,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1004",
+   "event_id": "CH1-1001",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -16078,7 +16030,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1005",
+   "event_id": "CH1-1002",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -16094,13 +16046,13 @@
    "note": null
   },
   {
-   "event_id": "CH1-1006",
+   "event_id": "CH1-1003",
    "type": "bumper",
    "title": "YOwen TV bumper 10:00 pm",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-39-2200.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-39-2200.mp4?v=3.0.33",
    "start_s": 79200,
    "start_label": "10:00 pm",
    "duration": 24,
@@ -16110,7 +16062,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1007",
+   "event_id": "CH1-1004",
    "type": "rating",
    "title": "Rated TV-G",
    "show": null,
@@ -16126,7 +16078,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1008",
+   "event_id": "CH1-1005",
    "type": "program",
    "title": "Owen Games — Monopoly for Nintendo Switch",
    "show": "Owen Games",
@@ -16142,7 +16094,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1009",
+   "event_id": "CH1-1006",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -16158,7 +16110,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1010",
+   "event_id": "CH1-1007",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -16174,7 +16126,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1011",
+   "event_id": "CH1-1008",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -16190,7 +16142,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1012",
+   "event_id": "CH1-1009",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -16206,7 +16158,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1013",
+   "event_id": "CH1-1010",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -16222,7 +16174,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1014",
+   "event_id": "CH1-1011",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -16238,7 +16190,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1015",
+   "event_id": "CH1-1012",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -16254,7 +16206,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1016",
+   "event_id": "CH1-1013",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -16270,7 +16222,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1017",
+   "event_id": "CH1-1014",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -16286,7 +16238,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1018",
+   "event_id": "CH1-1015",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -16302,7 +16254,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1019",
+   "event_id": "CH1-1016",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -16318,7 +16270,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1020",
+   "event_id": "CH1-1017",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -16334,7 +16286,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1021",
+   "event_id": "CH1-1018",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -16350,7 +16302,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1022",
+   "event_id": "CH1-1019",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -16366,7 +16318,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1023",
+   "event_id": "CH1-1020",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -16382,7 +16334,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1024",
+   "event_id": "CH1-1021",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -16398,7 +16350,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1025",
+   "event_id": "CH1-1022",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -16414,7 +16366,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1026",
+   "event_id": "CH1-1023",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -16430,7 +16382,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1027",
+   "event_id": "CH1-1024",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -16446,7 +16398,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1028",
+   "event_id": "CH1-1025",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -16462,7 +16414,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1029",
+   "event_id": "CH1-1026",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -16478,7 +16430,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1030",
+   "event_id": "CH1-1027",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -16494,7 +16446,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1031",
+   "event_id": "CH1-1028",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -16510,7 +16462,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1032",
+   "event_id": "CH1-1029",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -16526,7 +16478,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1033",
+   "event_id": "CH1-1030",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -16542,7 +16494,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1034",
+   "event_id": "CH1-1031",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -16558,7 +16510,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1035",
+   "event_id": "CH1-1032",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -16574,7 +16526,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1036",
+   "event_id": "CH1-1033",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -16590,13 +16542,13 @@
    "note": null
   },
   {
-   "event_id": "CH1-1037",
+   "event_id": "CH1-1034",
    "type": "bumper",
    "title": "YOwen TV bumper 10:30 pm",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-40-2230.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-40-2230.mp4?v=3.0.33",
    "start_s": 81000,
    "start_label": "10:30 pm",
    "duration": 24,
@@ -16606,7 +16558,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1038",
+   "event_id": "CH1-1035",
    "type": "rating",
    "title": "Rated TV-MA",
    "show": null,
@@ -16622,7 +16574,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1039",
+   "event_id": "CH1-1036",
    "type": "program",
    "title": "Bangor, Maine — S2 E1 · Demolition on I-395",
    "show": "Bangor, Maine",
@@ -16638,7 +16590,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1040",
+   "event_id": "CH1-1037",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -16654,7 +16606,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1041",
+   "event_id": "CH1-1038",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -16670,7 +16622,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1042",
+   "event_id": "CH1-1039",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -16686,7 +16638,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1043",
+   "event_id": "CH1-1040",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -16702,7 +16654,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1044",
+   "event_id": "CH1-1041",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -16718,7 +16670,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1045",
+   "event_id": "CH1-1042",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -16734,7 +16686,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1046",
+   "event_id": "CH1-1043",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -16750,7 +16702,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1047",
+   "event_id": "CH1-1044",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -16766,7 +16718,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1048",
+   "event_id": "CH1-1045",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -16782,7 +16734,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1049",
+   "event_id": "CH1-1046",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -16798,7 +16750,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1050",
+   "event_id": "CH1-1047",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -16814,7 +16766,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1051",
+   "event_id": "CH1-1048",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -16830,7 +16782,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1052",
+   "event_id": "CH1-1049",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -16846,7 +16798,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1053",
+   "event_id": "CH1-1050",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -16862,7 +16814,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1054",
+   "event_id": "CH1-1051",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -16878,7 +16830,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1055",
+   "event_id": "CH1-1052",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -16894,7 +16846,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1056",
+   "event_id": "CH1-1053",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -16910,7 +16862,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1057",
+   "event_id": "CH1-1054",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -16926,7 +16878,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1058",
+   "event_id": "CH1-1055",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -16942,7 +16894,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1059",
+   "event_id": "CH1-1056",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -16958,7 +16910,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1060",
+   "event_id": "CH1-1057",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -16974,7 +16926,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1061",
+   "event_id": "CH1-1058",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -16990,7 +16942,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1062",
+   "event_id": "CH1-1059",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -17006,7 +16958,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1063",
+   "event_id": "CH1-1060",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -17022,7 +16974,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1064",
+   "event_id": "CH1-1061",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -17038,7 +16990,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1065",
+   "event_id": "CH1-1062",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -17054,7 +17006,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1066",
+   "event_id": "CH1-1063",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -17070,7 +17022,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1067",
+   "event_id": "CH1-1064",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -17086,7 +17038,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1068",
+   "event_id": "CH1-1065",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -17102,7 +17054,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1069",
+   "event_id": "CH1-1066",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -17118,7 +17070,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1070",
+   "event_id": "CH1-1067",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -17134,7 +17086,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1071",
+   "event_id": "CH1-1068",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -17150,13 +17102,13 @@
    "note": null
   },
   {
-   "event_id": "CH1-1072",
+   "event_id": "CH1-1069",
    "type": "bumper",
    "title": "YOwen TV bumper 11:00 pm",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/bumpers/bumper-41-2300.mp4?v=3.0.32",
+   "asset": "media/bumpers/bumper-41-2300.mp4?v=3.0.33",
    "start_s": 82800,
    "start_label": "11:00 pm",
    "duration": 24,
@@ -17166,7 +17118,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1073",
+   "event_id": "CH1-1070",
    "type": "rating",
    "title": "Rated TV-G",
    "show": null,
@@ -17182,7 +17134,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1074",
+   "event_id": "CH1-1071",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -17198,7 +17150,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1075",
+   "event_id": "CH1-1072",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -17214,7 +17166,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1076",
+   "event_id": "CH1-1073",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -17230,7 +17182,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1077",
+   "event_id": "CH1-1074",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -17246,7 +17198,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1078",
+   "event_id": "CH1-1075",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -17262,7 +17214,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1079",
+   "event_id": "CH1-1076",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -17278,7 +17230,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1080",
+   "event_id": "CH1-1077",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -17294,7 +17246,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1081",
+   "event_id": "CH1-1078",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -17310,7 +17262,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1082",
+   "event_id": "CH1-1079",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -17326,7 +17278,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1083",
+   "event_id": "CH1-1080",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -17342,7 +17294,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1084",
+   "event_id": "CH1-1081",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -17358,7 +17310,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1085",
+   "event_id": "CH1-1082",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -17374,7 +17326,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1086",
+   "event_id": "CH1-1083",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -17390,7 +17342,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1087",
+   "event_id": "CH1-1084",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -17406,7 +17358,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1088",
+   "event_id": "CH1-1085",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -17422,7 +17374,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1089",
+   "event_id": "CH1-1086",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -17438,7 +17390,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1090",
+   "event_id": "CH1-1087",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -17454,7 +17406,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1091",
+   "event_id": "CH1-1088",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -17470,7 +17422,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1092",
+   "event_id": "CH1-1089",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -17486,7 +17438,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1093",
+   "event_id": "CH1-1090",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -17502,7 +17454,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1094",
+   "event_id": "CH1-1091",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -17518,7 +17470,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1095",
+   "event_id": "CH1-1092",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -17534,7 +17486,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1096",
+   "event_id": "CH1-1093",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -17550,7 +17502,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1097",
+   "event_id": "CH1-1094",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -17566,7 +17518,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1098",
+   "event_id": "CH1-1095",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -17582,7 +17534,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1099",
+   "event_id": "CH1-1096",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -17598,7 +17550,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1100",
+   "event_id": "CH1-1097",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -17614,7 +17566,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1101",
+   "event_id": "CH1-1098",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -17630,7 +17582,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1102",
+   "event_id": "CH1-1099",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -17646,7 +17598,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1103",
+   "event_id": "CH1-1100",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -17662,7 +17614,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1104",
+   "event_id": "CH1-1101",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -17678,7 +17630,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1105",
+   "event_id": "CH1-1102",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -17694,7 +17646,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1106",
+   "event_id": "CH1-1103",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -17710,7 +17662,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1107",
+   "event_id": "CH1-1104",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -17726,7 +17678,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1108",
+   "event_id": "CH1-1105",
    "type": "weather",
    "title": "Combined Weather — Acadia Weather + Weather in the NMW",
    "show": "Acadia Weather",
@@ -17742,7 +17694,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1109",
+   "event_id": "CH1-1106",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -17758,7 +17710,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1110",
+   "event_id": "CH1-1107",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -17774,7 +17726,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1111",
+   "event_id": "CH1-1108",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -17790,7 +17742,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1112",
+   "event_id": "CH1-1109",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -17806,7 +17758,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1113",
+   "event_id": "CH1-1110",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 8",
    "show": "YOwen Shorts",
@@ -17822,7 +17774,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1114",
+   "event_id": "CH1-1111",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · #2025recap",
    "show": "YOwen Shorts",
@@ -17838,7 +17790,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1115",
+   "event_id": "CH1-1112",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 9",
    "show": "YOwen Shorts",
@@ -17854,7 +17806,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1116",
+   "event_id": "CH1-1113",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
    "show": "YOwen Shorts",
@@ -17870,7 +17822,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1117",
+   "event_id": "CH1-1114",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 10",
    "show": "YOwen Shorts",
@@ -17886,7 +17838,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1118",
+   "event_id": "CH1-1115",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
    "show": "YOwen Shorts",
@@ -17902,7 +17854,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1119",
+   "event_id": "CH1-1116",
    "type": "ceremony",
    "title": "Sign-Off Ceremony — Announcement",
    "show": null,
@@ -17918,7 +17870,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1120",
+   "event_id": "CH1-1117",
    "type": "ceremony",
    "title": "National Anthem of the United States",
    "show": null,
@@ -17934,7 +17886,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1121",
+   "event_id": "CH1-1118",
    "type": "ceremony",
    "title": "National Anthem of Canada",
    "show": null,
@@ -17950,7 +17902,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1122",
+   "event_id": "CH1-1119",
    "type": "ceremony",
    "title": "Nightly Closing Prayer — Psalm 4:8",
    "show": null,
@@ -17966,7 +17918,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1123",
+   "event_id": "CH1-1120",
    "type": "ceremony",
    "title": "YOwen TV Station Identification",
    "show": null,
@@ -17982,7 +17934,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1124",
+   "event_id": "CH1-1121",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -17998,7 +17950,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1125",
+   "event_id": "CH1-1122",
    "type": "promo",
    "title": "YOwen TV — Your entertainment. Your channel.",
    "show": null,
@@ -18014,7 +17966,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1126",
+   "event_id": "CH1-1123",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
    "show": "YOwen Shorts",
@@ -18030,7 +17982,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1127",
+   "event_id": "CH1-1124",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
    "show": "YOwen Shorts",
@@ -18046,7 +17998,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1128",
+   "event_id": "CH1-1125",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 1",
    "show": "YOwen Shorts",
@@ -18062,7 +18014,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1129",
+   "event_id": "CH1-1126",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
    "show": "YOwen Shorts",
@@ -18078,7 +18030,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1130",
+   "event_id": "CH1-1127",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 2",
    "show": "YOwen Shorts",
@@ -18094,7 +18046,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1131",
+   "event_id": "CH1-1128",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
    "show": "YOwen Shorts",
@@ -18110,7 +18062,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1132",
+   "event_id": "CH1-1129",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 3",
    "show": "YOwen Shorts",
@@ -18126,7 +18078,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1133",
+   "event_id": "CH1-1130",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
    "show": "YOwen Shorts",
@@ -18142,7 +18094,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1134",
+   "event_id": "CH1-1131",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 4",
    "show": "YOwen Shorts",
@@ -18158,7 +18110,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1135",
+   "event_id": "CH1-1132",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
    "show": "YOwen Shorts",
@@ -18174,7 +18126,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1136",
+   "event_id": "CH1-1133",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 5",
    "show": "YOwen Shorts",
@@ -18190,7 +18142,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1137",
+   "event_id": "CH1-1134",
    "type": "promo",
    "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
    "show": "YOwen Shorts",
@@ -18206,7 +18158,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1138",
+   "event_id": "CH1-1135",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 6",
    "show": "YOwen Shorts",
@@ -18222,7 +18174,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1139",
+   "event_id": "CH1-1136",
    "type": "promo",
    "title": "Ad Break Short — @huntingmasters · This was when I was young…",
    "show": "YOwen Shorts",
@@ -18238,7 +18190,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1140",
+   "event_id": "CH1-1137",
    "type": "promo",
    "title": "Ad Break Short — YOwen upload 7",
    "show": "YOwen Shorts",
@@ -18254,7 +18206,7 @@
    "note": null
   },
   {
-   "event_id": "CH1-1141",
+   "event_id": "CH1-1138",
    "type": "promo",
    "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
    "show": "YOwen Shorts",
@@ -18494,7 +18446,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-01-0300.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-01-0300.mp4?v=3.0.33",
      "start_s": 10800,
      "start_label": "3:00 am",
      "duration": 24,
@@ -18612,7 +18564,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-02-0330.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-02-0330.mp4?v=3.0.33",
      "start_s": 12600,
      "start_label": "3:30 am",
      "duration": 24,
@@ -18682,7 +18634,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-03-0400.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-03-0400.mp4?v=3.0.33",
      "start_s": 14400,
      "start_label": "4:00 am",
      "duration": 24,
@@ -19680,7 +19632,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-04-0430.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-04-0430.mp4?v=3.0.33",
      "start_s": 16200,
      "start_label": "4:30 am",
      "duration": 24,
@@ -19814,7 +19766,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-05-0500.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-05-0500.mp4?v=3.0.33",
      "start_s": 18000,
      "start_label": "5:00 am",
      "duration": 24,
@@ -20316,7 +20268,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-06-0530.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-06-0530.mp4?v=3.0.33",
      "start_s": 19800,
      "start_label": "5:30 am",
      "duration": 24,
@@ -20594,7 +20546,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-07-0600.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-07-0600.mp4?v=3.0.33",
      "start_s": 21600,
      "start_label": "6:00 am",
      "duration": 24,
@@ -21208,7 +21160,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-08-0630.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-08-0630.mp4?v=3.0.33",
      "start_s": 23400,
      "start_label": "6:30 am",
      "duration": 24,
@@ -22014,7 +21966,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-09-0700.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-09-0700.mp4?v=3.0.33",
      "start_s": 25200,
      "start_label": "7:00 am",
      "duration": 24,
@@ -23028,7 +22980,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-10-0730.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-10-0730.mp4?v=3.0.33",
      "start_s": 27000,
      "start_label": "7:30 am",
      "duration": 24,
@@ -24048,7 +24000,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-12-0830.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-12-0830.mp4?v=3.0.33",
      "start_s": 30600,
      "start_label": "8:30 am",
      "duration": 24,
@@ -25196,7 +25148,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-14-0930.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-14-0930.mp4?v=3.0.33",
      "start_s": 34200,
      "start_label": "9:30 am",
      "duration": 24,
@@ -26168,7 +26120,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-16-1030.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-16-1030.mp4?v=3.0.33",
      "start_s": 37800,
      "start_label": "10:30 am",
      "duration": 24,
@@ -27300,7 +27252,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-18-1130.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-18-1130.mp4?v=3.0.33",
      "start_s": 41400,
      "start_label": "11:30 am",
      "duration": 24,
@@ -27472,7 +27424,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-20-1230.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-20-1230.mp4?v=3.0.33",
      "start_s": 45000,
      "start_label": "12:30 pm",
      "duration": 24,
@@ -27542,7 +27494,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-21-1300.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-21-1300.mp4?v=3.0.33",
      "start_s": 46800,
      "start_label": "1:00 pm",
      "duration": 24,
@@ -28604,7 +28556,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-22-1330.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-22-1330.mp4?v=3.0.33",
      "start_s": 48600,
      "start_label": "1:30 pm",
      "duration": 24,
@@ -28658,7 +28610,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-23-1400.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-23-1400.mp4?v=3.0.33",
      "start_s": 50400,
      "start_label": "2:00 pm",
      "duration": 24,
@@ -29096,7 +29048,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-24-1430.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-24-1430.mp4?v=3.0.33",
      "start_s": 52200,
      "start_label": "2:30 pm",
      "duration": 24,
@@ -29374,7 +29326,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-25-1500.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-25-1500.mp4?v=3.0.33",
      "start_s": 54000,
      "start_label": "3:00 pm",
      "duration": 24,
@@ -30324,7 +30276,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-26-1530.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-26-1530.mp4?v=3.0.33",
      "start_s": 55800,
      "start_label": "3:30 pm",
      "duration": 24,
@@ -30890,7 +30842,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-27-1600.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-27-1600.mp4?v=3.0.33",
      "start_s": 57600,
      "start_label": "4:00 pm",
      "duration": 24,
@@ -31424,7 +31376,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-28-1630.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-28-1630.mp4?v=3.0.33",
      "start_s": 59400,
      "start_label": "4:30 pm",
      "duration": 24,
@@ -32054,7 +32006,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-29-1700.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-29-1700.mp4?v=3.0.33",
      "start_s": 61200,
      "start_label": "5:00 pm",
      "duration": 24,
@@ -32172,7 +32124,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-30-1730.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-30-1730.mp4?v=3.0.33",
      "start_s": 63000,
      "start_label": "5:30 pm",
      "duration": 24,
@@ -32322,7 +32274,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-31-1800.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-31-1800.mp4?v=3.0.33",
      "start_s": 64800,
      "start_label": "6:00 pm",
      "duration": 24,
@@ -32424,7 +32376,7 @@
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-32-1830.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-32-1830.mp4?v=3.0.33",
      "start_s": 66600,
      "start_label": "6:30 pm",
      "duration": 24,
@@ -32515,86 +32467,38 @@
     },
     {
      "event_id": "CH1-866",
-     "type": "promo",
-     "title": "YOwen TV — Your entertainment. Your channel.",
-     "show": null,
+     "type": "program",
+     "title": "An 2012 Christmas",
+     "show": "YOwen Specials",
      "episode": null,
-     "rating": null,
-     "asset": "media/promo-yowen-house.mp4",
+     "rating": "TV-G",
+     "asset": "media/an-2012-christmas.mp4",
      "start_s": 67993.075,
      "start_label": "6:53 pm",
-     "duration": 30.0,
+     "duration": 134.5,
      "trimmed_filler": false,
      "asset_start_s": 0,
      "loop": false,
-     "note": null
+     "note": "Christmas slideshow, 24 photos"
     },
     {
      "event_id": "CH1-867",
-     "type": "promo",
-     "title": "YOwen TV — Your entertainment. Your channel.",
-     "show": null,
-     "episode": null,
-     "rating": null,
-     "asset": "media/promo-yowen-house.mp4",
-     "start_s": 68023.075,
-     "start_label": "6:53 pm",
-     "duration": 30.0,
-     "trimmed_filler": false,
-     "asset_start_s": 0,
-     "loop": false,
-     "note": null
-    },
-    {
-     "event_id": "CH1-868",
-     "type": "promo",
-     "title": "Ad Break Short — YOwen upload 7",
-     "show": "YOwen Shorts",
-     "episode": null,
-     "rating": null,
-     "asset": "media/promo-short-upload-7.mp4",
-     "start_s": 68053.075,
-     "start_label": "6:54 pm",
-     "duration": 21.783,
-     "trimmed_filler": false,
-     "asset_start_s": 0,
-     "loop": false,
-     "note": null
-    },
-    {
-     "event_id": "CH1-869",
-     "type": "promo",
-     "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
-     "show": "YOwen Shorts",
-     "episode": null,
-     "rating": null,
-     "asset": "media/promo-short-yowen-3.mp4",
-     "start_s": 68074.858,
-     "start_label": "6:54 pm",
-     "duration": 18.5,
-     "trimmed_filler": false,
-     "asset_start_s": 0,
-     "loop": false,
-     "note": null
-    },
-    {
-     "event_id": "CH1-870",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
      "episode": null,
      "rating": null,
      "asset": "media/promo-short-upload-8.mp4",
-     "start_s": 68093.358,
-     "start_label": "6:54 pm",
-     "duration": 40.883,
+     "start_s": 68127.575,
+     "start_label": "6:55 pm",
+     "duration": 6.665999999995812,
      "trimmed_filler": false,
-     "asset_start_s": 0,
+     "asset_start_s": 34.21700000000419,
      "loop": false,
      "note": null
     },
     {
-     "event_id": "CH1-871",
+     "event_id": "CH1-868",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -32610,7 +32514,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-872",
+     "event_id": "CH1-869",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -32626,7 +32530,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-873",
+     "event_id": "CH1-870",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -32642,7 +32546,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-874",
+     "event_id": "CH1-871",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -32658,7 +32562,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-875",
+     "event_id": "CH1-872",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -32674,7 +32578,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-876",
+     "event_id": "CH1-873",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -32690,7 +32594,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-877",
+     "event_id": "CH1-874",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -32706,7 +32610,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-878",
+     "event_id": "CH1-875",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -32722,7 +32626,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-879",
+     "event_id": "CH1-876",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -32738,7 +32642,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-880",
+     "event_id": "CH1-877",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -32754,7 +32658,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-881",
+     "event_id": "CH1-878",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -32763,7 +32667,7 @@
      "asset": "media/promo-short-avgeek-1.mp4",
      "start_s": 68390.88,
      "start_label": "6:59 pm",
-     "duration": 9.12,
+     "duration": 9.119999999995343,
      "trimmed_filler": true,
      "asset_start_s": 0,
      "loop": false,
@@ -32776,13 +32680,13 @@
    "start_label": "7:00 pm",
    "events": [
     {
-     "event_id": "CH1-882",
+     "event_id": "CH1-879",
      "type": "bumper",
      "title": "YOwen TV bumper 7:00 pm",
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-33-1900.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-33-1900.mp4?v=3.0.33",
      "start_s": 68400,
      "start_label": "7:00 pm",
      "duration": 24,
@@ -32792,7 +32696,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-883",
+     "event_id": "CH1-880",
      "type": "rating",
      "title": "Rated TV-G",
      "show": null,
@@ -32808,7 +32712,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-884",
+     "event_id": "CH1-881",
      "type": "weather",
      "title": "YOwen News — The Evening Report · Acadia Weather Outlook",
      "show": "YOwen News",
@@ -32824,7 +32728,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-885",
+     "event_id": "CH1-882",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -32840,7 +32744,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-886",
+     "event_id": "CH1-883",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -32856,7 +32760,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-887",
+     "event_id": "CH1-884",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -32872,7 +32776,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-888",
+     "event_id": "CH1-885",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -32888,7 +32792,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-889",
+     "event_id": "CH1-886",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -32904,7 +32808,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-890",
+     "event_id": "CH1-887",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -32920,7 +32824,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-891",
+     "event_id": "CH1-888",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -32936,7 +32840,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-892",
+     "event_id": "CH1-889",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -32952,7 +32856,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-893",
+     "event_id": "CH1-890",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -32968,7 +32872,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-894",
+     "event_id": "CH1-891",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -32984,7 +32888,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-895",
+     "event_id": "CH1-892",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -33000,7 +32904,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-896",
+     "event_id": "CH1-893",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -33016,7 +32920,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-897",
+     "event_id": "CH1-894",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -33032,7 +32936,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-898",
+     "event_id": "CH1-895",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -33048,7 +32952,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-899",
+     "event_id": "CH1-896",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -33064,7 +32968,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-900",
+     "event_id": "CH1-897",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -33080,7 +32984,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-901",
+     "event_id": "CH1-898",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -33096,7 +33000,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-902",
+     "event_id": "CH1-899",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -33112,7 +33016,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-903",
+     "event_id": "CH1-900",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -33128,7 +33032,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-904",
+     "event_id": "CH1-901",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -33144,7 +33048,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-905",
+     "event_id": "CH1-902",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -33160,7 +33064,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-906",
+     "event_id": "CH1-903",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -33176,7 +33080,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-907",
+     "event_id": "CH1-904",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -33192,7 +33096,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-908",
+     "event_id": "CH1-905",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -33208,7 +33112,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-909",
+     "event_id": "CH1-906",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -33224,7 +33128,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-910",
+     "event_id": "CH1-907",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -33240,7 +33144,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-911",
+     "event_id": "CH1-908",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -33256,7 +33160,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-912",
+     "event_id": "CH1-909",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -33272,7 +33176,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-913",
+     "event_id": "CH1-910",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -33288,7 +33192,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-914",
+     "event_id": "CH1-911",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -33304,7 +33208,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-915",
+     "event_id": "CH1-912",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -33320,7 +33224,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-916",
+     "event_id": "CH1-913",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -33336,7 +33240,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-917",
+     "event_id": "CH1-914",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -33352,7 +33256,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-918",
+     "event_id": "CH1-915",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -33368,7 +33272,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-919",
+     "event_id": "CH1-916",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -33384,7 +33288,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-920",
+     "event_id": "CH1-917",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -33400,7 +33304,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-921",
+     "event_id": "CH1-918",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -33416,7 +33320,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-922",
+     "event_id": "CH1-919",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -33432,7 +33336,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-923",
+     "event_id": "CH1-920",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -33448,7 +33352,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-924",
+     "event_id": "CH1-921",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -33464,7 +33368,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-925",
+     "event_id": "CH1-922",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -33480,7 +33384,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-926",
+     "event_id": "CH1-923",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -33496,7 +33400,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-927",
+     "event_id": "CH1-924",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -33512,7 +33416,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-928",
+     "event_id": "CH1-925",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -33528,7 +33432,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-929",
+     "event_id": "CH1-926",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -33544,7 +33448,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-930",
+     "event_id": "CH1-927",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -33560,7 +33464,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-931",
+     "event_id": "CH1-928",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -33576,7 +33480,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-932",
+     "event_id": "CH1-929",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -33592,7 +33496,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-933",
+     "event_id": "CH1-930",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -33608,7 +33512,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-934",
+     "event_id": "CH1-931",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -33624,7 +33528,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-935",
+     "event_id": "CH1-932",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -33640,7 +33544,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-936",
+     "event_id": "CH1-933",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -33656,7 +33560,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-937",
+     "event_id": "CH1-934",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -33672,7 +33576,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-938",
+     "event_id": "CH1-935",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -33688,7 +33592,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-939",
+     "event_id": "CH1-936",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -33704,7 +33608,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-940",
+     "event_id": "CH1-937",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -33720,7 +33624,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-941",
+     "event_id": "CH1-938",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -33736,7 +33640,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-942",
+     "event_id": "CH1-939",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -33752,7 +33656,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-943",
+     "event_id": "CH1-940",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -33774,13 +33678,13 @@
    "start_label": "7:30 pm",
    "events": [
     {
-     "event_id": "CH1-944",
+     "event_id": "CH1-941",
      "type": "bumper",
      "title": "YOwen TV bumper 7:30 pm",
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-34-1930.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-34-1930.mp4?v=3.0.33",
      "start_s": 70200,
      "start_label": "7:30 pm",
      "duration": 24,
@@ -33790,7 +33694,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-945",
+     "event_id": "CH1-942",
      "type": "rating",
      "title": "Rated TV-PG",
      "show": null,
@@ -33806,7 +33710,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-946",
+     "event_id": "CH1-943",
      "type": "program",
      "title": "ACADIA: The Story of a People",
      "show": "YOwen Studios",
@@ -33822,7 +33726,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-947",
+     "event_id": "CH1-944",
      "type": "program",
      "title": "ACADIA: The Story of a People",
      "show": "YOwen Studios",
@@ -33844,7 +33748,7 @@
    "start_label": "8:00 pm",
    "events": [
     {
-     "event_id": "CH1-948",
+     "event_id": "CH1-945",
      "type": "program",
      "title": "ACADIA: The Story of a People",
      "show": "YOwen Studios",
@@ -33860,7 +33764,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-949",
+     "event_id": "CH1-946",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -33876,7 +33780,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-950",
+     "event_id": "CH1-947",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -33892,7 +33796,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-951",
+     "event_id": "CH1-948",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -33908,7 +33812,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-952",
+     "event_id": "CH1-949",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -33924,7 +33828,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-953",
+     "event_id": "CH1-950",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -33940,7 +33844,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-954",
+     "event_id": "CH1-951",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -33962,13 +33866,13 @@
    "start_label": "8:30 pm",
    "events": [
     {
-     "event_id": "CH1-955",
+     "event_id": "CH1-952",
      "type": "bumper",
      "title": "YOwen TV bumper 8:30 pm",
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-36-2030.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-36-2030.mp4?v=3.0.33",
      "start_s": 73800,
      "start_label": "8:30 pm",
      "duration": 24,
@@ -33978,7 +33882,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-956",
+     "event_id": "CH1-953",
      "type": "rating",
      "title": "Rated TV-G",
      "show": null,
@@ -33994,7 +33898,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-957",
+     "event_id": "CH1-954",
      "type": "program",
      "title": "Owen Games — Brookhaven on Roblox 2",
      "show": "Owen Games",
@@ -34010,7 +33914,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-958",
+     "event_id": "CH1-955",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -34026,7 +33930,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-959",
+     "event_id": "CH1-956",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -34042,7 +33946,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-960",
+     "event_id": "CH1-957",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -34058,7 +33962,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-961",
+     "event_id": "CH1-958",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -34074,7 +33978,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-962",
+     "event_id": "CH1-959",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -34096,13 +34000,13 @@
    "start_label": "9:00 pm",
    "events": [
     {
-     "event_id": "CH1-963",
+     "event_id": "CH1-960",
      "type": "bumper",
      "title": "YOwen TV bumper 9:00 pm",
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-37-2100.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-37-2100.mp4?v=3.0.33",
      "start_s": 75600,
      "start_label": "9:00 pm",
      "duration": 24,
@@ -34112,7 +34016,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-964",
+     "event_id": "CH1-961",
      "type": "rating",
      "title": "Rated TV-G",
      "show": null,
@@ -34128,7 +34032,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-965",
+     "event_id": "CH1-962",
      "type": "program",
      "title": "Owen Games — Brookhaven on Roblox",
      "show": "Owen Games",
@@ -34144,7 +34048,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-966",
+     "event_id": "CH1-963",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -34160,7 +34064,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-967",
+     "event_id": "CH1-964",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -34176,7 +34080,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-968",
+     "event_id": "CH1-965",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -34192,7 +34096,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-969",
+     "event_id": "CH1-966",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -34208,7 +34112,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-970",
+     "event_id": "CH1-967",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -34224,7 +34128,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-971",
+     "event_id": "CH1-968",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -34240,7 +34144,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-972",
+     "event_id": "CH1-969",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -34256,7 +34160,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-973",
+     "event_id": "CH1-970",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -34272,7 +34176,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-974",
+     "event_id": "CH1-971",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -34288,7 +34192,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-975",
+     "event_id": "CH1-972",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -34304,7 +34208,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-976",
+     "event_id": "CH1-973",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -34320,7 +34224,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-977",
+     "event_id": "CH1-974",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -34336,7 +34240,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-978",
+     "event_id": "CH1-975",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -34352,7 +34256,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-979",
+     "event_id": "CH1-976",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -34368,7 +34272,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-980",
+     "event_id": "CH1-977",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -34384,7 +34288,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-981",
+     "event_id": "CH1-978",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -34400,7 +34304,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-982",
+     "event_id": "CH1-979",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -34416,7 +34320,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-983",
+     "event_id": "CH1-980",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -34432,7 +34336,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-984",
+     "event_id": "CH1-981",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -34448,7 +34352,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-985",
+     "event_id": "CH1-982",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -34464,7 +34368,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-986",
+     "event_id": "CH1-983",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -34486,13 +34390,13 @@
    "start_label": "9:30 pm",
    "events": [
     {
-     "event_id": "CH1-987",
+     "event_id": "CH1-984",
      "type": "bumper",
      "title": "YOwen TV bumper 9:30 pm",
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-38-2130.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-38-2130.mp4?v=3.0.33",
      "start_s": 77400,
      "start_label": "9:30 pm",
      "duration": 24,
@@ -34502,7 +34406,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-988",
+     "event_id": "CH1-985",
      "type": "rating",
      "title": "Rated TV-G",
      "show": null,
@@ -34518,7 +34422,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-989",
+     "event_id": "CH1-986",
      "type": "program",
      "title": "Owen Games — Pokémon Sword for Nintendo Switch",
      "show": "Owen Games",
@@ -34534,7 +34438,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-990",
+     "event_id": "CH1-987",
      "type": "program",
      "title": "Owen Games — Pokémon Sword for Nintendo Switch",
      "show": "Owen Games",
@@ -34550,7 +34454,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-991",
+     "event_id": "CH1-988",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -34566,7 +34470,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-992",
+     "event_id": "CH1-989",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -34582,7 +34486,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-993",
+     "event_id": "CH1-990",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -34598,7 +34502,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-994",
+     "event_id": "CH1-991",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -34614,7 +34518,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-995",
+     "event_id": "CH1-992",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -34630,7 +34534,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-996",
+     "event_id": "CH1-993",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -34646,7 +34550,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-997",
+     "event_id": "CH1-994",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -34662,7 +34566,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-998",
+     "event_id": "CH1-995",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -34678,7 +34582,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-999",
+     "event_id": "CH1-996",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -34694,7 +34598,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1000",
+     "event_id": "CH1-997",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -34710,7 +34614,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1001",
+     "event_id": "CH1-998",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -34726,7 +34630,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1002",
+     "event_id": "CH1-999",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -34742,7 +34646,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1003",
+     "event_id": "CH1-1000",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -34758,7 +34662,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1004",
+     "event_id": "CH1-1001",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -34774,7 +34678,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1005",
+     "event_id": "CH1-1002",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -34796,13 +34700,13 @@
    "start_label": "10:00 pm",
    "events": [
     {
-     "event_id": "CH1-1006",
+     "event_id": "CH1-1003",
      "type": "bumper",
      "title": "YOwen TV bumper 10:00 pm",
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-39-2200.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-39-2200.mp4?v=3.0.33",
      "start_s": 79200,
      "start_label": "10:00 pm",
      "duration": 24,
@@ -34812,7 +34716,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1007",
+     "event_id": "CH1-1004",
      "type": "rating",
      "title": "Rated TV-G",
      "show": null,
@@ -34828,7 +34732,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1008",
+     "event_id": "CH1-1005",
      "type": "program",
      "title": "Owen Games — Monopoly for Nintendo Switch",
      "show": "Owen Games",
@@ -34844,7 +34748,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1009",
+     "event_id": "CH1-1006",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -34860,7 +34764,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1010",
+     "event_id": "CH1-1007",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -34876,7 +34780,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1011",
+     "event_id": "CH1-1008",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -34892,7 +34796,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1012",
+     "event_id": "CH1-1009",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -34908,7 +34812,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1013",
+     "event_id": "CH1-1010",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -34924,7 +34828,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1014",
+     "event_id": "CH1-1011",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -34940,7 +34844,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1015",
+     "event_id": "CH1-1012",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -34956,7 +34860,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1016",
+     "event_id": "CH1-1013",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -34972,7 +34876,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1017",
+     "event_id": "CH1-1014",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -34988,7 +34892,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1018",
+     "event_id": "CH1-1015",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -35004,7 +34908,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1019",
+     "event_id": "CH1-1016",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -35020,7 +34924,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1020",
+     "event_id": "CH1-1017",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -35036,7 +34940,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1021",
+     "event_id": "CH1-1018",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -35052,7 +34956,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1022",
+     "event_id": "CH1-1019",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -35068,7 +34972,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1023",
+     "event_id": "CH1-1020",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -35084,7 +34988,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1024",
+     "event_id": "CH1-1021",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -35100,7 +35004,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1025",
+     "event_id": "CH1-1022",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -35116,7 +35020,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1026",
+     "event_id": "CH1-1023",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -35132,7 +35036,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1027",
+     "event_id": "CH1-1024",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -35148,7 +35052,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1028",
+     "event_id": "CH1-1025",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -35164,7 +35068,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1029",
+     "event_id": "CH1-1026",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -35180,7 +35084,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1030",
+     "event_id": "CH1-1027",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -35196,7 +35100,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1031",
+     "event_id": "CH1-1028",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -35212,7 +35116,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1032",
+     "event_id": "CH1-1029",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -35228,7 +35132,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1033",
+     "event_id": "CH1-1030",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -35244,7 +35148,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1034",
+     "event_id": "CH1-1031",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -35260,7 +35164,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1035",
+     "event_id": "CH1-1032",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -35276,7 +35180,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1036",
+     "event_id": "CH1-1033",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -35298,13 +35202,13 @@
    "start_label": "10:30 pm",
    "events": [
     {
-     "event_id": "CH1-1037",
+     "event_id": "CH1-1034",
      "type": "bumper",
      "title": "YOwen TV bumper 10:30 pm",
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-40-2230.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-40-2230.mp4?v=3.0.33",
      "start_s": 81000,
      "start_label": "10:30 pm",
      "duration": 24,
@@ -35314,7 +35218,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1038",
+     "event_id": "CH1-1035",
      "type": "rating",
      "title": "Rated TV-MA",
      "show": null,
@@ -35330,7 +35234,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1039",
+     "event_id": "CH1-1036",
      "type": "program",
      "title": "Bangor, Maine — S2 E1 · Demolition on I-395",
      "show": "Bangor, Maine",
@@ -35346,7 +35250,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1040",
+     "event_id": "CH1-1037",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -35362,7 +35266,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1041",
+     "event_id": "CH1-1038",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -35378,7 +35282,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1042",
+     "event_id": "CH1-1039",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -35394,7 +35298,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1043",
+     "event_id": "CH1-1040",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -35410,7 +35314,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1044",
+     "event_id": "CH1-1041",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -35426,7 +35330,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1045",
+     "event_id": "CH1-1042",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -35442,7 +35346,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1046",
+     "event_id": "CH1-1043",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -35458,7 +35362,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1047",
+     "event_id": "CH1-1044",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -35474,7 +35378,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1048",
+     "event_id": "CH1-1045",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -35490,7 +35394,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1049",
+     "event_id": "CH1-1046",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -35506,7 +35410,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1050",
+     "event_id": "CH1-1047",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -35522,7 +35426,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1051",
+     "event_id": "CH1-1048",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -35538,7 +35442,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1052",
+     "event_id": "CH1-1049",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -35554,7 +35458,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1053",
+     "event_id": "CH1-1050",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -35570,7 +35474,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1054",
+     "event_id": "CH1-1051",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -35586,7 +35490,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1055",
+     "event_id": "CH1-1052",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -35602,7 +35506,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1056",
+     "event_id": "CH1-1053",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -35618,7 +35522,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1057",
+     "event_id": "CH1-1054",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -35634,7 +35538,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1058",
+     "event_id": "CH1-1055",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -35650,7 +35554,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1059",
+     "event_id": "CH1-1056",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -35666,7 +35570,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1060",
+     "event_id": "CH1-1057",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -35682,7 +35586,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1061",
+     "event_id": "CH1-1058",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -35698,7 +35602,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1062",
+     "event_id": "CH1-1059",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -35714,7 +35618,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1063",
+     "event_id": "CH1-1060",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -35730,7 +35634,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1064",
+     "event_id": "CH1-1061",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -35746,7 +35650,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1065",
+     "event_id": "CH1-1062",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -35762,7 +35666,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1066",
+     "event_id": "CH1-1063",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -35778,7 +35682,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1067",
+     "event_id": "CH1-1064",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -35794,7 +35698,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1068",
+     "event_id": "CH1-1065",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -35810,7 +35714,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1069",
+     "event_id": "CH1-1066",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -35826,7 +35730,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1070",
+     "event_id": "CH1-1067",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -35842,7 +35746,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1071",
+     "event_id": "CH1-1068",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -35864,13 +35768,13 @@
    "start_label": "11:00 pm",
    "events": [
     {
-     "event_id": "CH1-1072",
+     "event_id": "CH1-1069",
      "type": "bumper",
      "title": "YOwen TV bumper 11:00 pm",
      "show": null,
      "episode": null,
      "rating": null,
-     "asset": "media/bumpers/bumper-41-2300.mp4?v=3.0.32",
+     "asset": "media/bumpers/bumper-41-2300.mp4?v=3.0.33",
      "start_s": 82800,
      "start_label": "11:00 pm",
      "duration": 24,
@@ -35880,7 +35784,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1073",
+     "event_id": "CH1-1070",
      "type": "rating",
      "title": "Rated TV-G",
      "show": null,
@@ -35896,7 +35800,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1074",
+     "event_id": "CH1-1071",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -35912,7 +35816,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1075",
+     "event_id": "CH1-1072",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -35928,7 +35832,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1076",
+     "event_id": "CH1-1073",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -35944,7 +35848,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1077",
+     "event_id": "CH1-1074",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -35960,7 +35864,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1078",
+     "event_id": "CH1-1075",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -35976,7 +35880,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1079",
+     "event_id": "CH1-1076",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -35992,7 +35896,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1080",
+     "event_id": "CH1-1077",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -36008,7 +35912,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1081",
+     "event_id": "CH1-1078",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -36024,7 +35928,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1082",
+     "event_id": "CH1-1079",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -36040,7 +35944,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1083",
+     "event_id": "CH1-1080",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -36056,7 +35960,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1084",
+     "event_id": "CH1-1081",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -36072,7 +35976,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1085",
+     "event_id": "CH1-1082",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -36088,7 +35992,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1086",
+     "event_id": "CH1-1083",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -36104,7 +36008,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1087",
+     "event_id": "CH1-1084",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -36120,7 +36024,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1088",
+     "event_id": "CH1-1085",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -36136,7 +36040,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1089",
+     "event_id": "CH1-1086",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -36152,7 +36056,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1090",
+     "event_id": "CH1-1087",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -36168,7 +36072,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1091",
+     "event_id": "CH1-1088",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -36184,7 +36088,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1092",
+     "event_id": "CH1-1089",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -36200,7 +36104,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1093",
+     "event_id": "CH1-1090",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -36216,7 +36120,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1094",
+     "event_id": "CH1-1091",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -36232,7 +36136,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1095",
+     "event_id": "CH1-1092",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -36248,7 +36152,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1096",
+     "event_id": "CH1-1093",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -36264,7 +36168,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1097",
+     "event_id": "CH1-1094",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -36280,7 +36184,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1098",
+     "event_id": "CH1-1095",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -36296,7 +36200,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1099",
+     "event_id": "CH1-1096",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -36312,7 +36216,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1100",
+     "event_id": "CH1-1097",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -36328,7 +36232,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1101",
+     "event_id": "CH1-1098",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -36344,7 +36248,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1102",
+     "event_id": "CH1-1099",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -36360,7 +36264,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1103",
+     "event_id": "CH1-1100",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -36376,7 +36280,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1104",
+     "event_id": "CH1-1101",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -36392,7 +36296,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1105",
+     "event_id": "CH1-1102",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -36408,7 +36312,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1106",
+     "event_id": "CH1-1103",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -36424,7 +36328,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1107",
+     "event_id": "CH1-1104",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -36440,7 +36344,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1108",
+     "event_id": "CH1-1105",
      "type": "weather",
      "title": "Combined Weather — Acadia Weather + Weather in the NMW",
      "show": "Acadia Weather",
@@ -36456,7 +36360,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1109",
+     "event_id": "CH1-1106",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -36472,7 +36376,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1110",
+     "event_id": "CH1-1107",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -36488,7 +36392,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1111",
+     "event_id": "CH1-1108",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -36504,7 +36408,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1112",
+     "event_id": "CH1-1109",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",
@@ -36520,7 +36424,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1113",
+     "event_id": "CH1-1110",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 8",
      "show": "YOwen Shorts",
@@ -36536,7 +36440,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1114",
+     "event_id": "CH1-1111",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · #2025recap",
      "show": "YOwen Shorts",
@@ -36552,7 +36456,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1115",
+     "event_id": "CH1-1112",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 9",
      "show": "YOwen Shorts",
@@ -36568,7 +36472,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1116",
+     "event_id": "CH1-1113",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · (untitled TikTok 7720099087617510669)",
      "show": "YOwen Shorts",
@@ -36584,7 +36488,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1117",
+     "event_id": "CH1-1114",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 10",
      "show": "YOwen Shorts",
@@ -36600,7 +36504,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1118",
+     "event_id": "CH1-1115",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718477439403396365)",
      "show": "YOwen Shorts",
@@ -36616,7 +36520,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1119",
+     "event_id": "CH1-1116",
      "type": "ceremony",
      "title": "Sign-Off Ceremony — Announcement",
      "show": null,
@@ -36632,7 +36536,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1120",
+     "event_id": "CH1-1117",
      "type": "ceremony",
      "title": "National Anthem of the United States",
      "show": null,
@@ -36648,7 +36552,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1121",
+     "event_id": "CH1-1118",
      "type": "ceremony",
      "title": "National Anthem of Canada",
      "show": null,
@@ -36664,7 +36568,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1122",
+     "event_id": "CH1-1119",
      "type": "ceremony",
      "title": "Nightly Closing Prayer — Psalm 4:8",
      "show": null,
@@ -36680,7 +36584,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1123",
+     "event_id": "CH1-1120",
      "type": "ceremony",
      "title": "YOwen TV Station Identification",
      "show": null,
@@ -36696,7 +36600,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1124",
+     "event_id": "CH1-1121",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -36712,7 +36616,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1125",
+     "event_id": "CH1-1122",
      "type": "promo",
      "title": "YOwen TV — Your entertainment. Your channel.",
      "show": null,
@@ -36728,7 +36632,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1126",
+     "event_id": "CH1-1123",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · American A319 spotted at Bangor Int’l",
      "show": "YOwen Shorts",
@@ -36744,7 +36648,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1127",
+     "event_id": "CH1-1124",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · WE HAVE A DEER AT FONGEMIE CAM!!!",
      "show": "YOwen Shorts",
@@ -36760,7 +36664,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1128",
+     "event_id": "CH1-1125",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 1",
      "show": "YOwen Shorts",
@@ -36776,7 +36680,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1129",
+     "event_id": "CH1-1126",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718794991895678222)",
      "show": "YOwen Shorts",
@@ -36792,7 +36696,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1130",
+     "event_id": "CH1-1127",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 2",
      "show": "YOwen Shorts",
@@ -36808,7 +36712,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1131",
+     "event_id": "CH1-1128",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · Yippee a Swiss Air A330",
      "show": "YOwen Shorts",
@@ -36824,7 +36728,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1132",
+     "event_id": "CH1-1129",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 3",
      "show": "YOwen Shorts",
@@ -36840,7 +36744,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1133",
+     "event_id": "CH1-1130",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · S2 intro, coming Fall, 2027",
      "show": "YOwen Shorts",
@@ -36856,7 +36760,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1134",
+     "event_id": "CH1-1131",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 4",
      "show": "YOwen Shorts",
@@ -36872,7 +36776,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1135",
+     "event_id": "CH1-1132",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · God Rest Ye Merry Gentlemen",
      "show": "YOwen Shorts",
@@ -36888,7 +36792,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1136",
+     "event_id": "CH1-1133",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 5",
      "show": "YOwen Shorts",
@@ -36904,7 +36808,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1137",
+     "event_id": "CH1-1134",
      "type": "promo",
      "title": "Ad Break Short — @americana319_avgeek · First edit in a while | Plane edit",
      "show": "YOwen Shorts",
@@ -36920,7 +36824,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1138",
+     "event_id": "CH1-1135",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 6",
      "show": "YOwen Shorts",
@@ -36936,7 +36840,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1139",
+     "event_id": "CH1-1136",
      "type": "promo",
      "title": "Ad Break Short — @huntingmasters · This was when I was young…",
      "show": "YOwen Shorts",
@@ -36952,7 +36856,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1140",
+     "event_id": "CH1-1137",
      "type": "promo",
      "title": "Ad Break Short — YOwen upload 7",
      "show": "YOwen Shorts",
@@ -36968,7 +36872,7 @@
      "note": null
     },
     {
-     "event_id": "CH1-1141",
+     "event_id": "CH1-1138",
      "type": "promo",
      "title": "Ad Break Short — @lol_not_americana319 · (untitled TikTok 7718979667419483422)",
      "show": "YOwen Shorts",

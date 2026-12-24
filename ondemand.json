@@ -583,8 +583,24 @@
      ]
     }
    ]
+  },
+  {
+   "show": "YOwen Specials",
+   "desc": "Specials from YOwen Studios.",
+   "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/an-2012-christmas.jpg",
+   "rating": "TV-G",
+   "episode_count": 1,
+   "episodes": [
+    {
+     "episode": "An 2012 Christmas",
+     "rating": "TV-G",
+     "asset": "media/an-2012-christmas.mp4",
+     "thumb": "media/thumbs/an-2012-christmas.jpg"
+    }
+   ]
   }
  ],
- "version": "3.0.32",
+ "version": "3.0.33",
  "layout": "series"
 }
