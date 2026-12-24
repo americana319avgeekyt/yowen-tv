@@ -25,8 +25,8 @@
       '<div class="blocks">' + progs + "</div></div>";
   }
   Promise.all([
-    fetch("schedule.json?v=3.0.28-20261224").then(function (r) { return r.json(); }),
-    fetch("hunt-schedule.json?v=3.0.28-20261224").then(function (r) { return r.json(); })
+    fetch("schedule.json?v=3.0.29-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); }),
+    fetch("hunt-schedule.json?v=3.0.29-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
   ]).then(function (all) {
     var s = all[0], h = all[1], now = nowSec(), state = C.eventAt(s, now);
     var clock = document.getElementById("clock");
