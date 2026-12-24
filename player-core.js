@@ -5,9 +5,9 @@
    never "just keeps going" past its bumper (the v1 failure). */
 (function (root) {
   "use strict";
-  var ON_AIR_START = 3000;        // 12:50 AM ET
+  var ON_AIR_START = 10800;       // 3:00 AM ET delayed resume Dec 24
   var ON_AIR_END = 23.5 * 3600;       // 11:30 PM ET
-  var DELAYED = true;  // 3.0.16 Owen Dec 24: broadcast delayed til downloads/encodes/uploads done; start when ready
+  var DELAYED = false; // 3.0.17 Owen Dec 24: delayed start, resume 3:00 AM ET
 
   function etSecondsOfDay(now) {
     var parts = new Intl.DateTimeFormat("en-US", {

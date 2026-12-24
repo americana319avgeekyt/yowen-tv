@@ -25,8 +25,8 @@
       '<div class="blocks">' + progs + "</div></div>";
   }
   Promise.all([
-    fetch("schedule.json?v=3.0.16-20261224").then(function (r) { return r.json(); }),
-    fetch("hunt-schedule.json?v=3.0.16-20261224").then(function (r) { return r.json(); })
+    fetch("schedule.json?v=3.0.17-20261224").then(function (r) { return r.json(); }),
+    fetch("hunt-schedule.json?v=3.0.17-20261224").then(function (r) { return r.json(); })
   ]).then(function (all) {
     var s = all[0], h = all[1], now = nowSec(), state = C.eventAt(s, now);
     var clock = document.getElementById("clock");
@@ -34,7 +34,7 @@
       (sim !== null ? " (simulated)" : "");
     var hero = document.getElementById("hero-title");
     if (hero) hero.textContent = state.offAir
-      ? "Broadcast delayed — On Demand unlocked until we start"
+      ? "Delayed start Dec 24 — programming resumes 3:00 AM ET"
       : state.event.title;
     var heroMeta = document.getElementById("hero-meta");
     if (heroMeta) heroMeta.textContent = state.offAir
@@ -87,8 +87,8 @@
     }
     var meta = document.getElementById("sched-meta");
     if (meta) meta.textContent = "Broadcast day " + s.date +
-      " · 12:50 AM–11:30 PM ET · bumper every :00/:30 (movies continuous) · " +
-      "randomized daily schedule, same for every viewer · On Demand 11:30 PM–12:50 AM ET.";
+      " · 3:00 AM–11:30 PM ET · bumper every :00/:30 (movies continuous) · " +
+      "randomized daily schedule, same for every viewer · On Demand 11:30 PM–3:00 AM ET.";
   }).catch(function () {});
   document.querySelectorAll(".pill").forEach(function (p) {
     p.onclick = function () {

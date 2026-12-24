@@ -112,7 +112,7 @@
   function armWatchdog(state) {
     clearTimeout(watchdog);
     if (holdMode || state.offAir || !state.event) {
-      // Still re-check the clock so 12:50 AM sign-on / 11:30 PM sign-off happen.
+      // Still re-check the clock so 3:00 AM sign-on / 11:30 PM sign-off happen.
       watchdog = setTimeout(function () { sync("clock-check"); }, 5000 / simSpeed);
       return;
     }
@@ -373,7 +373,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.16-20261224":"schedule.json?v=3.0.16-20261224").then(function (r) { return r.json(); })
+  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.17-20261224":"schedule.json?v=3.0.17-20261224").then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");

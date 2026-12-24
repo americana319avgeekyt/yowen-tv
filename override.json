@@ -1,5 +1,5 @@
 {
- "active": true,
- "command": "emergency-slate",
- "note": "3.0.15 Owen Dec 24 01:34 ET: broadcast delayed til downloads/encodes/uploads done. Delay slate on air, On Demand unlocked, programming starts when ready. To resume: publish DELAYED=false + override active=false + OD lock rule restored, increment version."
+ "active": false,
+ "command": null,
+ "note": "3.0.17 Owen Dec 24 02:02 ET: whole schedule updated, delayed resume 3:00 AM ET, OD locks 3:00 AM."
 }
