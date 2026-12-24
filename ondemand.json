@@ -311,9 +311,21 @@
      "rating": "TV-G",
      "asset": "media/avgeek-long-basics-of-baseball.mp4",
      "thumb": "media/thumbs/avgeek-long-basics-of-baseball.jpg"
+    },
+    {
+     "episode": "Level 1-100 Trickshots!!! (Full Version)",
+     "rating": "TV-G",
+     "asset": "media/trickshots-full-part1.mp4",
+     "thumb": "media/thumbs/trickshots-full.jpg",
+     "parts": [
+      "media/trickshots-full-part1.mp4",
+      "media/trickshots-full-part2.mp4",
+      "media/trickshots-full-part3.mp4",
+      "media/trickshots-full-part4.mp4"
+     ]
     }
    ],
-   "episode_count": 3
+   "episode_count": 4
   },
   {
    "show": "ACADIA: The Story of a People",
@@ -404,6 +416,6 @@
    "episode_count": 2
   }
  ],
- "version": "3.0.15",
+ "version": "3.0.16",
  "layout": "series"
 }
