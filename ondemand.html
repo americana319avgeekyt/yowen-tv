@@ -1,71 +1,100 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>On Demand · YOwen TV 3.0</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>On Demand · YOwen TV 3.0.4</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;background:#030a1f;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-a{color:#fff;text-decoration:none}
+a{color:#fff;text-decoration:none}button{font:inherit}
 #od-locked{position:fixed;inset:0;display:none;background:#030a1f;z-index:50}
 #od-locked img{width:100vw;height:100vh;height:100dvh;object-fit:contain;display:block}
-#od-back{position:fixed;left:12px;bottom:12px;z-index:51;background:rgba(3,10,31,.8);border:1px solid #7cc4ff;border-radius:999px;padding:9px 16px;font-weight:800}
-.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:10px 18px;background:rgba(3,10,31,.92);backdrop-filter:blur(8px);border-bottom:1px solid #1b355c}
+#od-back{position:fixed;left:12px;bottom:12px;z-index:51;background:rgba(3,10,31,.85);border:1px solid #7cc4ff;border-radius:999px;padding:9px 16px;font-weight:800}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:10px 18px;background:rgba(3,10,31,.94);border-bottom:1px solid #1b355c}
 .top img.logo{height:42px;width:auto;border-radius:6px}
 .top nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
 .top nav a{white-space:nowrap;padding:8px 13px;border-radius:999px;font-weight:700;color:#cfe2ff}.top nav a.on{background:#fff;color:#081426}
 .clock{margin-left:auto;font-weight:800;color:#7cc4ff;white-space:nowrap}
-.hero{position:relative;min-height:46vh;display:flex;align-items:flex-end;padding:28px 22px;background-size:cover;background-position:center}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,31,.94) 20%,rgba(3,10,31,.35)),linear-gradient(0deg,#030a1f,transparent 55%)}
-.hero>*{position:relative;max-width:640px}.kicker{color:#7cc4ff;font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
-.hero h1{font-size:clamp(30px,6vw,58px);line-height:1.02;margin:8px 0}.hero p{color:#d7e6ff;font-size:17px;line-height:1.45}
+.hero{position:relative;min-height:42vh;display:flex;align-items:flex-end;padding:28px 22px;background-size:cover;background-position:center}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,31,.95) 20%,rgba(3,10,31,.3)),linear-gradient(0deg,#030a1f,transparent 55%)}
+.hero>*{position:relative;max-width:660px}.kicker{color:#7cc4ff;font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.hero h1{font-size:clamp(32px,6vw,60px);line-height:1.02;margin:8px 0}.hero p{color:#d7e6ff;font-size:17px;line-height:1.45}
 .btn{display:inline-block;background:#fff;color:#081426;border:0;border-radius:8px;padding:12px 22px;font-size:17px;font-weight:900;cursor:pointer}
-.btn.red{background:#c8102e;color:#fff}.badge{border:1px solid #9fb8d8;border-radius:5px;padding:2px 7px;font-size:12px;font-weight:800}
+.badge{border:1px solid #9fb8d8;border-radius:5px;padding:2px 7px;font-size:12px;font-weight:800;white-space:nowrap}
 #player{display:none;padding:16px 22px 4px}#player video{width:100%;max-height:62vh;background:#000;border-radius:12px}
 #now{font-size:20px;font-weight:900;margin:10px 0 2px}#now-sub{color:#9fb8d8}
-.row{padding:18px 0 4px}.row-head{display:flex;align-items:center;gap:14px;padding:0 22px}.row-head img{height:46px;max-width:150px;object-fit:contain}
-.row-head h2{margin:0;font-size:24px}.row-head p{margin:2px 0 0;color:#9fb8d8}
+.row{padding:16px 0 2px}.row-head{padding:0 22px}.row-head h2{margin:0;font-size:25px}.row-head p{margin:3px 0 0;color:#9fb8d8}
 .track{display:flex;gap:14px;overflow-x:auto;padding:14px 22px 20px;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
-.card{flex:0 0 280px;scroll-snap-align:start;background:#0d1e38;border:1px solid #1b355c;border-radius:12px;overflow:hidden;cursor:pointer;text-align:left;color:#fff;padding:0;font:inherit}
-.card:hover,.card:focus{border-color:#38bdf8;transform:translateY(-2px)}
-.thumb{position:relative}.thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000}
-.play{position:absolute;inset:0;display:grid;place-items:center;font-size:44px;text-shadow:0 2px 14px #000}
-.card .meta{padding:11px 13px 14px}.card b{display:block;line-height:1.3;margin-bottom:8px}
+.series-card{flex:0 0 300px;scroll-snap-align:start;background:#0d1e38;border:1px solid #1b355c;border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;color:#fff;padding:0}
+.series-card:hover,.series-card:focus{border-color:#38bdf8;transform:translateY(-2px)}
+.poster{position:relative;background:#000}.poster img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.poster.contain img{object-fit:contain;background:#000}
+.series-card .meta{padding:13px 14px 15px}.series-card b{display:block;font-size:20px;line-height:1.2;margin-bottom:6px}
+.series-card .desc{color:#b9cde8;line-height:1.35;margin:8px 0 0}
+.count{color:#7cc4ff;font-weight:900}
+#detail{display:none;padding:8px 22px 26px}
+.backbtn{background:#0d1e38;color:#fff;border:1px solid #38bdf8;border-radius:999px;padding:10px 16px;font-weight:900;cursor:pointer}
+.detail-head{display:flex;gap:18px;align-items:center;margin:18px 0}
+.detail-head img{width:min(340px,42vw);aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#000}
+.detail-head img.contain{object-fit:contain}
+.detail-head h2{font-size:clamp(28px,5vw,46px);margin:4px 0}.detail-head p{color:#b9cde8;line-height:1.45}
+.ep-list{display:grid;gap:10px}
+.episode{display:grid;grid-template-columns:190px 1fr auto;gap:14px;align-items:center;width:100%;text-align:left;background:#0d1e38;color:#fff;border:1px solid #1b355c;border-radius:12px;padding:10px;cursor:pointer}
+.episode:hover,.episode:focus{border-color:#38bdf8}
+.episode img{width:190px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#000}
+.episode b{font-size:17px;line-height:1.3}.episode .sub{color:#9fb8d8;margin-top:6px}
+.ep-play{font-size:30px;padding-right:8px}
 footer{padding:26px 22px;color:#9fb8d8}
-@media(max-width:720px){.top{padding:8px 12px}.top img.logo{height:34px}.clock{display:none}.hero{min-height:40vh;padding:22px 16px}.row-head{padding:0 16px}.row-head img{height:38px}.track{padding:12px 16px 18px}.card{flex-basis:68vw;max-width:300px}#player{padding:12px 16px 0}}
+@media(max-width:720px){.top{padding:8px 12px}.top img.logo{height:34px}.clock{display:none}.hero{min-height:38vh;padding:22px 16px}.row-head{padding:0 16px}.track{padding:12px 16px 18px}.series-card{flex-basis:72vw;max-width:320px}#player,#detail{padding-left:16px;padding-right:16px}.detail-head{align-items:flex-start}.episode{grid-template-columns:112px 1fr auto;gap:10px}.episode img{width:112px}.episode b{font-size:15px}.ep-play{font-size:24px;padding-right:2px}}
 </style></head><body>
 <div id="od-locked"><img src="ondemand-locked-exact.jpg" alt="YOwen TV On Demand locked — unlocks 11:30 PM Eastern, locks 3:00 AM Eastern"><a id="od-back" href="index.html">← YOwen TV</a></div>
 <div id="od-open" style="display:none">
 <header class="top"><a href="index.html"><img class="logo" src="yowen-tv-logo.jpg" alt="YOwen TV"></a>
 <nav><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="watch.html?ch=1">Live</a><a href="watch.html?ch=2">HUNT</a><a class="on" href="ondemand.html">On Demand</a><a href="shows.html">Shows</a></nav>
 <div class="clock" id="od-clock"></div></header>
-<section class="hero" id="hero"><div><div class="kicker">Special On Demand · 11:30 PM–3:00 AM ET</div><h1 id="hero-title">On Demand</h1><p id="hero-desc">Pick a show, tap an episode, it plays right here. Live returns 3:00 AM ET.</p><p><span class="badge" id="hero-rating"></span></p><button class="btn" id="hero-play">▶ Play</button></div></section>
+<section class="hero" id="hero"><div><div class="kicker">Special On Demand · 11:30 PM–3:00 AM ET</div><h1 id="hero-title">On Demand</h1><p id="hero-desc">Pick a series, then pick an episode inside it. Live returns 3:00 AM ET.</p><p><span class="badge" id="hero-rating"></span></p><button class="btn" id="hero-open">▶ Open series</button></div></section>
 <section id="player"><video id="od-video" controls playsinline preload="metadata"></video><div id="now"></div><div id="now-sub"></div></section>
-<main id="rows"></main>
-<footer>YOwen TV 3.0 · YOwen Studios · Madawaska, Maine · On Demand 11:30 PM–3:00 AM ET<br>Your entertainment. Your channel.</footer>
+<main id="series-home"></main>
+<section id="detail" aria-live="polite"></section>
+<footer>YOwen TV 3.0.4 · YOwen Studios · Madawaska, Maine · On Demand 11:30 PM–3:00 AM ET<br>Your entertainment. Your channel.</footer>
 </div>
 <script src="player-core.js"></script><script>
 (function(){var C=window.YOwenCore,p=new URLSearchParams(location.search),sim=C.parseSim(p.get("sim")),data=null,featured=null;
 function sec(){return sim!==null?sim:C.etSecondsOfDay(new Date());}
 function unlocked(s){return s>=84600||s<10800;}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-function play(show,ep){var v=document.getElementById("od-video");document.getElementById("player").style.display="block";
-document.getElementById("now").textContent=show+" — "+ep.episode;document.getElementById("now-sub").textContent=ep.rating+" · On Demand until 3:00 AM ET";
+function posterClass(sh){return sh.show==="Hunting Masters"?" contain":"";}
+function play(sh,ep){var v=document.getElementById("od-video");document.getElementById("player").style.display="block";
+document.getElementById("now").textContent=sh.show+" — "+ep.episode;document.getElementById("now-sub").textContent=ep.rating+" · On Demand until 3:00 AM ET";
 v.poster=ep.thumb;v.src=ep.asset;v.load();var pr=v.play();if(pr)pr.catch(function(){});
 document.getElementById("player").scrollIntoView({behavior:"smooth"});}
-function build(){var rows=document.getElementById("rows");rows.innerHTML="";
-data.shows.forEach(function(sh){var sec=document.createElement("section");sec.className="row";
-sec.innerHTML='<div class="row-head"><img src="'+esc(sh.logo)+'" alt=""><div><h2>'+esc(sh.show)+'</h2><p>'+esc(sh.desc)+'</p></div></div><div class="track"></div>';
-var track=sec.querySelector(".track");
-sh.episodes.forEach(function(ep){var b=document.createElement("button");b.className="card";
-b.innerHTML='<span class="thumb"><img loading="lazy" src="'+esc(ep.thumb)+'" alt=""><span class="play">▶</span></span><span class="meta"><b>'+esc(ep.episode)+'</b><span class="badge">'+esc(ep.rating)+'</span></span>';
-b.onclick=function(){play(sh.show,ep);};track.appendChild(b);});
-rows.appendChild(sec);});
-featured={show:data.shows[0].show,ep:data.shows[0].episodes[0]};
-document.getElementById("hero").style.backgroundImage="url("+featured.ep.thumb+")";
+function openSeries(sh){var d=document.getElementById("detail");document.getElementById("series-home").style.display="none";d.style.display="block";d.innerHTML="";
+var back=document.createElement("button");back.className="backbtn";back.textContent="← All series";back.onclick=closeSeries;d.appendChild(back);
+var head=document.createElement("div");head.className="detail-head";
+head.innerHTML='<img class="'+posterClass(sh).trim()+'" src="'+esc(sh.poster)+'" alt=""><div><div class="kicker">Series</div><h2>'+esc(sh.show)+'</h2><span class="badge">'+esc(sh.rating)+'</span> <span class="count">'+sh.episodes.length+(sh.episodes.length===1?" episode":" episodes")+'</span><p>'+esc(sh.desc)+'</p></div>';
+d.appendChild(head);
+var list=document.createElement("div");list.className="ep-list";
+sh.episodes.forEach(function(ep,i){var b=document.createElement("button");b.className="episode";
+b.innerHTML='<img loading="lazy" src="'+esc(ep.thumb)+'" alt=""><span><b>'+(i+1)+'. '+esc(ep.episode)+'</b><span class="sub"><br><span class="badge">'+esc(ep.rating)+'</span></span></span><span class="ep-play">▶</span>';
+b.onclick=function(){play(sh,ep);};list.appendChild(b);});
+d.appendChild(list);d.scrollIntoView({behavior:"smooth"});}
+function closeSeries(){document.getElementById("detail").style.display="none";document.getElementById("series-home").style.display="block";
+document.getElementById("series-home").scrollIntoView({behavior:"smooth"});}
+function seriesCard(sh){var b=document.createElement("button");b.className="series-card";b.setAttribute("aria-label","Open "+sh.show);
+b.innerHTML='<span class="poster'+posterClass(sh)+'"><img loading="lazy" src="'+esc(sh.poster)+'" alt=""></span><span class="meta"><b>'+esc(sh.show)+'</b><span class="badge">'+esc(sh.rating)+'</span> <span class="count">'+sh.episodes.length+(sh.episodes.length===1?" episode":" episodes")+'</span><span class="desc">'+esc(sh.desc)+'</span></span>';
+b.onclick=function(){openSeries(sh);};return b;}
+function build(){var home=document.getElementById("series-home");home.innerHTML="";
+var groups=[["All Series","Tap a series to see its episodes.",data.shows],
+["YOwen Originals","Made by YOwen Studios.",data.shows.filter(function(s){return["Bangor, Maine","Blue and Zara","YOwen Movies"].indexOf(s.show)>=0;})],
+["Outdoors, Games & Avgeek","Hunting, gaming, and long-form videos.",data.shows.filter(function(s){return["Hunting Masters","Owen Games","American A319 Avgeek"].indexOf(s.show)>=0;})]];
+groups.forEach(function(g){if(!g[2].length)return;var sec=document.createElement("section");sec.className="row";
+sec.innerHTML='<div class="row-head"><h2>'+esc(g[0])+'</h2><p>'+esc(g[1])+'</p></div><div class="track"></div>';
+var track=sec.querySelector(".track");g[2].forEach(function(sh){track.appendChild(seriesCard(sh));});home.appendChild(sec);});
+featured=data.shows[0];
+document.getElementById("hero").style.backgroundImage="url("+featured.poster+")";
 document.getElementById("hero-title").textContent=featured.show;
-document.getElementById("hero-desc").textContent=featured.ep.episode+" — tap play, or pick any episode below.";
-document.getElementById("hero-rating").textContent=featured.ep.rating;
-document.getElementById("hero-play").onclick=function(){play(featured.show,featured.ep);};}
+document.getElementById("hero-desc").textContent=featured.desc+" Tap to open the series and choose an episode.";
+document.getElementById("hero-rating").textContent=featured.rating+" · "+featured.episodes.length+" episodes";
+document.getElementById("hero-open").onclick=function(){openSeries(featured);};}
 function render(){var s=sec(),u=unlocked(s);
 document.getElementById("od-locked").style.display=u?"none":"block";
 document.getElementById("od-open").style.display=u?"block":"none";
 if(u)document.getElementById("od-clock").textContent=C.fmtClock(s).toUpperCase()+" ET";}
-fetch("ondemand.json?v=3.0.3").then(function(r){return r.json();}).then(function(d){data=d;build();render();});
+fetch("ondemand.json?v=3.0.4").then(function(r){return r.json();}).then(function(d){data=d;build();render();});
 render();setInterval(render,1000);})();
 </script></body></html>

@@ -30,7 +30,10 @@
      "asset": "media/bangor-e2.mp4",
      "thumb": "media/thumbs/bangor-e2.jpg"
     }
-   ]
+   ],
+   "poster": "media/thumbs/bangor-s2e3.jpg",
+   "episode_count": 4,
+   "rating": "TV-MA"
   },
   {
    "show": "Hunting Masters",
@@ -67,7 +70,10 @@
      "asset": "media/hunting-s1e4-tiktok.mp4",
      "thumb": "media/thumbs/hunting-s1e4-tiktok.jpg"
     }
-   ]
+   ],
+   "poster": "logo-hunting-masters.jpg",
+   "episode_count": 5,
+   "rating": "TV-14 L"
   },
   {
    "show": "YOwen Movies",
@@ -128,7 +134,10 @@
      "asset": "media/avgeek-long-my-2-fun-days-part9.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part9.jpg"
     }
-   ]
+   ],
+   "poster": "media/thumbs/avgeek-long-my-2-fun-days-part1.jpg",
+   "episode_count": 9,
+   "rating": "TV-PG"
   },
   {
    "show": "Owen Games",
@@ -159,7 +168,10 @@
      "asset": "media/games-adopt-me.mp4",
      "thumb": "media/thumbs/games-adopt-me.jpg"
     }
-   ]
+   ],
+   "poster": "media/thumbs/games-brookhaven-2.jpg",
+   "episode_count": 4,
+   "rating": "TV-G"
   },
   {
    "show": "American A319 Avgeek",
@@ -184,7 +196,10 @@
      "asset": "media/avgeek-long-basics-of-baseball.mp4",
      "thumb": "media/thumbs/avgeek-long-basics-of-baseball.jpg"
     }
-   ]
+   ],
+   "poster": "media/thumbs/avgeek-long-real-evolution.jpg",
+   "episode_count": 3,
+   "rating": "TV-G"
   },
   {
    "show": "Blue and Zara",
@@ -197,7 +212,12 @@
      "asset": "media/blue-zara-trailer.mp4",
      "thumb": "media/thumbs/blue-zara-trailer.jpg"
     }
-   ]
+   ],
+   "poster": "media/thumbs/blue-zara-trailer.jpg",
+   "episode_count": 1,
+   "rating": "TV-PG"
   }
- ]
+ ],
+ "version": "3.0.4",
+ "layout": "series"
 }
