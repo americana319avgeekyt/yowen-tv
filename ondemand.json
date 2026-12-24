@@ -173,6 +173,58 @@
    "rating": "TV-PG",
    "episodes": [
     {
+     "episode": "Owen's 1st Movie",
+     "rating": "TV-G",
+     "asset": "media/movie-1st-part1.mp4",
+     "thumb": "media/thumbs/movie-1st.jpg",
+     "parts": [
+      "media/movie-1st-part1.mp4",
+      "media/movie-1st-part2.mp4",
+      "media/movie-1st-part3.mp4",
+      "media/movie-1st-part4.mp4",
+      "media/movie-1st-part5.mp4"
+     ]
+    },
+    {
+     "episode": "Owen's 2nd Movie",
+     "rating": "TV-G",
+     "asset": "media/movie-2nd-part1.mp4",
+     "thumb": "media/thumbs/movie-2nd.jpg",
+     "parts": [
+      "media/movie-2nd-part1.mp4",
+      "media/movie-2nd-part2.mp4",
+      "media/movie-2nd-part3.mp4",
+      "media/movie-2nd-part4.mp4",
+      "media/movie-2nd-part5.mp4"
+     ]
+    },
+    {
+     "episode": "Owen's 4th Movie",
+     "rating": "TV-G",
+     "asset": "media/movie-4th-part1.mp4",
+     "thumb": "media/thumbs/movie-4th.jpg",
+     "parts": [
+      "media/movie-4th-part1.mp4",
+      "media/movie-4th-part2.mp4",
+      "media/movie-4th-part3.mp4",
+      "media/movie-4th-part4.mp4",
+      "media/movie-4th-part5.mp4"
+     ]
+    },
+    {
+     "episode": "Owen's 5th Movie — A Loud House Movie (Toy Version)",
+     "rating": "TV-G",
+     "asset": "media/movie-5th-part1.mp4",
+     "thumb": "media/thumbs/movie-5th.jpg",
+     "parts": [
+      "media/movie-5th-part1.mp4",
+      "media/movie-5th-part2.mp4",
+      "media/movie-5th-part3.mp4",
+      "media/movie-5th-part4.mp4",
+      "media/movie-5th-part5.mp4"
+     ]
+    },
+    {
      "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 1",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part1.mp4",
@@ -227,7 +279,7 @@
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part9.jpg"
     }
    ],
-   "episode_count": 9
+   "episode_count": 13
   },
   {
    "show": "Owen Games",
@@ -323,9 +375,19 @@
       "media/trickshots-full-part3.mp4",
       "media/trickshots-full-part4.mp4"
      ]
+    },
+    {
+     "episode": "Level 1-100 Trickshots!!! (Part 1)",
+     "rating": "TV-G",
+     "asset": "media/trickshots-pt1-part1.mp4",
+     "thumb": "media/thumbs/trickshots-pt1.jpg",
+     "parts": [
+      "media/trickshots-pt1-part1.mp4",
+      "media/trickshots-pt1-part2.mp4"
+     ]
     }
    ],
-   "episode_count": 4
+   "episode_count": 5
   },
   {
    "show": "ACADIA: The Story of a People",
@@ -413,6 +475,37 @@
      "thumb": "media/thumbs/readaloud-spring-stinks.jpg"
     },
     {
+     "episode": "Holly the Christmas Fairy — Chapter 3",
+     "rating": "TV-G",
+     "asset": "media/readaloud-holly-ch3-part1.mp4",
+     "thumb": "media/thumbs/readaloud-holly-ch3.jpg",
+     "parts": [
+      "media/readaloud-holly-ch3-part1.mp4",
+      "media/readaloud-holly-ch3-part2.mp4"
+     ]
+    },
+    {
+     "episode": "Junie B. Jones Is Almost a Flower Girl — Chapter 1",
+     "rating": "TV-G",
+     "asset": "media/readaloud-junie-flower-girl-part1.mp4",
+     "thumb": "media/thumbs/readaloud-junie-flower-girl.jpg",
+     "parts": [
+      "media/readaloud-junie-flower-girl-part1.mp4",
+      "media/readaloud-junie-flower-girl-part2.mp4"
+     ]
+    },
+    {
+     "episode": "Junie B. Jones Smells Something Fishy — Chapter 2",
+     "rating": "TV-G",
+     "asset": "media/readaloud-junie-fishy-ch2-part1.mp4",
+     "thumb": "media/thumbs/readaloud-junie-fishy-ch2.jpg",
+     "parts": [
+      "media/readaloud-junie-fishy-ch2-part1.mp4",
+      "media/readaloud-junie-fishy-ch2-part2.mp4",
+      "media/readaloud-junie-fishy-ch2-part3.mp4"
+     ]
+    },
+    {
      "episode": "Amelia Bedelia Goes Camping — Chapter 1",
      "rating": "TV-G",
      "asset": "media/readaloud-amelia-ch1.mp4",
@@ -425,19 +518,15 @@
      "thumb": "media/thumbs/readaloud-amelia-ch2.jpg"
     },
     {
-     "episode": "Junie B. Jones Smells Something Fishy — Chapter 1",
+     "episode": "Amelia Bedelia Goes Camping — Last Chapter",
      "rating": "TV-G",
-     "asset": "media/readaloud-junie-fishy-ch1-part1.mp4",
-     "thumb": "media/thumbs/readaloud-junie-fishy-ch1.jpg",
-     "parts": [
-      "media/readaloud-junie-fishy-ch1-part1.mp4",
-      "media/readaloud-junie-fishy-ch1-part2.mp4"
-     ]
+     "asset": "media/readaloud-amelia-last.mp4",
+     "thumb": "media/thumbs/readaloud-amelia-last.jpg"
     }
    ],
-   "episode_count": 5
+   "episode_count": 8
   }
  ],
- "version": "3.0.20",
+ "version": "3.0.21",
  "layout": "series"
 }
