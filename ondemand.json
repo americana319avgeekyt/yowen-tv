@@ -411,11 +411,23 @@
      "rating": "TV-G",
      "asset": "media/readaloud-spring-stinks.mp4",
      "thumb": "media/thumbs/readaloud-spring-stinks.jpg"
+    },
+    {
+     "episode": "Amelia Bedelia Goes Camping — Chapter 1",
+     "rating": "TV-G",
+     "asset": "media/readaloud-amelia-ch1.mp4",
+     "thumb": "media/thumbs/readaloud-amelia-ch1.jpg"
+    },
+    {
+     "episode": "Amelia Bedelia Goes Camping — Chapter 2",
+     "rating": "TV-G",
+     "asset": "media/readaloud-amelia-ch2.mp4",
+     "thumb": "media/thumbs/readaloud-amelia-ch2.jpg"
     }
    ],
-   "episode_count": 2
+   "episode_count": 4
   }
  ],
- "version": "3.0.18",
+ "version": "3.0.19",
  "layout": "series"
 }
