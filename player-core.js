@@ -5,7 +5,7 @@
    never "just keeps going" past its bumper (the v1 failure). */
 (function (root) {
   "use strict";
-  var ON_AIR_START = 3 * 3600;        // 3:00 AM ET
+  var ON_AIR_START = 3900;        // 1:05 AM ET
   var ON_AIR_END = 23.5 * 3600;       // 11:30 PM ET
 
   function etSecondsOfDay(now) {
@@ -31,7 +31,7 @@
     if (!isOnAir(sec)) {
       return { offAir: true, event: null, next: schedule.events[0],
                offset: 0, endsIn: null,
-               returnLabel: "3:00 AM ET" };
+               returnLabel: "1:05 AM ET" };
     }
     var ev = schedule.events;
     for (var i = 0; i < ev.length; i++) {
@@ -44,7 +44,7 @@
       }
     }
     return { offAir: true, event: null, next: ev[0], offset: 0,
-             endsIn: null, returnLabel: "3:00 AM ET" };
+             endsIn: null, returnLabel: "1:05 AM ET" };
   }
 
   /* Join offset inside the asset file. Looping slates wrap; trimmed filler
