@@ -133,18 +133,6 @@
      ]
     },
     {
-     "episode": "S1 E4 · Taking Down Madawaska Cam",
-     "rating": "TV-14 L",
-     "asset": "media/hunting-s1e4-madawaska-cam-part1.mp4",
-     "thumb": "media/thumbs/hunting-s1e4-madawaska-cam.jpg",
-     "parts": [
-      "media/hunting-s1e4-madawaska-cam-part1.mp4",
-      "media/hunting-s1e4-madawaska-cam-part2.mp4",
-      "media/hunting-s1e4-madawaska-cam-part3.mp4",
-      "media/hunting-s1e4-madawaska-cam-part4.mp4"
-     ]
-    },
-    {
      "episode": "S1 E5",
      "rating": "TV-14 L",
      "asset": "media/hunting-s1e5-part1.mp4",
@@ -179,7 +167,7 @@
      ]
     }
    ],
-   "episode_count": 9
+   "episode_count": 8
   },
   {
    "show": "YOwen Movies",
@@ -404,6 +392,6 @@
    "episode_count": 1
   }
  ],
- "version": "3.0.8",
+ "version": "3.0.9",
  "layout": "series"
 }
