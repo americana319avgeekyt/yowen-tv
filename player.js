@@ -373,7 +373,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.5-20261224":"schedule.json?v=3.0.5-20261224").then(function (r) { return r.json(); })
+  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.8-20261224":"schedule.json?v=3.0.8-20261224").then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");
