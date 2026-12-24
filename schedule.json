@@ -15342,50 +15342,33 @@
    "note": "Documentary premiere, Owen Dec 23"
   },
   {
-   "event_id": "BANGOR-AFTER-DOC",
+   "event_id": "LAST-AIRING-AFTER-DOC",
+   "type": "weather",
+   "title": "Acadia Weather + Weather in the NMW \u2014 Last Airing",
+   "show": "Acadia Weather",
+   "episode": null,
+   "rating": "TV-G",
+   "asset": "media/slate-acadia-weather.mp4",
+   "start_s": 82648,
+   "start_label": "10:57 pm",
+   "duration": 296,
+   "asset_start_s": 0,
+   "loop": true,
+   "note": "After documentary, Owen Dec 23"
+  },
+  {
+   "event_id": "BANGOR-AFTER-REPORT",
    "type": "program",
    "title": "Bangor, Maine \u2014 S2 E3 \u00b7 The Police Raids the Mini House",
    "show": "Bangor, Maine",
    "episode": "S2 E3",
    "rating": "TV-MA",
    "asset": "media/bangor-s2e3.mp4",
-   "start_s": 82648,
-   "start_label": "10:57 pm",
-   "duration": 1052,
+   "start_s": 82944,
+   "start_label": "11:02 pm",
+   "duration": 1656,
    "asset_start_s": 0,
    "loop": false,
-   "note": "1.55 episodes slot after documentary"
-  },
-  {
-   "event_id": "FIX-406",
-   "type": "rating",
-   "title": "Rated TV-G",
-   "show": "Acadia Weather + Weather in the NMW",
-   "episode": "11:15 PM Last Airing",
-   "rating": "TV-G",
-   "asset": "media/rating-tv-g.mp4",
-   "start_s": 83700,
-   "start_label": "11:15 pm",
-   "duration": 4,
-   "trimmed_filler": false,
-   "asset_start_s": 0,
-   "loop": false,
-   "note": null
-  },
-  {
-   "event_id": "FIX-407",
-   "type": "weather",
-   "title": "Acadia Weather + Weather in the NMW \u2014 11:15 PM Last Airing",
-   "show": "Acadia Weather + Weather in the NMW",
-   "episode": "11:15 PM Last Airing",
-   "rating": "TV-G",
-   "asset": "media/weather-last-airing-slate.mp4",
-   "start_s": 83704,
-   "start_label": "11:15 pm",
-   "duration": 296,
-   "trimmed_filler": false,
-   "asset_start_s": 0,
-   "loop": true,
    "note": null
   },
   {
@@ -15527,15 +15510,16 @@
   {
    "start_s": 82648,
    "start_label": "10:57 pm",
-   "title": "Bangor, Maine \u2014 S2 E3 \u00b7 The Police Raids the Mini House",
-   "rating": "TV-MA",
-   "ends_s": 83700
+   "title": "Acadia Weather + Weather in the NMW \u2014 Last Airing",
+   "rating": "TV-G",
+   "ends_s": 82944
   },
   {
-   "start_s": 83700,
-   "start_label": "11:15 pm",
-   "title": "Acadia Weather + Weather in the NMW \u2014 11:15 PM Last Airing",
-   "rating": "TV-G"
+   "start_s": 82944,
+   "start_label": "11:02 pm",
+   "title": "Bangor, Maine \u2014 S2 E3",
+   "rating": "TV-MA",
+   "ends_s": 84600
   }
  ],
  "block_rules": {
