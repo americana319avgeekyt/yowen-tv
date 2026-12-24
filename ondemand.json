@@ -563,8 +563,28 @@
     }
    ],
    "episode_count": 13
+  },
+  {
+   "show": "YOwen Tutorials",
+   "desc": "Tutorials from YOwen Studios.",
+   "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/cherry-berry-tutorial.jpg",
+   "rating": "TV-G",
+   "episode_count": 1,
+   "episodes": [
+    {
+     "episode": "Cherry Berry Ice Cubes — Candy Making Tutorial",
+     "rating": "TV-G",
+     "asset": "media/cherry-berry-tutorial-part1.mp4",
+     "thumb": "media/thumbs/cherry-berry-tutorial.jpg",
+     "parts": [
+      "media/cherry-berry-tutorial-part1.mp4",
+      "media/cherry-berry-tutorial-part2.mp4"
+     ]
+    }
+   ]
   }
  ],
- "version": "3.0.29",
+ "version": "3.0.30",
  "layout": "series"
 }
