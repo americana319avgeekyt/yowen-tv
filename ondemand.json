@@ -475,6 +475,22 @@
      "thumb": "media/thumbs/readaloud-spring-stinks.jpg"
     },
     {
+     "episode": "Holly the Christmas Fairy — Chapter 1",
+     "rating": "TV-G",
+     "asset": "media/readaloud-holly-ch1.mp4",
+     "thumb": "media/thumbs/readaloud-holly-ch1.jpg"
+    },
+    {
+     "episode": "Holly the Christmas Fairy — Chapter 2",
+     "rating": "TV-G",
+     "asset": "media/readaloud-holly-ch2-part1.mp4",
+     "thumb": "media/thumbs/readaloud-holly-ch2.jpg",
+     "parts": [
+      "media/readaloud-holly-ch2-part1.mp4",
+      "media/readaloud-holly-ch2-part2.mp4"
+     ]
+    },
+    {
      "episode": "Holly the Christmas Fairy — Chapter 3",
      "rating": "TV-G",
      "asset": "media/readaloud-holly-ch3-part1.mp4",
@@ -485,6 +501,18 @@
      ]
     },
     {
+     "episode": "Holly the Christmas Fairy — Chapter 4",
+     "rating": "TV-G",
+     "asset": "media/readaloud-holly-ch4.mp4",
+     "thumb": "media/thumbs/readaloud-holly-ch4.jpg"
+    },
+    {
+     "episode": "Holly the Christmas Fairy — Chapter 5",
+     "rating": "TV-G",
+     "asset": "media/readaloud-holly-ch5.mp4",
+     "thumb": "media/thumbs/readaloud-holly-ch5.jpg"
+    },
+    {
      "episode": "Junie B. Jones Is Almost a Flower Girl — Chapter 1",
      "rating": "TV-G",
      "asset": "media/readaloud-junie-flower-girl-part1.mp4",
@@ -492,6 +520,16 @@
      "parts": [
       "media/readaloud-junie-flower-girl-part1.mp4",
       "media/readaloud-junie-flower-girl-part2.mp4"
+     ]
+    },
+    {
+     "episode": "Junie B. Jones Smells Something Fishy — Chapter 1",
+     "rating": "TV-G",
+     "asset": "media/readaloud-junie-fishy-ch1-part1.mp4",
+     "thumb": "media/thumbs/readaloud-junie-fishy-ch1.jpg",
+     "parts": [
+      "media/readaloud-junie-fishy-ch1-part1.mp4",
+      "media/readaloud-junie-fishy-ch1-part2.mp4"
      ]
     },
     {
@@ -524,9 +562,9 @@
      "thumb": "media/thumbs/readaloud-amelia-last.jpg"
     }
    ],
-   "episode_count": 8
+   "episode_count": 13
   }
  ],
- "version": "3.0.23",
+ "version": "3.0.25",
  "layout": "series"
 }
