@@ -15,6 +15,7 @@
   var simStartReal = Date.now();
   var schedule = null, current = null, watchdog = null, holdMode = null;
   var lastTime = -1, lastAdvanceCheck = Date.now(), failures = 0;
+  var transitionToken = 0, loadRetries = {};
 
   function nowSec() {
     if (simBase !== null) {
@@ -52,6 +53,7 @@
   }
 
   function playEvent(state, reason) {
+    var token = ++transitionToken; // stale load handlers must never revert a bumper
     current = state;
     var resolved = C.resolveAsset(state.event, null);
     if (resolved.fallback) {
@@ -65,6 +67,7 @@
     var needSwap = !video.currentSrc.endsWith("/" + target) &&
                    !video.currentSrc.endsWith(target);
     function seekAndPlay() {
+      if (token !== transitionToken) return; // superseded transition
       var off = C.assetOffset(state, video.duration);
       if (Math.abs(video.currentTime - off) > 1.5) {
         try { video.currentTime = off; } catch (e) {}
@@ -81,22 +84,39 @@
       lastTime = -1; lastAdvanceCheck = Date.now();
     }
     if (needSwap) {
+      video.pause(); // program stops NOW; bumper/next takes over, never keeps going
       video.src = target;
-      video.addEventListener("canplay", function h() {
-        video.removeEventListener("canplay", h);
+      var started = false;
+      function onReady() {
+        if (started || token !== transitionToken) return;
+        started = true;
+        video.removeEventListener("canplay", onReady);
+        video.removeEventListener("loadedmetadata", onReady);
         log("asset_loaded", target);
         seekAndPlay();
         // iOS can drop a seek issued before data is ready and restart at 0;
         // verify the join offset actually stuck, re-seek once if not.
         setTimeout(function () {
+          if (token !== transitionToken) return;
           var want = C.assetOffset(state, video.duration);
           if (want > 5 && video.currentTime < want - 3) {
             try { video.currentTime = want; } catch (e) {}
             log("join_reseek", target + " @ " + Math.round(want) + "s");
           }
         }, 1200);
-      });
+      }
+      video.addEventListener("canplay", onReady);
+      video.addEventListener("loadedmetadata", onReady);
       video.load();
+      // If the bumper/next asset never becomes ready, retry the wall-clock
+      // event instead of sitting on the stopped program (max 2 retries).
+      setTimeout(function () {
+        if (started || token !== transitionToken || holdMode) return;
+        var id = state.event ? state.event.event_id : "off-air";
+        loadRetries[id] = (loadRetries[id] || 0) + 1;
+        log("alert_load_timeout", target + " retry " + loadRetries[id]);
+        if (loadRetries[id] <= 2) { current = null; sync("load-timeout"); }
+      }, 5000);
     } else {
       seekAndPlay();
     }
@@ -235,12 +255,19 @@
     if (!holdMode) sync("ended");
   });
   video.addEventListener("error", function () {
-    if (holdMode) return;
+    if (holdMode || !schedule) return;
     failures++;
-    log("alert_media_error", video.currentSrc + " -> fallback slate");
-    video.src = "media/fallback-slate.mp4";
-    video.load(); video.play().catch(function () {});
-    setTimeout(function () { sync("error-recovery"); }, 2000);
+    var id = current && current.event ? current.event.event_id : "off-air";
+    loadRetries[id] = (loadRetries[id] || 0) + 1;
+    log("alert_media_error", video.currentSrc + " retry " + loadRetries[id]);
+    if (loadRetries[id] <= 2) {
+      current = null;
+      setTimeout(function () { sync("error-recovery"); }, 500);
+    } else {
+      video.src = "media/fallback-slate.mp4";
+      video.load(); video.play().catch(function () {});
+      setTimeout(function () { sync("error-recovery"); }, 2000);
+    }
   }, true);
 
   /* Master Control commands (this device's player only). */
@@ -369,7 +396,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.23-20261224":"schedule.json?v=3.0.23-20261224").then(function (r) { return r.json(); })
+  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.24-20261224":"schedule.json?v=3.0.24-20261224").then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");
