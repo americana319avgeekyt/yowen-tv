@@ -7,6 +7,7 @@
   "use strict";
   var ON_AIR_START = 3000;        // 12:50 AM ET
   var ON_AIR_END = 23.5 * 3600;       // 11:30 PM ET
+  var DELAYED = true;  // 3.0.15 Owen Dec 24: broadcast delayed til downloads/encodes/uploads done; start when ready
 
   function etSecondsOfDay(now) {
     var parts = new Intl.DateTimeFormat("en-US", {
@@ -25,13 +26,13 @@
     return (+m[1]) * 3600 + (+m[2]) * 60 + (+(m[3] || 0));
   }
 
-  function isOnAir(sec) { return sec >= ON_AIR_START && sec < ON_AIR_END; }
+  function isOnAir(sec) { return !DELAYED && sec >= ON_AIR_START && sec < ON_AIR_END; }
 
   function eventAt(schedule, sec) {
     if (!isOnAir(sec)) {
       return { offAir: true, event: null, next: schedule.events[0],
                offset: 0, endsIn: null,
-               returnLabel: "12:50 AM ET" };
+               returnLabel: "when ready" };
     }
     var ev = schedule.events;
     for (var i = 0; i < ev.length; i++) {
@@ -44,7 +45,7 @@
       }
     }
     return { offAir: true, event: null, next: ev[0], offset: 0,
-             endsIn: null, returnLabel: "12:50 AM ET" };
+             endsIn: null, returnLabel: "when ready" };
   }
 
   /* Join offset inside the asset file. Looping slates wrap; trimmed filler
@@ -85,7 +86,7 @@
     return (h % 12 || 12) + ":" + String(m).padStart(2, "0") + " " + ap;
   }
 
-  var api = { ON_AIR_START: ON_AIR_START, ON_AIR_END: ON_AIR_END,
+  var api = { ON_AIR_START: ON_AIR_START, ON_AIR_END: ON_AIR_END, DELAYED: DELAYED,
               etSecondsOfDay: etSecondsOfDay, parseSim: parseSim,
               isOnAir: isOnAir, eventAt: eventAt, assetOffset: assetOffset,
               isExternal: isExternal, resolveAsset: resolveAsset,

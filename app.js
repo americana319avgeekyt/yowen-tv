@@ -25,8 +25,8 @@
       '<div class="blocks">' + progs + "</div></div>";
   }
   Promise.all([
-    fetch("schedule.json?v=3.0.14-20261224").then(function (r) { return r.json(); }),
-    fetch("hunt-schedule.json?v=3.0.14-20261224").then(function (r) { return r.json(); })
+    fetch("schedule.json?v=3.0.15-20261224").then(function (r) { return r.json(); }),
+    fetch("hunt-schedule.json?v=3.0.15-20261224").then(function (r) { return r.json(); })
   ]).then(function (all) {
     var s = all[0], h = all[1], now = nowSec(), state = C.eventAt(s, now);
     var clock = document.getElementById("clock");
@@ -34,11 +34,11 @@
       (sim !== null ? " (simulated)" : "");
     var hero = document.getElementById("hero-title");
     if (hero) hero.textContent = state.offAir
-      ? "Off air — On Demand unlocked until 12:50 AM ET"
+      ? "Broadcast delayed — On Demand unlocked until we start"
       : state.event.title;
     var heroMeta = document.getElementById("hero-meta");
     if (heroMeta) heroMeta.textContent = state.offAir
-      ? "Live returns 12:50 AM ET · 1 YOWEN + 2 HUNT"
+      ? "Live starts when ready · 1 YOWEN + 2 HUNT"
       : "1 YOWEN · started " + state.event.start_label.toUpperCase() + " ET" +
         (state.event.rating ? " · " + state.event.rating : "");
     var badge = document.getElementById("air-badge");
@@ -47,7 +47,7 @@
     if (both) {
       var up = s.guide.filter(function (g) { return (g.ends_s || g.start_s + 1800) > now; }).slice(0, 5);
       if (!C.isOnAir(now)) up = s.guide.slice(0, 5);
-      both.innerHTML = '<div class="ghead"><div>' + (C.isOnAir(now) ? "Today" : "Sign-on 12:50 AM ET") +
+      both.innerHTML = '<div class="ghead"><div>' + (C.isOnAir(now) ? "Today" : "Sign-on when ready") +
         '</div><div>Channel</div><div class="times">' +
         up.map(function (g) { return "<span>" + g.start_label.toUpperCase() + "</span>"; }).join("") +
         '</div></div>' +

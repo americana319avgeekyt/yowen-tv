@@ -28,7 +28,7 @@
     var sec = C.etSecondsOfDay(new Date());
     var state = C.eventAt(schedule, sec);
     document.getElementById("mc-preview").textContent = state.offAir
-      ? "Off air. Next: sign-on 12:50 AM ET — " +
+      ? Broadcast DELAYED (3.0.15). Next: sign-on when ready — " +
         (state.next ? state.next.title : "")
       : (state.next ? state.next.title + " at " + state.next.start_label +
          " ET" + (state.next.rating ? " (" + state.next.rating + ")" : "")

@@ -1,15 +1,15 @@
 {
  "date": "2026-12-24",
  "seed": "owen-exact-2026-12-24",
- "version": "3.0.14",
+ "version": "3.0.15",
  "channel": {
   "num": 1,
   "call": "YOWEN",
   "name": "Main · Everything"
  },
  "timezone": "America/New_York",
- "broadcast": "00:50-23:30 ET",
- "off_air": "23:30-00:50 ET",
+ "broadcast": "DELAYED Dec 24 2026 — starts when downloads/encodes/uploads are done",
+ "off_air": "delayed until ready; On Demand unlocked",
  "announcement_text": "This concludes today's programming on YOwen TV.\n\nWe invite you to remain with us for the national anthems of the United States and Canada, followed by our nightly closing prayer.\n\nFollowing this ceremony, YOwen TV will sign off for regularly scheduled overnight maintenance.\n\nWe will return to broadcasting at 12:50 AM Eastern Time.\n\nThank you for watching YOwen TV.\n\nGood night, and God bless.",
  "prayer": "Psalm 4:8",
  "events": [
@@ -71884,5 +71884,6 @@
    "media/promo-short-avgeek-4.mp4",
    "media/promo-short-hunting-4.mp4"
   ]
- }
+ },
+ "delayed": true
 }

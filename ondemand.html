@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>On Demand · YOwen TV 3.0.14</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>On Demand · YOwen TV 3.0.15</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;background:#030a1f;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 a{color:#fff;text-decoration:none}button{font:inherit}
@@ -47,23 +47,23 @@ footer{padding:26px 22px;color:#9fb8d8}
 <header class="top"><a href="index.html"><img class="logo" src="yowen-tv-logo.jpg" alt="YOwen TV"></a>
 <nav><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="watch.html?ch=1">Live</a><a href="watch.html?ch=2">HUNT</a><a class="on" href="ondemand.html">On Demand</a><a href="shows.html">Shows</a></nav>
 <div class="clock" id="od-clock"></div></header>
-<section class="hero" id="hero"><div><div class="kicker">Special On Demand · 11:30 PM–12:50 AM ET</div><h1 id="hero-title">On Demand</h1><p id="hero-desc">Pick a series, then pick an episode inside it. Live returns 12:50 AM ET.</p><p><span class="badge" id="hero-rating"></span></p><button class="btn" id="hero-open">▶ Open series</button></div></section>
+<section class="hero" id="hero"><div><div class="kicker">Special On Demand · unlocked while broadcast is delayed</div><h1 id="hero-title">On Demand</h1><p id="hero-desc">Pick a series, then pick an episode inside it. Live programming is delayed and starts when ready.</p><p><span class="badge" id="hero-rating"></span></p><button class="btn" id="hero-open">▶ Open series</button></div></section>
 <section id="player"><video id="od-video" controls playsinline preload="metadata"></video><div id="now"></div><div id="now-sub"></div></section>
 <main id="series-home"></main>
 <section id="detail" aria-live="polite"></section>
-<footer>YOwen TV 3.0.14 · YOwen Studios · Madawaska, Maine · On Demand 11:30 PM–12:50 AM ET<br>Your entertainment. Your channel.</footer>
+<footer>YOwen TV 3.0.15 · YOwen Studios · Madawaska, Maine · On Demand unlocked — broadcast delayed<br>Your entertainment. Your channel.</footer>
 </div>
 <script src="player-core.js"></script><script>
 (function(){var C=window.YOwenCore,p=new URLSearchParams(location.search),sim=C.parseSim(p.get("sim")),data=null,featured=null;
 function sec(){return sim!==null?sim:C.etSecondsOfDay(new Date());}
-function unlocked(s){return s>=84600||s<3000;}
+function unlocked(s){return true;} // 3.0.15 broadcast delayed: OD unlocked until programming resumes
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 function posterClass(sh){return sh.show==="Hunting Masters"?" contain":"";}
 var partIdx=0,partList=[];
 function play(sh,ep){var v=document.getElementById("od-video");document.getElementById("player").style.display="block";
 partList=(ep.parts&&ep.parts.length)?ep.parts:[ep.asset];partIdx=0;
 function loadPart(){document.getElementById("now").textContent=sh.show+" — "+ep.episode;
-document.getElementById("now-sub").textContent=ep.rating+" · On Demand until 12:50 AM ET"+(partList.length>1?" · Part "+(partIdx+1)+" of "+partList.length:"");
+document.getElementById("now-sub").textContent=ep.rating+" · On Demand (broadcast delayed)"+(partList.length>1?" · Part "+(partIdx+1)+" of "+partList.length:"");
 v.poster=ep.thumb;v.src=partList[partIdx];v.load();var pr=v.play();if(pr)pr.catch(function(){});}
 v.onended=function(){if(partIdx<partList.length-1){partIdx++;loadPart();}};
 loadPart();
@@ -100,6 +100,6 @@ function render(){var s=sec(),u=unlocked(s);
 document.getElementById("od-locked").style.display=u?"none":"block";
 document.getElementById("od-open").style.display=u?"block":"none";
 if(u)document.getElementById("od-clock").textContent=C.fmtClock(s).toUpperCase()+" ET";}
-fetch("ondemand.json?v=3.0.14").then(function(r){return r.json();}).then(function(d){data=d;build();render();});
+fetch("ondemand.json?v=3.0.15").then(function(r){return r.json();}).then(function(d){data=d;build();render();});
 render();setInterval(render,1000);})();
 </script></body></html>

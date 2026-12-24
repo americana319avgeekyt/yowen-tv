@@ -141,10 +141,10 @@
     setText("clock", C.fmtClock(nowSec()) + " ET" +
             (simBase !== null ? " (simulated clock)" : ""));
     if (state.offAir) {
-      setText("now-title", "YOwen TV is off air — overnight maintenance");
-      setText("now-meta", "Live returns 12:50 AM ET. On Demand is unlocked until then — see the On Demand page.");
+      setText("now-title", "YOwen TV — Broadcast Delayed");
+      setText("now-meta", "Programming is delayed while downloads, encodes and uploads finish. We start when ready. On Demand is unlocked meanwhile — see the On Demand page.");
       setText("now-rating", "");
-      setText("next-line", "Sign-on: 12:50 AM ET · " +
+      setText("next-line", "Sign-on: when ready · " +
               (state.next ? state.next.title : ""));
     } else {
       var e = state.event;
@@ -300,7 +300,7 @@
                                             : "media/off-air.mp4";
       video.loop = true; video.load(); video.play().catch(function () {});
       setText("now-title", cmd === "emergency-slate" ?
-              "Please Stand By — technical difficulties" : "YOwen TV is off air");
+              "YOwen TV — Broadcast Delayed" : "YOwen TV is off air");
       setText("air-badge", "● OFF AIR");
     } else if (cmd === "restart-player") {
       holdMode = null; current = null; sync("master-restart");
@@ -373,7 +373,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.14-20261224":"schedule.json?v=3.0.14-20261224").then(function (r) { return r.json(); })
+  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.15-20261224":"schedule.json?v=3.0.15-20261224").then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");

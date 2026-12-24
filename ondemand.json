@@ -1,5 +1,5 @@
 {
- "unlock": "23:30:00-00:50:00 ET",
+ "unlock": "unlocked while broadcast delayed (3.0.15) — locks when programming resumes",
  "shows": [
   {
    "show": "Bangor, Maine",
@@ -404,6 +404,6 @@
    "episode_count": 2
   }
  ],
- "version": "3.0.14",
+ "version": "3.0.15",
  "layout": "series"
 }
