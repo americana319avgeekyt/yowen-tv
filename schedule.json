@@ -15369,98 +15369,98 @@
   },
   {
    "event_id": "LAST-AIRING-AFTER-DOC",
-   "type": "weather",
-   "title": "Acadia Weather + Weather in the NMW \u2014 Last Airing",
+   "type": "promo",
+   "title": "Ad Break",
    "show": "Acadia Weather",
    "episode": null,
    "rating": "TV-G",
-   "asset": "media/slate-acadia-weather.mp4",
+   "asset": "media/promo-coming-up-next.mp4",
    "start_s": 83181,
    "start_label": "11:06 pm",
    "duration": 819,
    "asset_start_s": 0,
    "loop": true,
-   "note": "After documentary til 11:20 ceremony, Owen Dec 23"
+   "note": "No weather tonight buffers/ad breaks Owen Dec 23"
   },
   {
    "event_id": "FIX-408",
-   "type": "ceremony",
-   "title": "YOwen TV Sign-Off Ceremony",
+   "type": "promo",
+   "title": "Ad Break",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/ceremony-announcement.mp4",
+   "asset": "media/promo-coming-up-next.mp4",
    "start_s": 84000,
    "start_label": "11:20 pm",
    "duration": 150,
    "trimmed_filler": false,
    "asset_start_s": 0,
    "loop": true,
-   "note": null
+   "note": "No weather tonight buffers/ad breaks Owen Dec 23"
   },
   {
    "event_id": "FIX-409",
-   "type": "ceremony",
-   "title": "National Anthem of the United States",
+   "type": "promo",
+   "title": "Ad Break",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/ceremony-anthem-us.mp4",
+   "asset": "media/promo-coming-up-next.mp4",
    "start_s": 84150,
    "start_label": "11:22 pm",
    "duration": 150,
    "trimmed_filler": false,
    "asset_start_s": 0,
    "loop": true,
-   "note": null
+   "note": "No weather tonight buffers/ad breaks Owen Dec 23"
   },
   {
    "event_id": "FIX-410",
-   "type": "ceremony",
-   "title": "National Anthem of Canada",
+   "type": "promo",
+   "title": "Ad Break",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/ceremony-anthem-ca.mp4",
+   "asset": "media/promo-coming-up-next.mp4",
    "start_s": 84300,
    "start_label": "11:25 pm",
    "duration": 150,
    "trimmed_filler": false,
    "asset_start_s": 0,
    "loop": true,
-   "note": null
+   "note": "No weather tonight buffers/ad breaks Owen Dec 23"
   },
   {
    "event_id": "FIX-411",
-   "type": "ceremony",
-   "title": "Nightly Closing Prayer",
+   "type": "promo",
+   "title": "Ad Break",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/ceremony-prayer.mp4",
+   "asset": "media/promo-coming-up-next.mp4",
    "start_s": 84450,
    "start_label": "11:27 pm",
    "duration": 90,
    "trimmed_filler": false,
    "asset_start_s": 0,
    "loop": true,
-   "note": null
+   "note": "No weather tonight buffers/ad breaks Owen Dec 23"
   },
   {
    "event_id": "FIX-412",
-   "type": "ceremony",
-   "title": "YOwen TV Station Identification",
+   "type": "promo",
+   "title": "Ad Break",
    "show": null,
    "episode": null,
    "rating": null,
-   "asset": "media/ceremony-station-id.mp4",
+   "asset": "media/promo-coming-up-next.mp4",
    "start_s": 84540,
    "start_label": "11:29 pm",
    "duration": 60,
    "trimmed_filler": false,
    "asset_start_s": 0,
    "loop": true,
-   "note": null
+   "note": "No weather tonight buffers/ad breaks Owen Dec 23"
   }
  ],
  "guide": [
@@ -15521,9 +15521,9 @@
   {
    "start_s": 83181,
    "start_label": "11:06 pm",
-   "title": "Acadia Weather + Weather in the NMW \u2014 Last Airing",
+   "title": "Ad Break",
    "rating": "TV-G",
-   "ends_s": 84000
+   "ends_s": 84600
   }
  ],
  "block_rules": {
