@@ -19,16 +19,14 @@
       return '<a class="prog' + (isNow ? " now" : "") + '" href="watch.html?ch=' + num + '">' +
         "<b>" + esc(g.title) + "</b><small>" + g.start_label.toUpperCase() + " ET · " +
         esc(g.rating || "") + (isNow ? " · ON NOW" : "") + "</small></a>"; }).join("");
-    return '<div class="ghead"><div>' + (onAir ? "Today" : "Sign-on 3:00 AM ET") +
-      '</div><div>Channel</div><div class="times">' + times + '</div></div>' +
-      '<div class="grow"><div class="chan"><span class="num">' + num + '</span>' +
+    return '<div class="grow"><div class="chan"><span class="num">' + num + '</span>' +
       '<span class="call">' + call + "</span><small>" + name + "</small></div>" +
       '<div class="thumb"><img src="' + logo + '" alt="' + name + ' logo"></div>' +
       '<div class="blocks">' + progs + "</div></div>";
   }
   Promise.all([
-    fetch("schedule.json?v=3.0.1-20261224").then(function (r) { return r.json(); }),
-    fetch("hunt-schedule.json?v=3.0.1-20261224").then(function (r) { return r.json(); })
+    fetch("schedule.json?v=3.0.2-20261224").then(function (r) { return r.json(); }),
+    fetch("hunt-schedule.json?v=3.0.2-20261224").then(function (r) { return r.json(); })
   ]).then(function (all) {
     var s = all[0], h = all[1], now = nowSec(), state = C.eventAt(s, now);
     var clock = document.getElementById("clock");
@@ -45,10 +43,32 @@
         (state.event.rating ? " · " + state.event.rating : "");
     var badge = document.getElementById("air-badge");
     if (badge) badge.textContent = state.offAir ? "● OFF AIR · ON DEMAND OPEN" : "● LIVE";
-    var g1 = document.getElementById("guide-ch1");
-    if (g1) g1.innerHTML = guideRow(s, 1, "YOWEN", "Main · Everything", "yowen-tv-logo.jpg");
-    var g2 = document.getElementById("guide-ch2");
-    if (g2) g2.innerHTML = guideRow(h, 2, "HUNT", "Hunting Masters", "logo-hunting-masters.jpg");
+    var both = document.getElementById("guide-both");
+    if (both) {
+      var up = s.guide.filter(function (g) { return (g.ends_s || g.start_s + 1800) > now; }).slice(0, 5);
+      if (!C.isOnAir(now)) up = s.guide.slice(0, 5);
+      both.innerHTML = '<div class="ghead"><div>' + (C.isOnAir(now) ? "Today" : "Sign-on 3:00 AM ET") +
+        '</div><div>Channel</div><div class="times">' +
+        up.map(function (g) { return "<span>" + g.start_label.toUpperCase() + "</span>"; }).join("") +
+        '</div></div>' +
+        guideRow(s, 1, "YOWEN", "Main · Everything", "yowen-tv-logo.jpg") +
+        guideRow(h, 2, "HUNT", "Hunting Masters", "logo-hunting-masters.jpg");
+    }
+    var hr = document.getElementById("hero-rating");
+    if (hr && !state.offAir) hr.textContent = state.event.rating || "TV-G";
+    var pc = document.getElementById("preview-cap");
+    if (pc) pc.textContent = state.offAir ? "Off air · On Demand open" : state.event.title;
+    function cards(el, sched, logo, ch) {
+      if (!el) return;
+      var list = sched.guide.filter(function (g) { return (g.ends_s || g.start_s + 1800) > now; }).slice(0, 2);
+      if (!C.isOnAir(now)) list = sched.guide.slice(0, 2);
+      el.innerHTML = list.map(function (g) {
+        return '<a class="showcard" href="watch.html?ch=' + ch + '"><img src="' + logo +
+          '" alt=""><b>' + esc(g.title) + '</b><small>' + g.start_label.toUpperCase() +
+          ' ET · ' + esc(g.rating || "") + '</small></a>'; }).join("");
+    }
+    cards(document.getElementById("cards-main"), s, "yowen-tv-logo.jpg", 1);
+    cards(document.getElementById("cards-hunt"), h, "logo-hunting-masters.jpg", 2);
     var full = document.getElementById("full-guide");
     if (full) {
       function rows(sched, label) {

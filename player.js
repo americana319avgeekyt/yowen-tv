@@ -148,7 +148,7 @@
               (state.next ? state.next.title : ""));
     } else {
       var e = state.event;
-      setText("now-title", e.title);
+      setText("now-title", e.title); setText("now-title2", e.title); setText("hero-rating", e.rating || "TV-G");
       setText("now-meta", (e.show || e.type) +
               (e.episode ? " · " + e.episode : "") +
               " · started " + e.start_label + " ET");
@@ -373,7 +373,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0-20261224":"schedule.json?v=3.0-20261224").then(function (r) { return r.json(); })
+  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.2-20261224":"schedule.json?v=3.0.2-20261224").then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");
