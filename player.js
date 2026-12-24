@@ -1,4 +1,4 @@
-/* YOwen TV 2.0 Watch Live player.
+/* YOwen TV 3.0 Watch Live player (ch=1 YOWEN, ch=2 HUNT).
    Same-origin assets only, school-safe copy first/default, wall-clock join,
    preload next, transition watchdog (program stops, bumper takes over, next
    starts — even if 'ended' never fires), advancing-time verification,
@@ -142,7 +142,7 @@
             (simBase !== null ? " (simulated clock)" : ""));
     if (state.offAir) {
       setText("now-title", "YOwen TV is off air — overnight maintenance");
-      setText("now-meta", "We return to broadcasting at 3:00 AM Eastern Time.");
+      setText("now-meta", "Live returns 3:00 AM ET. On Demand is unlocked until then — see the On Demand page.");
       setText("now-rating", "");
       setText("next-line", "Sign-on: 3:00 AM ET · " +
               (state.next ? state.next.title : ""));
@@ -373,7 +373,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch("schedule.json").then(function (r) { return r.json(); })
+  fetch(params.get("ch")==="2"?"hunt-schedule.json":"schedule.json").then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");

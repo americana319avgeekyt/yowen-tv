@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>On Demand · YOwen TV 3.0</title><link rel="stylesheet" href="style.css"></head><body><nav class="rail"><div class="dot">Y</div><a href="index.html" class="">Home</a><a href="guide.html" class="">Guide</a><a href="watch.html?ch=1" class="">Live</a><a href="watch.html?ch=2">HUNT</a><a href="ondemand.html" class="on">On Demand</a><a href="shows.html">Shows</a><a href="about.html">About</a></nav><main><header class="info"><div><img class="brandlogo" src="yowen-tv-logo.jpg" alt="YOwen TV logo">
+<h1>On Demand</h1><div class="sub" id="od-status">Checking the clock…</div>
+<p class="desc">On Demand unlocks after the 11:30 PM sign-off and stays open until 3:00 AM ET, while live is off air. During broadcast hours it is locked — like real television, you watch the channel.</p></div>
+<div><div class="clock" id="od-clock"></div></div></header>
+<div class="player-wrap" id="od-player-wrap" style="display:none"><video class="channel" id="od-video" controls playsinline preload="metadata"></video></div>
+<div class="nowbar"><strong id="od-now"></strong></div>
+<div class="grid" id="od-grid"></div>
+<footer>YOwen TV 3.0 · YOwen Studios · Madawaska, Maine · Broadcasting 3:00 AM–11:30 PM ET · On Demand 11:30 PM–3:00 AM ET · Free for every viewer<br>Your entertainment. Your channel.</footer></main><script src="player-core.js"></script><script>
+(function(){var C=window.YOwenCore;var p=new URLSearchParams(location.search);
+var sim=C.parseSim(p.get("sim"));var sec=sim!==null?sim:C.etSecondsOfDay(new Date());
+var unlocked=sec>=23.5*3600||sec<3*3600;
+document.getElementById("od-clock").textContent=C.fmtClock(sec).toUpperCase()+" ET"+(sim!==null?" (simulated)":"");
+document.getElementById("od-status").textContent=unlocked?"🔓 Unlocked — live is off air until 3:00 AM ET":"🔒 Locked during broadcast hours — unlocks 11:30 PM ET";
+fetch("ondemand.json").then(function(r){return r.json();}).then(function(d){
+document.getElementById("od-grid").innerHTML=d.items.map(function(it,i){
+return '<div class="card'+(unlocked?"":" locked")+'"><h3>'+it.title+'</h3><p><span class="badge rating">'+it.rating+'</span></p>'+
+(unlocked?'<button class="btn" data-i="'+i+'">▶ Play</button>':'<p>Unlocks 11:30 PM ET</p>')+'</div>';}).join("");
+document.querySelectorAll("[data-i]").forEach(function(b){b.onclick=function(){
+var it=d.items[+b.dataset.i];var v=document.getElementById("od-video");
+document.getElementById("od-player-wrap").style.display="block";
+document.getElementById("od-now").textContent="Now playing: "+it.title+" ("+it.rating+")";
+v.src=it.asset;v.load();v.play();window.scrollTo(0,0);};});
+});})();
+</script></body></html>
