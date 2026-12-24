@@ -15351,25 +15351,10 @@
    "asset": "media/slate-acadia-weather.mp4",
    "start_s": 82648,
    "start_label": "10:57 pm",
-   "duration": 296,
+   "duration": 1952,
    "asset_start_s": 0,
    "loop": true,
    "note": "After documentary, Owen Dec 23"
-  },
-  {
-   "event_id": "BANGOR-AFTER-REPORT",
-   "type": "program",
-   "title": "Bangor, Maine \u2014 S2 E3 \u00b7 The Police Raids the Mini House",
-   "show": "Bangor, Maine",
-   "episode": "S2 E3",
-   "rating": "TV-MA",
-   "asset": "media/bangor-s2e3.mp4",
-   "start_s": 82944,
-   "start_label": "11:02 pm",
-   "duration": 1656,
-   "asset_start_s": 0,
-   "loop": false,
-   "note": null
   },
   {
    "event_id": "FIX-408",
@@ -15512,13 +15497,6 @@
    "start_label": "10:57 pm",
    "title": "Acadia Weather + Weather in the NMW \u2014 Last Airing",
    "rating": "TV-G",
-   "ends_s": 82944
-  },
-  {
-   "start_s": 82944,
-   "start_label": "11:02 pm",
-   "title": "Bangor, Maine \u2014 S2 E3",
-   "rating": "TV-MA",
    "ends_s": 84600
   }
  ],
