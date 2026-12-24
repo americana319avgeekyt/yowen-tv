@@ -112,7 +112,7 @@
   function armWatchdog(state) {
     clearTimeout(watchdog);
     if (holdMode || state.offAir || !state.event) {
-      // Still re-check the clock so 1:05 AM sign-on / 11:30 PM sign-off happen.
+      // Still re-check the clock so 12:50 AM sign-on / 11:30 PM sign-off happen.
       watchdog = setTimeout(function () { sync("clock-check"); }, 5000 / simSpeed);
       return;
     }
@@ -142,9 +142,9 @@
             (simBase !== null ? " (simulated clock)" : ""));
     if (state.offAir) {
       setText("now-title", "YOwen TV is off air — overnight maintenance");
-      setText("now-meta", "Live returns 1:05 AM ET. On Demand is unlocked until then — see the On Demand page.");
+      setText("now-meta", "Live returns 12:50 AM ET. On Demand is unlocked until then — see the On Demand page.");
       setText("now-rating", "");
-      setText("next-line", "Sign-on: 1:05 AM ET · " +
+      setText("next-line", "Sign-on: 12:50 AM ET · " +
               (state.next ? state.next.title : ""));
     } else {
       var e = state.event;
@@ -373,7 +373,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.11-20261224":"schedule.json?v=3.0.11-20261224").then(function (r) { return r.json(); })
+  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.12-20261224":"schedule.json?v=3.0.12-20261224").then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");
