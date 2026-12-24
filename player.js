@@ -184,21 +184,17 @@
         (state.event.note ? "<p class='muted'>" + state.event.note + "</p>" : "") +
         "</div>";
     } else cer.innerHTML = "";
-    // Upcoming list: next 8 programs (no rating cards/bumpers/promos).
+    // Upcoming list: next 8 guide listings (exact Dec 24 programs,
+    // Junie/Holly included; guide ends_s keeps current listing first).
     var up = document.getElementById("upcoming");
-    if (schedule && state.index !== undefined) {
-      var seen = {}, upcoming = [];
-      for (var i = state.index + 1; i < schedule.events.length && upcoming.length < 8; i++) {
-        var ev = schedule.events[i];
-        if (["program", "weather", "ceremony"].indexOf(ev.type) < 0) continue;
-        if (upcoming.length && upcoming[upcoming.length - 1].title === ev.title) continue;
-        if (state.event && ev.title === state.event.title && !upcoming.length) continue;
-        upcoming.push(ev);
-      }
+    if (schedule && schedule.guide) {
+      var upcoming = schedule.guide.filter(function (g) {
+        return (g.ends_s || g.start_s + 1800) > nowSec();
+      }).slice(0, 8);
       var rows = upcoming
-        .map(function (e) {
-          return "<tr><td>" + e.start_label + "</td><td>" + e.title +
-                 "</td><td>" + (e.rating || "") + "</td></tr>";
+        .map(function (g) {
+          return "<tr><td>" + g.start_label + "</td><td>" + g.title +
+                 "</td><td>" + (g.rating || "") + "</td></tr>";
         }).join("");
       up.innerHTML = "<table><tr><th>Time (ET)</th><th>Program</th><th>Rating</th></tr>" +
                      rows + "</table>";
@@ -373,7 +369,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.21-20261224":"schedule.json?v=3.0.21-20261224").then(function (r) { return r.json(); })
+  fetch(params.get("ch")==="2"?"hunt-schedule.json?v=3.0.23-20261224":"schedule.json?v=3.0.23-20261224").then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");
