@@ -1,5 +1,5 @@
 {
- "active": false,
- "command": null,
- "note": "3.0.17 Owen Dec 24 02:02 ET: whole schedule updated, delayed resume 3:00 AM ET, OD locks 3:00 AM."
+ "active": true,
+ "command": "play-alert-wind-dec24-1847",
+ "note": "Owen Dec 24: air Wind Advisory bulletin once"
 }

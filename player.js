@@ -278,17 +278,17 @@
     if (cmd && cmd.indexOf("play-alert") === 0) {
       holdMode = "alert";
       var alertEvent = { event_id: "ALERT-NOW", type: "weather",
-        title: "YOwen TV Weather Alert \u2014 Winter Weather Advisory",
-        show: "Acadia Weather", episode: "NWS Caribou Winter Weather Advisory",
-        rating: "TV-G", asset: "media/weather-alert-bulletin.mp4",
-        duration: 150, asset_start_s: 0, loop: false, start_label: "now",
+        title: "YOwen TV Weather Alert \u2014 Wind Advisory",
+        show: "Acadia Weather", episode: "NWS Caribou Wind Advisory",
+        rating: "TV-G", asset: "media/weather-alert-wind-dec24.mp4",
+        duration: 95, asset_start_s: 0, loop: false, start_label: "now",
         note: "Not an official EAS activation. Source labelled." };
       playEvent({ offAir: false, event: alertEvent, next: state.event,
-                  offset: 0, endsIn: 150, index: state.index },
+                  offset: 0, endsIn: 95, index: state.index },
                 "master-play-alert");
       setText("air-badge", "\u25cf WEATHER ALERT");
       setTimeout(function () { holdMode = null; sync("alert-done"); },
-                 150000 / simSpeed);
+                 95000 / simSpeed);
     } else if (cmd === "play-bumper") {
       holdMode = "bumper";
       var block = schedule.blocks.filter(function (b) {
@@ -396,7 +396,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch((params.get("ch")==="2"?"hunt-schedule.json":"schedule.json")+"?v=3.0.33-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
+  fetch((params.get("ch")==="2"?"hunt-schedule.json":"schedule.json")+"?v=3.0.34-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");

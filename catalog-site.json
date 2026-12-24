@@ -45,14 +45,14 @@
     "in_today_rotation": false
    },
    {
-    "episode": "Pok\u00e9mon Sword for Nintendo Switch",
+    "episode": "Pokémon Sword for Nintendo Switch",
     "rating": "TV-G",
     "duration": 1436.1,
     "file": "games-pokemon-sword.mp4",
     "in_today_rotation": false
    },
    {
-    "episode": "WWF No Mercy \u2014 Music",
+    "episode": "WWF No Mercy — Music",
     "rating": "TV-PG",
     "duration": 149.0,
     "file": "games-wwf-no-mercy.mp4",
@@ -61,28 +61,28 @@
   ],
   "Hunting Masters": [
    {
-    "episode": "S1A E1 \u00b7 Season 1A Episode 1",
+    "episode": "S1A E1 · Season 1A Episode 1",
     "rating": "TV-14 L",
     "duration": 1267.9,
     "file": "hunting-s1a-e1.mp4",
     "in_today_rotation": true
    },
    {
-    "episode": "S1A E2 \u00b7 Season 1A Episode 2",
+    "episode": "S1A E2 · Season 1A Episode 2",
     "rating": "TV-14 L",
     "duration": 338.7,
     "file": "hunting-s1a-e2.mp4",
     "in_today_rotation": true
    },
    {
-    "episode": "S1 E1 \u00b7 Nature's Prank",
+    "episode": "S1 E1 · Nature's Prank",
     "rating": "TV-14 L",
     "duration": 352.8,
     "file": "hunting-s1e1-natures-prank.mp4",
     "in_today_rotation": true
    },
    {
-    "episode": "S1 E2 \u00b7 Deer",
+    "episode": "S1 E2 · Deer",
     "rating": "TV-14 L",
     "duration": 249.8,
     "file": "hunting-s1e2-deer.mp4",
@@ -99,7 +99,7 @@
     "long_form_over_10min": true
    },
    {
-    "episode": "Real Evolution of Owen Cyr videos\ufffc",
+    "episode": "Real Evolution of Owen Cyr videos￼",
     "rating": "TV-G",
     "duration": 777,
     "file": null,
@@ -141,77 +141,77 @@
   ],
   "Bangor, Maine": [
    {
-    "episode": "S1 E1 \u00b7 Bangor vs. Brewer",
+    "episode": "S1 E1 · Bangor vs. Brewer",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e1.mp4",
     "in_today_rotation": false
    },
    {
-    "episode": "S1 E2 \u00b7 The Bridge Toll",
+    "episode": "S1 E2 · The Bridge Toll",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e2.mp4",
     "in_today_rotation": true
    },
    {
-    "episode": "S1 E3 \u00b7 631 F*** You Way",
+    "episode": "S1 E3 · 631 F*** You Way",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e3.mp4",
     "in_today_rotation": true
    },
    {
-    "episode": "S1 E4 \u00b7 Newport",
+    "episode": "S1 E4 · Newport",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e4.mp4",
     "in_today_rotation": false
    },
    {
-    "episode": "S1 E5 \u00b7 Eddington",
+    "episode": "S1 E5 · Eddington",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e5.mp4",
     "in_today_rotation": true
    },
    {
-    "episode": "S1 E6 \u00b7 Holden",
+    "episode": "S1 E6 · Holden",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e6.mp4",
     "in_today_rotation": false
    },
    {
-    "episode": "S1 E7 \u00b7 Famous",
+    "episode": "S1 E7 · Famous",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e7.mp4",
     "in_today_rotation": false
    },
    {
-    "episode": "S1 E8 \u00b7 The Bridge",
+    "episode": "S1 E8 · The Bridge",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e8.mp4",
     "in_today_rotation": false
    },
    {
-    "episode": "S1 E9 \u00b7 The Trapple Watch",
+    "episode": "S1 E9 · The Trapple Watch",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-e9.mp4",
     "in_today_rotation": false
    },
    {
-    "episode": "S2 E2 \u00b7 Bollywood",
+    "episode": "S2 E2 · Bollywood",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-s2e2.mp4",
     "in_today_rotation": false
    },
    {
-    "episode": "S2 E3 \u00b7 The Police Raids the Mini House",
+    "episode": "S2 E3 · The Police Raids the Mini House",
     "rating": "TV-MA",
     "duration": 930.0,
     "file": "bangor-s2e3.mp4",
@@ -294,7 +294,7 @@
   ],
   "Owen Read Aloud": [
    {
-    "episode": "Amelia Bedelia Goes Camping \u2014 Chapter 1",
+    "episode": "Amelia Bedelia Goes Camping — Chapter 1",
     "book": "Amelia Bedelia Goes Camping",
     "episode_order": 1,
     "rating": "TV-G",
@@ -305,7 +305,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Amelia Bedelia Goes Camping \u2014 Chapter 2",
+    "episode": "Amelia Bedelia Goes Camping — Chapter 2",
     "book": "Amelia Bedelia Goes Camping",
     "episode_order": 2,
     "rating": "TV-G",
@@ -316,7 +316,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Amelia Bedelia Goes Camping \u2014 Last Chapter",
+    "episode": "Amelia Bedelia Goes Camping — Last Chapter",
     "book": "Amelia Bedelia Goes Camping",
     "episode_order": 3,
     "rating": "TV-G",
@@ -327,7 +327,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Dog Man: A Tale of Two Kitties \u2014 Full Read Aloud",
+    "episode": "Dog Man: A Tale of Two Kitties — Full Read Aloud",
     "book": "Dog Man: A Tale of Two Kitties",
     "episode_order": 1,
     "rating": "TV-G",
@@ -338,7 +338,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Holly the Christmas Fairy \u2014 Chapter 1",
+    "episode": "Holly the Christmas Fairy — Chapter 1",
     "book": "Holly the Christmas Fairy",
     "episode_order": 1,
     "rating": "TV-G",
@@ -349,7 +349,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Holly the Christmas Fairy \u2014 Chapter 2",
+    "episode": "Holly the Christmas Fairy — Chapter 2",
     "book": "Holly the Christmas Fairy",
     "episode_order": 2,
     "rating": "TV-G",
@@ -360,7 +360,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Holly the Christmas Fairy \u2014 Chapter 3",
+    "episode": "Holly the Christmas Fairy — Chapter 3",
     "book": "Holly the Christmas Fairy",
     "episode_order": 3,
     "rating": "TV-G",
@@ -371,7 +371,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Holly the Christmas Fairy \u2014 Chapter 4",
+    "episode": "Holly the Christmas Fairy — Chapter 4",
     "book": "Holly the Christmas Fairy",
     "episode_order": 4,
     "rating": "TV-G",
@@ -382,7 +382,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Holly the Christmas Fairy \u2014 Chapter 5",
+    "episode": "Holly the Christmas Fairy — Chapter 5",
     "book": "Holly the Christmas Fairy",
     "episode_order": 5,
     "rating": "TV-G",
@@ -393,7 +393,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Junie B. Jones Is Almost a Flower Girl \u2014 Chapter 1",
+    "episode": "Junie B. Jones Is Almost a Flower Girl — Chapter 1",
     "book": "Junie B. Jones Is Almost a Flower Girl",
     "episode_order": 1,
     "rating": "TV-G",
@@ -404,7 +404,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Junie B. Jones Smells Something Fishy \u2014 Chapter 1",
+    "episode": "Junie B. Jones Smells Something Fishy — Chapter 1",
     "book": "Junie B. Jones Smells Something Fishy",
     "episode_order": 1,
     "rating": "TV-G",
@@ -415,7 +415,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Junie B. Jones Smells Something Fishy \u2014 Chapter 2",
+    "episode": "Junie B. Jones Smells Something Fishy — Chapter 2",
     "book": "Junie B. Jones Smells Something Fishy",
     "episode_order": 2,
     "rating": "TV-G",
@@ -426,7 +426,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Pete the Cat: Scuba Cat \u2014 Full Read Aloud",
+    "episode": "Pete the Cat: Scuba Cat — Full Read Aloud",
     "book": "Pete the Cat: Scuba Cat",
     "episode_order": 1,
     "rating": "TV-G",
@@ -437,7 +437,7 @@
     "grouping": "by book, episode order within book"
    },
    {
-    "episode": "Spring Stinks (A Little Bruce Book) \u2014 Full Read Aloud",
+    "episode": "Spring Stinks (A Little Bruce Book) — Full Read Aloud",
     "book": "Spring Stinks (A Little Bruce Book)",
     "episode_order": 1,
     "rating": "TV-G",
@@ -452,8 +452,8 @@
  "in_production": [
   {
    "show": "Bangor, Maine",
-   "episode": "S2 E1 \u00b7 Demolition on I-395",
-   "status": "in production \u2014 realistic cut not finished, not scheduled"
+   "episode": "S2 E1 · Demolition on I-395",
+   "status": "in production — realistic cut not finished, not scheduled"
   }
  ]
 }
