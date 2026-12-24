@@ -27,8 +27,8 @@
       '<div class="blocks">' + progs + "</div></div>";
   }
   Promise.all([
-    fetch("schedule.json").then(function (r) { return r.json(); }),
-    fetch("hunt-schedule.json").then(function (r) { return r.json(); })
+    fetch("schedule.json?v=3.0-20261224").then(function (r) { return r.json(); }),
+    fetch("hunt-schedule.json?v=3.0-20261224").then(function (r) { return r.json(); })
   ]).then(function (all) {
     var s = all[0], h = all[1], now = nowSec(), state = C.eventAt(s, now);
     var clock = document.getElementById("clock");
