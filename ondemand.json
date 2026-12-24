@@ -3,42 +3,98 @@
  "shows": [
   {
    "show": "Bangor, Maine",
-   "desc": "TV-MA animated adult comedy \u2014 tap an episode to play it right here.",
+   "desc": "TV-MA animated adult comedy — every episode, in order.",
    "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/bangor-s2e1.jpg",
+   "rating": "TV-MA",
    "episodes": [
     {
-     "episode": "S2 E3 \u00b7 The Police Raids the Mini House",
+     "episode": "S1 E1 · Bangor vs. Brewer",
      "rating": "TV-MA",
-     "asset": "media/bangor-s2e3.mp4",
-     "thumb": "media/thumbs/bangor-s2e3.jpg"
+     "asset": "media/bangor-e1.mp4",
+     "thumb": "media/thumbs/bangor-e1.jpg"
     },
     {
-     "episode": "S1 E5 \u00b7 Eddington",
+     "episode": "S1 E2 · The Bridge Toll",
      "rating": "TV-MA",
-     "asset": "media/bangor-e5.mp4",
-     "thumb": "media/thumbs/bangor-e5.jpg"
+     "asset": "media/bangor-e2.mp4",
+     "thumb": "media/thumbs/bangor-e2.jpg"
     },
     {
-     "episode": "S1 E3 \u00b7 631 F*** You Way",
+     "episode": "S1 E3 · 631 F*** You Way",
      "rating": "TV-MA",
      "asset": "media/bangor-e3.mp4",
      "thumb": "media/thumbs/bangor-e3.jpg"
     },
     {
-     "episode": "S1 E2 \u00b7 The Bridge Toll",
+     "episode": "S1 E4 · Newport",
      "rating": "TV-MA",
-     "asset": "media/bangor-e2.mp4",
-     "thumb": "media/thumbs/bangor-e2.jpg"
+     "asset": "media/bangor-e4.mp4",
+     "thumb": "media/thumbs/bangor-e4.jpg"
+    },
+    {
+     "episode": "S1 E5 · Eddington",
+     "rating": "TV-MA",
+     "asset": "media/bangor-e5.mp4",
+     "thumb": "media/thumbs/bangor-e5.jpg"
+    },
+    {
+     "episode": "S1 E6 · Holden",
+     "rating": "TV-MA",
+     "asset": "media/bangor-e6.mp4",
+     "thumb": "media/thumbs/bangor-e6.jpg"
+    },
+    {
+     "episode": "S1 E7 · Famous",
+     "rating": "TV-MA",
+     "asset": "media/bangor-e7.mp4",
+     "thumb": "media/thumbs/bangor-e7.jpg"
+    },
+    {
+     "episode": "S1 E8 · The Bridge",
+     "rating": "TV-MA",
+     "asset": "media/bangor-e8.mp4",
+     "thumb": "media/thumbs/bangor-e8.jpg"
+    },
+    {
+     "episode": "S1 E9 · The Trapple Watch",
+     "rating": "TV-MA",
+     "asset": "media/bangor-e9.mp4",
+     "thumb": "media/thumbs/bangor-e9.jpg"
+    },
+    {
+     "episode": "S2 E1 · Demolition on I-395",
+     "rating": "TV-MA",
+     "asset": "media/bangor-s2e1.mp4",
+     "thumb": "media/thumbs/bangor-s2e1.jpg"
+    },
+    {
+     "episode": "S2 E2 · Bollywood",
+     "rating": "TV-MA",
+     "asset": "media/bangor-s2e2.mp4",
+     "thumb": "media/thumbs/bangor-s2e2.jpg"
+    },
+    {
+     "episode": "S2 E3 · The Police Raids the Mini House",
+     "rating": "TV-MA",
+     "asset": "media/bangor-s2e3.mp4",
+     "thumb": "media/thumbs/bangor-s2e3.jpg"
+    },
+    {
+     "episode": "BTS · 6 Days to the Bridge",
+     "rating": "TV-MA",
+     "asset": "media/bangor-bts.mp4",
+     "thumb": "media/thumbs/bangor-bts.jpg"
     }
    ],
-   "poster": "media/thumbs/bangor-s2e3.jpg",
-   "episode_count": 4,
-   "rating": "TV-MA"
+   "episode_count": 13
   },
   {
    "show": "Hunting Masters",
    "desc": "Trail cameras, tracking, and real time in the North Maine Woods.",
    "logo": "logo-hunting-masters.jpg",
+   "poster": "logo-hunting-masters.jpg",
+   "rating": "TV-14 L",
    "episodes": [
     {
      "episode": "S1A E1",
@@ -47,108 +103,138 @@
      "thumb": "media/thumbs/hunting-s1a-e1.jpg"
     },
     {
-     "episode": "S1 E1 \u00b7 Nature's Prank",
-     "rating": "TV-14 L",
-     "asset": "media/hunting-s1e1-natures-prank.mp4",
-     "thumb": "media/thumbs/hunting-s1e1-natures-prank.jpg"
-    },
-    {
-     "episode": "S1 E2 \u00b7 Deer",
-     "rating": "TV-14 L",
-     "asset": "media/hunting-s1e2-deer.mp4",
-     "thumb": "media/thumbs/hunting-s1e2-deer.jpg"
-    },
-    {
      "episode": "S1A E2",
      "rating": "TV-14 L",
      "asset": "media/hunting-s1a-e2.mp4",
      "thumb": "media/thumbs/hunting-s1a-e2.jpg"
     },
     {
-     "episode": "S1 E4 \u00b7 Taking Down Madawaska Cam",
+     "episode": "S1 E1 · Nature's Prank",
      "rating": "TV-14 L",
-     "asset": "media/hunting-s1e4-tiktok.mp4",
+     "asset": "media/hunting-s1e1-natures-prank.mp4",
+     "thumb": "media/thumbs/hunting-s1e1-natures-prank.jpg"
+    },
+    {
+     "episode": "S1 E2 · Deer",
+     "rating": "TV-14 L",
+     "asset": "media/hunting-s1e2-deer.mp4",
+     "thumb": "media/thumbs/hunting-s1e2-deer.jpg"
+    },
+    {
+     "episode": "S1 E3",
+     "rating": "TV-14 L",
+     "asset": "media/hunting-s1e3.mp4",
+     "thumb": "media/thumbs/hunting-s1e3.jpg"
+    },
+    {
+     "episode": "S1 E4 · Taking Down Madawaska Cam",
+     "rating": "TV-14 L",
+     "asset": "media/hunting-s1e4-madawaska-cam.mp4",
      "thumb": "media/thumbs/hunting-s1e4-tiktok.jpg"
+    },
+    {
+     "episode": "S1 E5",
+     "rating": "TV-14 L",
+     "asset": "media/hunting-s1e5.mp4",
+     "thumb": "media/thumbs/hunting-s1e5.jpg"
+    },
+    {
+     "episode": "S1 E6",
+     "rating": "TV-14 L",
+     "asset": "media/hunting-s1e6.mp4",
+     "thumb": "media/thumbs/hunting-s1e6.jpg"
+    },
+    {
+     "episode": "S1 E7 · Square Lake Rd",
+     "rating": "TV-14 L",
+     "asset": "media/hunting-s1e7.mp4",
+     "thumb": "media/thumbs/hunting-s1e7.jpg"
     }
    ],
-   "poster": "logo-hunting-masters.jpg",
-   "episode_count": 5,
-   "rating": "TV-14 L"
+   "episode_count": 9
   },
   {
    "show": "YOwen Movies",
-   "desc": "Owen\u2019s movies, in parts, in order.",
+   "desc": "Owen's movies, in parts, in order.",
    "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/avgeek-long-my-2-fun-days-part1.jpg",
+   "rating": "TV-PG",
    "episodes": [
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 1",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 1",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part1.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part1.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 2",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 2",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part2.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part2.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 3",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 3",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part3.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part3.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 4",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 4",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part4.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part4.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 5",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 5",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part5.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part5.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 6",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 6",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part6.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part6.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 7",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 7",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part7.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part7.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 8",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 8",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part8.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part8.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 9",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 9",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part9.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part9.jpg"
     }
    ],
-   "poster": "media/thumbs/avgeek-long-my-2-fun-days-part1.jpg",
-   "episode_count": 9,
-   "rating": "TV-PG"
+   "episode_count": 9
   },
   {
    "show": "Owen Games",
    "desc": "Gaming videos from the YOwen Studios vault.",
    "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/games-brookhaven-2.jpg",
+   "rating": "TV-G",
    "episodes": [
     {
-     "episode": "Brookhaven on Roblox 2",
+     "episode": "Adopt Me on Roblox",
      "rating": "TV-G",
-     "asset": "media/games-brookhaven-2.mp4",
-     "thumb": "media/thumbs/games-brookhaven-2.jpg"
+     "asset": "media/games-adopt-me.mp4",
+     "thumb": "media/thumbs/games-adopt-me.jpg"
+    },
+    {
+     "episode": "AEW Battle",
+     "rating": "TV-PG",
+     "asset": "media/games-aew-battle.mp4",
+     "thumb": "media/thumbs/games-aew-battle.jpg"
     },
     {
      "episode": "Brookhaven on Roblox",
@@ -157,26 +243,44 @@
      "thumb": "media/thumbs/games-brookhaven-1.jpg"
     },
     {
+     "episode": "Brookhaven on Roblox 2",
+     "rating": "TV-G",
+     "asset": "media/games-brookhaven-2.mp4",
+     "thumb": "media/thumbs/games-brookhaven-2.jpg"
+    },
+    {
      "episode": "Mario Kart 8 for Nintendo Switch",
      "rating": "TV-G",
      "asset": "media/games-mario-kart-8.mp4",
      "thumb": "media/thumbs/games-mario-kart-8.jpg"
     },
     {
-     "episode": "Adopt Me on Roblox",
+     "episode": "Monopoly for Nintendo Switch",
      "rating": "TV-G",
-     "asset": "media/games-adopt-me.mp4",
-     "thumb": "media/thumbs/games-adopt-me.jpg"
+     "asset": "media/games-monopoly.mp4",
+     "thumb": "media/thumbs/games-monopoly.jpg"
+    },
+    {
+     "episode": "Pokémon Sword for Nintendo Switch",
+     "rating": "TV-G",
+     "asset": "media/games-pokemon-sword.mp4",
+     "thumb": "media/thumbs/games-pokemon-sword.jpg"
+    },
+    {
+     "episode": "WWF No Mercy — Music",
+     "rating": "TV-PG",
+     "asset": "media/games-wwf-no-mercy.mp4",
+     "thumb": "media/thumbs/games-wwf-no-mercy.jpg"
     }
    ],
-   "poster": "media/thumbs/games-brookhaven-2.jpg",
-   "episode_count": 4,
-   "rating": "TV-G"
+   "episode_count": 8
   },
   {
    "show": "American A319 Avgeek",
    "desc": "Long-form Avgeek videos, over 10 minutes.",
    "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/avgeek-long-real-evolution.jpg",
+   "rating": "TV-G",
    "episodes": [
     {
      "episode": "Real Evolution of Owen Cyr Videos",
@@ -197,14 +301,64 @@
      "thumb": "media/thumbs/avgeek-long-basics-of-baseball.jpg"
     }
    ],
-   "poster": "media/thumbs/avgeek-long-real-evolution.jpg",
-   "episode_count": 3,
-   "rating": "TV-G"
+   "episode_count": 3
+  },
+  {
+   "show": "ACADIA: The Story of a People",
+   "desc": "57-minute YOwen Studios documentary.",
+   "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/acadia-doc-part1.jpg",
+   "rating": "TV-PG",
+   "episodes": [
+    {
+     "episode": "ACADIA: The Story of a People · Part 1",
+     "rating": "TV-PG",
+     "asset": "media/acadia-doc-part1.mp4",
+     "thumb": "media/thumbs/acadia-doc-part1.jpg"
+    },
+    {
+     "episode": "ACADIA: The Story of a People · Part 2",
+     "rating": "TV-PG",
+     "asset": "media/acadia-doc-part2.mp4",
+     "thumb": "media/thumbs/acadia-doc-part2.jpg"
+    },
+    {
+     "episode": "ACADIA: The Story of a People · Part 3",
+     "rating": "TV-PG",
+     "asset": "media/acadia-doc-part3.mp4",
+     "thumb": "media/thumbs/acadia-doc-part3.jpg"
+    }
+   ],
+   "episode_count": 3
+  },
+  {
+   "show": "YOwen News",
+   "desc": "The Evening Report with Jarvis.",
+   "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/evening-report-30min-part1.jpg",
+   "rating": "TV-G",
+   "episodes": [
+    {
+     "episode": "YOwen News Evening Report · Part 1",
+     "rating": "TV-G",
+     "asset": "media/evening-report-30min-part1.mp4",
+     "thumb": "media/thumbs/evening-report-30min-part1.jpg"
+    },
+    {
+     "episode": "YOwen News Evening Report · Part 2",
+     "rating": "TV-G",
+     "asset": "media/evening-report-30min-part2.mp4",
+     "thumb": "media/thumbs/evening-report-30min-part2.jpg"
+    }
+   ],
+   "episode_count": 2
   },
   {
    "show": "Blue and Zara",
-   "desc": "Dark fantasy \u2014 Season 1 trailer.",
+   "desc": "Dark fantasy — Season 1 trailer.",
    "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/blue-zara-trailer.jpg",
+   "rating": "TV-PG",
    "episodes": [
     {
      "episode": "Season 1 Trailer",
@@ -213,11 +367,9 @@
      "thumb": "media/thumbs/blue-zara-trailer.jpg"
     }
    ],
-   "poster": "media/thumbs/blue-zara-trailer.jpg",
-   "episode_count": 1,
-   "rating": "TV-PG"
+   "episode_count": 1
   }
  ],
- "version": "3.0.4",
+ "version": "3.0.6",
  "layout": "series"
 }
