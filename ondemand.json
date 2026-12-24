@@ -1,5 +1,5 @@
 {
- "unlock": "23:30:00-01:05:00 ET",
+ "unlock": "23:30:00-00:50:00 ET",
  "shows": [
   {
    "show": "Bangor, Maine",
@@ -380,8 +380,30 @@
     }
    ],
    "episode_count": 1
+  },
+  {
+   "show": "Owen Read Aloud",
+   "desc": "Owen reads aloud — by book.",
+   "logo": "yowen-tv-logo.jpg",
+   "poster": "media/thumbs/readaloud-pete-the-cat.jpg",
+   "rating": "TV-G",
+   "episodes": [
+    {
+     "episode": "Pete the Cat",
+     "rating": "TV-G",
+     "asset": "media/readaloud-pete-the-cat.mp4",
+     "thumb": "media/thumbs/readaloud-pete-the-cat.jpg"
+    },
+    {
+     "episode": "Spring Stinks",
+     "rating": "TV-G",
+     "asset": "media/readaloud-spring-stinks.mp4",
+     "thumb": "media/thumbs/readaloud-spring-stinks.jpg"
+    }
+   ],
+   "episode_count": 2
   }
  ],
- "version": "3.0.10",
+ "version": "3.0.14",
  "layout": "series"
 }
