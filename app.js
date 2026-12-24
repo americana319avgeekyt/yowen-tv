@@ -27,8 +27,8 @@
       '<div class="blocks">' + progs + "</div></div>";
   }
   Promise.all([
-    fetch("schedule.json?v=3.0-20261224").then(function (r) { return r.json(); }),
-    fetch("hunt-schedule.json?v=3.0-20261224").then(function (r) { return r.json(); })
+    fetch("schedule.json?v=3.0.1-20261224").then(function (r) { return r.json(); }),
+    fetch("hunt-schedule.json?v=3.0.1-20261224").then(function (r) { return r.json(); })
   ]).then(function (all) {
     var s = all[0], h = all[1], now = nowSec(), state = C.eventAt(s, now);
     var clock = document.getElementById("clock");
@@ -48,7 +48,7 @@
     var g1 = document.getElementById("guide-ch1");
     if (g1) g1.innerHTML = guideRow(s, 1, "YOWEN", "Main · Everything", "yowen-tv-logo.jpg");
     var g2 = document.getElementById("guide-ch2");
-    if (g2) g2.innerHTML = guideRow(h, 2, "HUNT", "Hunting Masters", "logo-hunt.jpg");
+    if (g2) g2.innerHTML = guideRow(h, 2, "HUNT", "Hunting Masters", "logo-hunting-masters.jpg");
     var full = document.getElementById("full-guide");
     if (full) {
       function rows(sched, label) {

@@ -3008,11 +3008,11 @@
   {
    "event_id": "CH1-188",
    "type": "rating",
-   "title": "Rated TV-14 L",
-   "show": "Hunting Masters",
-   "episode": "S1A E1 \u00b7 Season 1A Episode 1",
-   "rating": "TV-14 L",
-   "asset": "media/rating-tv-14-l.mp4",
+   "title": "Rated TV-G",
+   "show": "Owen Games",
+   "episode": "Adopt Me on Roblox",
+   "rating": "TV-G",
+   "asset": "media/rating-tv-g.mp4",
    "start_s": 66624,
    "start_label": "6:30 pm",
    "duration": 4,
@@ -3024,18 +3024,18 @@
   {
    "event_id": "CH1-189",
    "type": "program",
-   "title": "Hunting Masters \u2014 S1A E1 \u00b7 Season 1A Episode 1",
-   "show": "Hunting Masters",
-   "episode": "S1A E1 \u00b7 Season 1A Episode 1",
-   "rating": "TV-14 L",
-   "asset": "media/hunting-s1a-e1.mp4",
+   "title": "Owen Games \u2014 Adopt Me on Roblox",
+   "show": "Owen Games",
+   "episode": "Adopt Me on Roblox",
+   "rating": "TV-G",
+   "asset": "media/games-adopt-me.mp4",
    "start_s": 66628,
    "start_label": "6:30 pm",
    "duration": 1267.9,
    "trimmed_filler": false,
    "asset_start_s": 0,
-   "loop": false,
-   "note": null
+   "loop": true,
+   "note": "Hunting Masters episodes air on 2 HUNT only (Owen Dec 23)."
   },
   {
    "event_id": "CH1-190",
@@ -3632,11 +3632,11 @@
   {
    "event_id": "CH1-227",
    "type": "rating",
-   "title": "Rated TV-14 L",
-   "show": "Hunting Masters",
-   "episode": "S1 E2 \u00b7 Deer",
-   "rating": "TV-14 L",
-   "asset": "media/rating-tv-14-l.mp4",
+   "title": "Rated TV-G",
+   "show": "Owen Games",
+   "episode": "Mario Kart 8 for Nintendo Switch",
+   "rating": "TV-G",
+   "asset": "media/rating-tv-g.mp4",
    "start_s": 79224,
    "start_label": "10:00 pm",
    "duration": 4,
@@ -3648,18 +3648,18 @@
   {
    "event_id": "CH1-228",
    "type": "program",
-   "title": "Hunting Masters \u2014 S1 E2 \u00b7 Deer",
-   "show": "Hunting Masters",
-   "episode": "S1 E2 \u00b7 Deer",
-   "rating": "TV-14 L",
-   "asset": "media/hunting-s1e2-deer.mp4",
+   "title": "Owen Games \u2014 Mario Kart 8 for Nintendo Switch",
+   "show": "Owen Games",
+   "episode": "Mario Kart 8 for Nintendo Switch",
+   "rating": "TV-G",
+   "asset": "media/games-mario-kart-8.mp4",
    "start_s": 79228,
    "start_label": "10:00 pm",
    "duration": 249.8,
    "trimmed_filler": false,
    "asset_start_s": 0,
-   "loop": false,
-   "note": null
+   "loop": true,
+   "note": "Hunting Masters episodes air on 2 HUNT only (Owen Dec 23)."
   },
   {
    "event_id": "CH1-229",
@@ -4214,8 +4214,8 @@
   {
    "start_s": 66600,
    "start_label": "6:30 pm",
-   "title": "Hunting Masters \u2014 S1A E1 \u00b7 Season 1A Episode 1",
-   "rating": "TV-14 L"
+   "title": "Owen Games \u2014 Adopt Me on Roblox",
+   "rating": "TV-G"
   },
   {
    "start_s": 68400,
@@ -4256,8 +4256,8 @@
   {
    "start_s": 79200,
    "start_label": "10:00 pm",
-   "title": "Hunting Masters \u2014 S1 E2 \u00b7 Deer",
-   "rating": "TV-14 L"
+   "title": "Owen Games \u2014 Mario Kart 8 for Nintendo Switch",
+   "rating": "TV-G"
   },
   {
    "start_s": 81000,

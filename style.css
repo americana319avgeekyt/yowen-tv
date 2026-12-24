@@ -61,3 +61,54 @@ tr.now td{background:rgba(0,119,204,.35);font-weight:700}
 .card p{color:#9fb8d8;line-height:1.45;margin:8px 0}.locked{opacity:.55}
 footer{color:#7f9cc2;padding:20px 2px;line-height:1.5}h2{margin:18px 0 12px}
 a{color:#7cc4ff}.prog{color:#fff}
+
+/* 3.0.1 mobile fix (Owen Dec 23 screenshot): legacy pages are NOT flex columns */
+html,body{max-width:100%;overflow-x:clip}
+img,video{max-width:100%}
+body:not(:has(>.rail)){display:block}
+body:not(:has(>.rail))>header{background:#050b18;border-bottom:1px solid #1b355c;padding:18px 20px 14px}
+body:not(:has(>.rail))>main{max-width:980px;margin:0 auto;padding:22px 20px 28px}
+body:not(:has(>.rail))>footer{max-width:980px;margin:0 auto;padding:18px 20px 28px}
+.brand{font-size:28px;font-weight:900;color:#fff}.brand span{color:#7cc4ff}
+.slogan{color:#9fb8d8;margin:6px 0 14px;line-height:1.45}
+body:not(:has(>.rail)) nav{display:flex;flex-wrap:wrap;gap:8px}
+body:not(:has(>.rail)) nav a{background:#16263f;color:#e6f0fd;border-radius:999px;padding:9px 15px;font-weight:700}
+body:not(:has(>.rail)) nav a.active{background:#fff;color:#081426}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:6px 0 14px;overflow-wrap:break-word}
+p{line-height:1.55;margin:10px 0;overflow-wrap:break-word}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+#full-guide,#schedule-table,#mc-playlist,#upcoming{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{min-width:min(560px,100%)}
+.thumb{padding:0;overflow:hidden;background:#000}
+.thumb img{width:100%;height:100%;object-fit:contain;background:#000;display:block}
+.brandlogo{object-fit:contain}
+.btn{margin:0 8px 10px 0}
+pre.log{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:900px){
+ .info{grid-template-columns:minmax(0,1fr)}
+ .info .clock{text-align:left}
+ .preview{min-height:150px}
+ .brandlogo{max-width:min(300px,80vw);height:auto;max-height:64px}
+}
+@media(max-width:720px){
+ body:has(>.rail){flex-direction:column}
+ .rail{width:100%;flex:0 0 auto;height:auto;flex-direction:row;justify-content:flex-start;gap:6px;padding:8px 10px;overflow-x:auto;scrollbar-width:none;border-right:0;border-bottom:1px solid #1b355c;z-index:20}
+ .rail .dot{width:34px;height:34px;flex:0 0 34px}
+ .rail a{width:auto;height:auto;flex:0 0 auto;padding:9px 12px;font-size:12px;white-space:nowrap}
+ main{width:100%;padding:0 14px 20px}
+ .info{margin:0 -14px;padding:16px 14px 14px;gap:14px}
+ .info h1{font-size:24px}
+ .pills{gap:8px;padding:14px 2px 12px}
+ .pill{padding:10px 16px;font-size:14px}
+ .guide{min-width:760px}
+ .ghead,.grow{grid-template-columns:118px 132px 1fr}
+ .chan{padding:12px 10px}
+ .controls button{flex:1 1 140px}
+ .nowbar{align-items:flex-start}
+}
+@media(max-width:420px){
+ .guide{min-width:680px}
+ .card{padding:14px}
+ .btn{padding:11px 16px;font-size:15px}
+ body:not(:has(>.rail))>header,body:not(:has(>.rail))>main,body:not(:has(>.rail))>footer{padding-left:14px;padding-right:14px}
+}
