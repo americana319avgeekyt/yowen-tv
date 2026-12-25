@@ -1,5 +1,5 @@
 {
- "active": true,
- "command": "play-alert-wind-dec24-1847",
- "note": "Owen Dec 24: air Wind Advisory bulletin once"
+ "active": false,
+ "command": null,
+ "note": "Wind Advisory bulletin aired once, cleared"
 }
