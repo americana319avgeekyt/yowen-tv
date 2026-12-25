@@ -161,8 +161,8 @@
     setText("clock", C.fmtClock(nowSec()) + " ET" +
             (simBase !== null ? " (simulated clock)" : ""));
     if (state.offAir) {
-      setText("now-title", "YOwen TV — Broadcast Delayed");
-      setText("now-meta", "Programming is delayed while downloads, encodes and uploads finish. We start when ready. On Demand is unlocked meanwhile — see the On Demand page.");
+      setText("now-title", "YOwen TV — Off Air");
+      setText("now-meta", "YOwen TV is off air for overnight maintenance. Christmas Day programming resumes at 3:00 AM ET. On Demand is unlocked meanwhile — see the On Demand page.");
       setText("now-rating", "");
       setText("next-line", "Sign-on: when ready · " +
               (state.next ? state.next.title : ""));
@@ -204,7 +204,7 @@
         (state.event.note ? "<p class='muted'>" + state.event.note + "</p>" : "") +
         "</div>";
     } else cer.innerHTML = "";
-    // Upcoming list: next 8 guide listings (exact Dec 24 programs,
+    // Upcoming list: next 8 guide listings (exact guide programs,
     // Junie/Holly included; guide ends_s keeps current listing first).
     var up = document.getElementById("upcoming");
     if (schedule && schedule.guide) {
@@ -323,7 +323,7 @@
                                             : "media/off-air.mp4";
       video.loop = true; video.load(); video.play().catch(function () {});
       setText("now-title", cmd === "emergency-slate" ?
-              "YOwen TV — Broadcast Delayed" : "YOwen TV is off air");
+              "YOwen TV — Off Air" : "YOwen TV is off air");
       setText("air-badge", "● OFF AIR");
     } else if (cmd === "restart-player") {
       holdMode = null; current = null; sync("master-restart");
@@ -396,7 +396,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch((params.get("ch")==="2"?"hunt-schedule.json":"schedule.json")+"?v=3.0.35-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
+  fetch((params.get("ch")==="2"?"hunt-schedule.json":"schedule.json")+"?v=3.0.36-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");

@@ -25,8 +25,8 @@
       '<div class="blocks">' + progs + "</div></div>";
   }
   Promise.all([
-    fetch("schedule.json?v=3.0.35-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); }),
-    fetch("hunt-schedule.json?v=3.0.35-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
+    fetch("schedule.json?v=3.0.36-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); }),
+    fetch("hunt-schedule.json?v=3.0.36-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
   ]).then(function (all) {
     var s = all[0], h = all[1], now = nowSec(), state = C.eventAt(s, now);
     var clock = document.getElementById("clock");
@@ -34,7 +34,7 @@
       (sim !== null ? " (simulated)" : "");
     var hero = document.getElementById("hero-title");
     if (hero) hero.textContent = state.offAir
-      ? "Delayed start Dec 24 — programming resumes 3:00 AM ET"
+      ? "Off air for overnight maintenance — Christmas Day programming resumes 3:00 AM ET"
       : state.event.title;
     var heroMeta = document.getElementById("hero-meta");
     if (heroMeta) heroMeta.textContent = state.offAir
