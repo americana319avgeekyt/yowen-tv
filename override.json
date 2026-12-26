@@ -1,5 +1,5 @@
 {
- "active": false,
- "command": null,
- "note": "Wind Advisory bulletin aired once, cleared"
+ "active": true,
+ "command": "stop-broadcast",
+ "note": "Owen Dec 25 11:22 PM ET: open On Demand, cut broadcast offline now (3.0.40 early sign-off)"
 }
