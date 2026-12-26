@@ -3,85 +3,85 @@
  "shows": [
   {
    "show": "Bangor, Maine",
-   "desc": "TV-MA animated adult comedy \u2014 every episode, in order.",
+   "desc": "TV-MA animated adult comedy — every episode, in order.",
    "logo": "yowen-tv-logo.jpg",
    "poster": "media/thumbs/bangor-s2e1.jpg",
    "rating": "TV-MA",
    "episodes": [
     {
-     "episode": "S1 E1 \u00b7 Bangor vs. Brewer",
+     "episode": "S1 E1 · Bangor vs. Brewer",
      "rating": "TV-MA",
      "asset": "media/bangor-e1.mp4",
      "thumb": "media/thumbs/bangor-e1.jpg"
     },
     {
-     "episode": "S1 E2 \u00b7 The Bridge Toll",
+     "episode": "S1 E2 · The Bridge Toll",
      "rating": "TV-MA",
      "asset": "media/bangor-e2.mp4",
      "thumb": "media/thumbs/bangor-e2.jpg"
     },
     {
-     "episode": "S1 E3 \u00b7 631 F*** You Way",
+     "episode": "S1 E3 · 631 F*** You Way",
      "rating": "TV-MA",
      "asset": "media/bangor-e3.mp4",
      "thumb": "media/thumbs/bangor-e3.jpg"
     },
     {
-     "episode": "S1 E4 \u00b7 Newport",
+     "episode": "S1 E4 · Newport",
      "rating": "TV-MA",
      "asset": "media/bangor-e4.mp4",
      "thumb": "media/thumbs/bangor-e4.jpg"
     },
     {
-     "episode": "S1 E5 \u00b7 Eddington",
+     "episode": "S1 E5 · Eddington",
      "rating": "TV-MA",
      "asset": "media/bangor-e5.mp4",
      "thumb": "media/thumbs/bangor-e5.jpg"
     },
     {
-     "episode": "S1 E6 \u00b7 Holden",
+     "episode": "S1 E6 · Holden",
      "rating": "TV-MA",
      "asset": "media/bangor-e6.mp4",
      "thumb": "media/thumbs/bangor-e6.jpg"
     },
     {
-     "episode": "S1 E7 \u00b7 Famous",
+     "episode": "S1 E7 · Famous",
      "rating": "TV-MA",
      "asset": "media/bangor-e7.mp4",
      "thumb": "media/thumbs/bangor-e7.jpg"
     },
     {
-     "episode": "S1 E8 \u00b7 The Bridge",
+     "episode": "S1 E8 · The Bridge",
      "rating": "TV-MA",
      "asset": "media/bangor-e8.mp4",
      "thumb": "media/thumbs/bangor-e8.jpg"
     },
     {
-     "episode": "S1 E9 \u00b7 The Trapple Watch",
+     "episode": "S1 E9 · The Trapple Watch",
      "rating": "TV-MA",
      "asset": "media/bangor-e9.mp4",
      "thumb": "media/thumbs/bangor-e9.jpg"
     },
     {
-     "episode": "S2 E1 \u00b7 Demolition on I-395",
+     "episode": "S2 E1 · Demolition on I-395",
      "rating": "TV-MA",
      "asset": "media/bangor-s2e1.mp4",
      "thumb": "media/thumbs/bangor-s2e1.jpg"
     },
     {
-     "episode": "S2 E2 \u00b7 Bollywood",
+     "episode": "S2 E2 · Bollywood",
      "rating": "TV-MA",
      "asset": "media/bangor-s2e2.mp4",
      "thumb": "media/thumbs/bangor-s2e2.jpg"
     },
     {
-     "episode": "S2 E3 \u00b7 The Police Raids the Mini House",
+     "episode": "S2 E3 · The Police Raids the Mini House",
      "rating": "TV-MA",
      "asset": "media/bangor-s2e3.mp4",
      "thumb": "media/thumbs/bangor-s2e3.jpg"
     },
     {
-     "episode": "BTS \u00b7 6 Days to the Bridge",
+     "episode": "BTS · 6 Days to the Bridge",
      "rating": "TV-MA",
      "asset": "media/bangor-bts.mp4",
      "thumb": "media/thumbs/bangor-bts.jpg"
@@ -109,13 +109,13 @@
      "thumb": "media/thumbs/hunting-s1a-e2.jpg"
     },
     {
-     "episode": "S1 E1 \u00b7 Nature's Prank",
+     "episode": "S1 E1 · Nature's Prank",
      "rating": "TV-14 L",
      "asset": "media/hunting-s1e1-natures-prank.mp4",
      "thumb": "media/thumbs/hunting-s1e1-natures-prank.jpg"
     },
     {
-     "episode": "S1 E2 \u00b7 Deer",
+     "episode": "S1 E2 · Deer",
      "rating": "TV-14 L",
      "asset": "media/hunting-s1e2-deer.mp4",
      "thumb": "media/thumbs/hunting-s1e2-deer.jpg"
@@ -153,7 +153,7 @@
      ]
     },
     {
-     "episode": "S1 E7 \u00b7 Square Lake Rd",
+     "episode": "S1 E7 · Square Lake Rd",
      "rating": "TV-14 L",
      "asset": "media/hunting-s1e7-part1.mp4",
      "thumb": "media/thumbs/hunting-s1e7.jpg",
@@ -212,7 +212,7 @@
      ]
     },
     {
-     "episode": "Owen's 5th Movie \u2014 A Loud House Movie (Toy Version)",
+     "episode": "Owen's 5th Movie — A Loud House Movie (Toy Version)",
      "rating": "TV-G",
      "asset": "media/movie-5th-part1.mp4",
      "thumb": "media/thumbs/movie-5th.jpg",
@@ -225,55 +225,55 @@
      ]
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 1",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 1",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part1.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part1.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 2",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 2",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part2.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part2.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 3",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 3",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part3.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part3.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 4",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 4",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part4.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part4.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 5",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 5",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part5.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part5.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 6",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 6",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part6.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part6.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 7",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 7",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part7.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part7.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 8",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 8",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part8.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part8.jpg"
     },
     {
-     "episode": "My 2 Fun Days (Owen's 7th Movie) \u00b7 Part 9",
+     "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 9",
      "rating": "TV-PG",
      "asset": "media/avgeek-long-my-2-fun-days-part9.mp4",
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part9.jpg"
@@ -325,13 +325,13 @@
      "thumb": "media/thumbs/games-monopoly.jpg"
     },
     {
-     "episode": "Pok\u00e9mon Sword for Nintendo Switch",
+     "episode": "Pokémon Sword for Nintendo Switch",
      "rating": "TV-G",
      "asset": "media/games-pokemon-sword.mp4",
      "thumb": "media/thumbs/games-pokemon-sword.jpg"
     },
     {
-     "episode": "WWF No Mercy \u2014 Music",
+     "episode": "WWF No Mercy — Music",
      "rating": "TV-PG",
      "asset": "media/games-wwf-no-mercy.mp4",
      "thumb": "media/thumbs/games-wwf-no-mercy.jpg"
@@ -397,19 +397,19 @@
    "rating": "TV-PG",
    "episodes": [
     {
-     "episode": "ACADIA: The Story of a People \u00b7 Part 1",
+     "episode": "ACADIA: The Story of a People · Part 1",
      "rating": "TV-PG",
      "asset": "media/acadia-doc-part1.mp4",
      "thumb": "media/thumbs/acadia-doc-part1.jpg"
     },
     {
-     "episode": "ACADIA: The Story of a People \u00b7 Part 2",
+     "episode": "ACADIA: The Story of a People · Part 2",
      "rating": "TV-PG",
      "asset": "media/acadia-doc-part2.mp4",
      "thumb": "media/thumbs/acadia-doc-part2.jpg"
     },
     {
-     "episode": "ACADIA: The Story of a People \u00b7 Part 3",
+     "episode": "ACADIA: The Story of a People · Part 3",
      "rating": "TV-PG",
      "asset": "media/acadia-doc-part3.mp4",
      "thumb": "media/thumbs/acadia-doc-part3.jpg"
@@ -425,13 +425,13 @@
    "rating": "TV-G",
    "episodes": [
     {
-     "episode": "YOwen News Evening Report \u00b7 Part 1",
+     "episode": "YOwen News Evening Report · Part 1",
      "rating": "TV-G",
      "asset": "media/evening-report-30min-part1.mp4",
      "thumb": "media/thumbs/evening-report-30min-part1.jpg"
     },
     {
-     "episode": "YOwen News Evening Report \u00b7 Part 2",
+     "episode": "YOwen News Evening Report · Part 2",
      "rating": "TV-G",
      "asset": "media/evening-report-30min-part2.mp4",
      "thumb": "media/thumbs/evening-report-30min-part2.jpg"
@@ -440,24 +440,8 @@
    "episode_count": 2
   },
   {
-   "show": "Blue and Zara",
-   "desc": "Dark fantasy \u2014 Season 1 trailer.",
-   "logo": "yowen-tv-logo.jpg",
-   "poster": "media/thumbs/blue-zara-trailer.jpg",
-   "rating": "TV-PG",
-   "episodes": [
-    {
-     "episode": "Season 1 Trailer",
-     "rating": "TV-PG",
-     "asset": "media/blue-zara-trailer.mp4",
-     "thumb": "media/thumbs/blue-zara-trailer.jpg"
-    }
-   ],
-   "episode_count": 1
-  },
-  {
    "show": "Owen Read Aloud",
-   "desc": "Owen reads aloud \u2014 by book.",
+   "desc": "Owen reads aloud — by book.",
    "logo": "yowen-tv-logo.jpg",
    "poster": "media/thumbs/readaloud-pete-the-cat.jpg",
    "rating": "TV-G",
@@ -475,13 +459,13 @@
      "thumb": "media/thumbs/readaloud-spring-stinks.jpg"
     },
     {
-     "episode": "Holly the Christmas Fairy \u2014 Chapter 1",
+     "episode": "Holly the Christmas Fairy — Chapter 1",
      "rating": "TV-G",
      "asset": "media/readaloud-holly-ch1.mp4",
      "thumb": "media/thumbs/readaloud-holly-ch1.jpg"
     },
     {
-     "episode": "Holly the Christmas Fairy \u2014 Chapter 2",
+     "episode": "Holly the Christmas Fairy — Chapter 2",
      "rating": "TV-G",
      "asset": "media/readaloud-holly-ch2-part1.mp4",
      "thumb": "media/thumbs/readaloud-holly-ch2.jpg",
@@ -491,7 +475,7 @@
      ]
     },
     {
-     "episode": "Holly the Christmas Fairy \u2014 Chapter 3",
+     "episode": "Holly the Christmas Fairy — Chapter 3",
      "rating": "TV-G",
      "asset": "media/readaloud-holly-ch3-part1.mp4",
      "thumb": "media/thumbs/readaloud-holly-ch3.jpg",
@@ -501,19 +485,19 @@
      ]
     },
     {
-     "episode": "Holly the Christmas Fairy \u2014 Chapter 4",
+     "episode": "Holly the Christmas Fairy — Chapter 4",
      "rating": "TV-G",
      "asset": "media/readaloud-holly-ch4.mp4",
      "thumb": "media/thumbs/readaloud-holly-ch4.jpg"
     },
     {
-     "episode": "Holly the Christmas Fairy \u2014 Chapter 5",
+     "episode": "Holly the Christmas Fairy — Chapter 5",
      "rating": "TV-G",
      "asset": "media/readaloud-holly-ch5.mp4",
      "thumb": "media/thumbs/readaloud-holly-ch5.jpg"
     },
     {
-     "episode": "Junie B. Jones Is Almost a Flower Girl \u2014 Chapter 1",
+     "episode": "Junie B. Jones Is Almost a Flower Girl — Chapter 1",
      "rating": "TV-G",
      "asset": "media/readaloud-junie-flower-girl-part1.mp4",
      "thumb": "media/thumbs/readaloud-junie-flower-girl.jpg",
@@ -523,7 +507,7 @@
      ]
     },
     {
-     "episode": "Junie B. Jones Smells Something Fishy \u2014 Chapter 1",
+     "episode": "Junie B. Jones Smells Something Fishy — Chapter 1",
      "rating": "TV-G",
      "asset": "media/readaloud-junie-fishy-ch1-part1.mp4",
      "thumb": "media/thumbs/readaloud-junie-fishy-ch1.jpg",
@@ -533,7 +517,7 @@
      ]
     },
     {
-     "episode": "Junie B. Jones Smells Something Fishy \u2014 Chapter 2",
+     "episode": "Junie B. Jones Smells Something Fishy — Chapter 2",
      "rating": "TV-G",
      "asset": "media/readaloud-junie-fishy-ch2-part1.mp4",
      "thumb": "media/thumbs/readaloud-junie-fishy-ch2.jpg",
@@ -544,19 +528,19 @@
      ]
     },
     {
-     "episode": "Amelia Bedelia Goes Camping \u2014 Chapter 1",
+     "episode": "Amelia Bedelia Goes Camping — Chapter 1",
      "rating": "TV-G",
      "asset": "media/readaloud-amelia-ch1.mp4",
      "thumb": "media/thumbs/readaloud-amelia-ch1.jpg"
     },
     {
-     "episode": "Amelia Bedelia Goes Camping \u2014 Chapter 2",
+     "episode": "Amelia Bedelia Goes Camping — Chapter 2",
      "rating": "TV-G",
      "asset": "media/readaloud-amelia-ch2.mp4",
      "thumb": "media/thumbs/readaloud-amelia-ch2.jpg"
     },
     {
-     "episode": "Amelia Bedelia Goes Camping \u2014 Last Chapter",
+     "episode": "Amelia Bedelia Goes Camping — Last Chapter",
      "rating": "TV-G",
      "asset": "media/readaloud-amelia-last.mp4",
      "thumb": "media/thumbs/readaloud-amelia-last.jpg"
@@ -573,7 +557,7 @@
    "episode_count": 1,
    "episodes": [
     {
-     "episode": "Cherry Berry Ice Cubes \u2014 Candy Making Tutorial",
+     "episode": "Cherry Berry Ice Cubes — Candy Making Tutorial",
      "rating": "TV-G",
      "asset": "media/cherry-berry-tutorial-part1.mp4",
      "thumb": "media/thumbs/cherry-berry-tutorial.jpg",
@@ -601,6 +585,6 @@
    ]
   }
  ],
- "version": "3.0.37",
+ "version": "3.0.38",
  "layout": "series"
 }
