@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>On Demand · YOwen TV 3.0.40</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>On Demand · YOwen TV 3.0.41</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;background:#030a1f;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 a{color:#fff;text-decoration:none}button{font:inherit}
@@ -51,12 +51,12 @@ footer{padding:26px 22px;color:#9fb8d8}
 <section id="player"><video id="od-video" controls playsinline preload="metadata"></video><div id="now"></div><div id="now-sub"></div></section>
 <main id="series-home"></main>
 <section id="detail" aria-live="polite"></section>
-<footer>YOwen TV 3.0.40 · YOwen Studios · Madawaska, Maine · On Demand 11:30 PM–3:00 AM ET<br>Your entertainment. Your channel.</footer>
+<footer>YOwen TV 3.0.41 · YOwen Studios · Madawaska, Maine · On Demand 11:30 PM–3:00 AM ET<br>Your entertainment. Your channel.</footer>
 </div>
-<script src="player-core.js?v=3.0.40"></script><script>
+<script src="player-core.js?v=3.0.41"></script><script>
 (function(){var C=window.YOwenCore,p=new URLSearchParams(location.search),sim=C.parseSim(p.get("sim")),data=null,featured=null;
 function sec(){return sim!==null?sim:C.etSecondsOfDay(new Date());}
-function unlocked(s){return s>=84120||s<10800;} // 3.0.40 OD opened early 11:22 PM Dec 25 (Owen), locks 3:00 AM ET; maintenance restores 11:30 PM
+function unlocked(s){return s>=84600||s<10800;} // OD unlocks 11:30 PM, locks 3:00 AM ET
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 function posterClass(sh){return sh.show==="Hunting Masters"?" contain":"";}
 var partIdx=0,partList=[];
@@ -100,6 +100,6 @@ function render(){var s=sec(),u=unlocked(s);
 document.getElementById("od-locked").style.display=u?"none":"block";
 document.getElementById("od-open").style.display=u?"block":"none";
 if(u)document.getElementById("od-clock").textContent=C.fmtClock(s).toUpperCase()+" ET";}
-fetch("ondemand.json?v=3.0.40").then(function(r){return r.json();}).then(function(d){data=d;build();render();});
+fetch("ondemand.json?v=3.0.41").then(function(r){return r.json();}).then(function(d){data=d;build();render();});
 render();setInterval(render,1000);})();
 </script></body></html>

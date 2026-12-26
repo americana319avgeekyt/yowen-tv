@@ -162,7 +162,7 @@
             (simBase !== null ? " (simulated clock)" : ""));
     if (state.offAir) {
       setText("now-title", "YOwen TV — Off Air");
-      setText("now-meta", "YOwen TV is off air for overnight maintenance. Christmas Day programming resumes at 3:00 AM ET. On Demand is unlocked meanwhile — see the On Demand page.");
+      setText("now-meta", "YOwen TV is off air for overnight maintenance. Saturday programming resumes at 3:00 AM ET. On Demand is unlocked meanwhile — see the On Demand page.");
       setText("now-rating", "");
       setText("next-line", "Sign-on: when ready · " +
               (state.next ? state.next.title : ""));
@@ -396,7 +396,7 @@
   pollOverride();
   setInterval(pollOverride, 5000);
 
-  fetch((params.get("ch")==="2"?"hunt-schedule.json":"schedule.json")+"?v=3.0.40-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
+  fetch((params.get("ch")==="2"?"hunt-schedule.json":"schedule.json")+"?v=3.0.41-20261224&t="+Date.now(),{cache:"no-store"}).then(function (r) { return r.json(); })
     .then(function (s) {
       schedule = s;
       log("schedule_loaded", s.date + " · " + s.events.length + " events");

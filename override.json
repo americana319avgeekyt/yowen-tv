@@ -1,5 +1,5 @@
 {
- "active": true,
- "command": "stop-broadcast",
- "note": "Owen Dec 25 11:22 PM ET: open On Demand, cut broadcast offline now (3.0.40 early sign-off)"
+ "active": false,
+ "command": null,
+ "note": "Dec 26 maintenance: 3.0.41 Saturday schedule, sign-on 3:00 AM ET"
 }
