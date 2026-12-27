@@ -167,63 +167,11 @@
   },
   {
    "show": "YOwen Movies",
-   "desc": "Owen's movies, in parts, in order.",
+   "desc": "My 2 Fun Days (Owen's 7th Movie) — the only Owen Movie in rotation.",
    "logo": "yowen-tv-logo.jpg",
    "poster": "media/thumbs/avgeek-long-my-2-fun-days-part1.jpg",
    "rating": "TV-PG",
    "episodes": [
-    {
-     "episode": "Owen's 1st Movie",
-     "rating": "TV-G",
-     "asset": "media/movie-1st-part1.mp4",
-     "thumb": "media/thumbs/movie-1st.jpg",
-     "parts": [
-      "media/movie-1st-part1.mp4",
-      "media/movie-1st-part2.mp4",
-      "media/movie-1st-part3.mp4",
-      "media/movie-1st-part4.mp4",
-      "media/movie-1st-part5.mp4"
-     ]
-    },
-    {
-     "episode": "Owen's 2nd Movie",
-     "rating": "TV-G",
-     "asset": "media/movie-2nd-part1.mp4",
-     "thumb": "media/thumbs/movie-2nd.jpg",
-     "parts": [
-      "media/movie-2nd-part1.mp4",
-      "media/movie-2nd-part2.mp4",
-      "media/movie-2nd-part3.mp4",
-      "media/movie-2nd-part4.mp4",
-      "media/movie-2nd-part5.mp4"
-     ]
-    },
-    {
-     "episode": "Owen's 4th Movie",
-     "rating": "TV-G",
-     "asset": "media/movie-4th-part1.mp4",
-     "thumb": "media/thumbs/movie-4th.jpg",
-     "parts": [
-      "media/movie-4th-part1.mp4",
-      "media/movie-4th-part2.mp4",
-      "media/movie-4th-part3.mp4",
-      "media/movie-4th-part4.mp4",
-      "media/movie-4th-part5.mp4"
-     ]
-    },
-    {
-     "episode": "Owen's 5th Movie — A Loud House Movie (Toy Version)",
-     "rating": "TV-G",
-     "asset": "media/movie-5th-part1.mp4",
-     "thumb": "media/thumbs/movie-5th.jpg",
-     "parts": [
-      "media/movie-5th-part1.mp4",
-      "media/movie-5th-part2.mp4",
-      "media/movie-5th-part3.mp4",
-      "media/movie-5th-part4.mp4",
-      "media/movie-5th-part5.mp4"
-     ]
-    },
     {
      "episode": "My 2 Fun Days (Owen's 7th Movie) · Part 1",
      "rating": "TV-PG",
@@ -279,7 +227,7 @@
      "thumb": "media/thumbs/avgeek-long-my-2-fun-days-part9.jpg"
     }
    ],
-   "episode_count": 13
+   "episode_count": 9
   },
   {
    "show": "Owen Games",
@@ -585,6 +533,6 @@
    ]
   }
  ],
- "version": "3.0.42",
+ "version": "3.0.43",
  "layout": "series"
 }
