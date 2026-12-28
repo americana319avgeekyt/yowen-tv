@@ -7,7 +7,7 @@
   "use strict";
   var ON_AIR_START = 10800;       // 3:00 AM ET sign-on
   var ON_AIR_END = 84600;             // 11:30 PM ET sign-off
-  var DELAYED = false; // 3.0.43 Owen Dec 24: delayed start, resume 3:00 AM ET
+  var DELAYED = false; // 3.0.44 Owen Dec 24: delayed start, resume 3:00 AM ET
 
   function etSecondsOfDay(now) {
     var parts = new Intl.DateTimeFormat("en-US", {
