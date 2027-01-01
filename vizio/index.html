@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1920,height=1080,initial-scale=1">
+<title>YOwen TV · Vizio SmartCast</title>
+<link rel="stylesheet" href="style.css">
+<!-- VIZIO companion library is served by the TV itself; absent in desktop browsers, app must still run. -->
+<script src="http://localhost:12345/scfs/cl/js/vizio-companion-lib.js"></script>
+</head><body>
+<nav class="rail"><div class="dot">Y</div>
+<button class="railbtn" data-screen="guide">Search</button>
+<button class="railbtn on" data-screen="home">Home</button>
+<button class="railbtn" data-screen="guide">Guide</button>
+<button class="railbtn" data-screen="shows">Shows</button>
+<button class="railbtn" data-screen="live" data-ch="2">Sports</button>
+<button class="railbtn" data-screen="live" data-ch="1">Live</button>
+<button class="railbtn" data-screen="od">On Demand</button>
+<button class="railbtn" data-screen="shows">Movies</button></nav>
+<main id="screen"></main>
+<script src="app.js"></script></body></html>

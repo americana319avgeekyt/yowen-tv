@@ -1,0 +1,12 @@
+{
+  "name": "YOwen TV",
+  "studio": "YOwen Studios",
+  "platform": "Vizio SmartCast (hosted HTML5 app, no installable package)",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "resolution": "1920x1080",
+  "chromiumFloor": 72,
+  "channels": ["1 YOWEN", "2 HUNT"],
+  "dataSource": "https://americana319avgeekyt.github.io/yowen-tv/schedule.json",
+  "note": "Metadata for YOwen Studios records only; VIZIO registers pre-prod/prod URLs through its partner program, there is no public package format."
+}
