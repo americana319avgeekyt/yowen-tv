@@ -1,12 +1,16 @@
-/* YOwen TV Vizio SmartCast foundation v0.1.0.
+/* YOwen TV Vizio SmartCast foundation v0.1.1.
    Hosted HTML5 app (SmartCast has no installable package): schedule, guide,
    logos and media stream live from the existing YOwen TV website, so the
    nightly broadcast update reaches the TV with no app update.
-   Chrome 72 floor (older SmartCast firmware): no optional chaining / ??. */
+   Chrome 72 floor (older SmartCast firmware): no optional chaining / ??.
+   v0.1.1 fixes: focus no longer resets on the 60s refresh, live/OD autoplay
+   falls back to muted playback with a Press-OK-for-sound overlay instead of
+   silently staying paused, and On Demand cards actually browse + play. */
 "use strict";
 var BASE = "https://americana319avgeekyt.github.io/yowen-tv/";
 var ON_AIR_START = 10800, ON_AIR_END = 84600; /* 3:00 AM-11:30 PM ET */
-var state = { screen: "home", ch: 1, sched: {}, od: null, timer: null, curAsset: null };
+var state = { screen: "home", ch: 1, sched: {}, od: null, timer: null,
+  curAsset: null, userPaused: false, odShow: -1, odEp: null };
 
 function etSec(now) {
   var p = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour12: false,
@@ -19,6 +23,12 @@ function fmt(sec) { var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) 
   return (h % 12 || 12) + ":" + (m < 10 ? "0" : "") + m + " " + (h < 12 ? "am" : "pm"); }
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
   return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function safeAsset(asset, title) {
+  asset = asset || "";
+  if (/^(https?:)?\/\//i.test(asset) || /five-minute mayor/i.test(asset + (title || "")))
+    return "media/fallback-slate.mp4";
+  return asset;
+}
 function eventAt(schedule, sec) {
   if (!schedule || !isOnAir(sec)) return { offAir: true, event: null, next: schedule && schedule.events[0] };
   var ev = schedule.events;
@@ -44,6 +54,89 @@ function load() {
     fetch(BASE + "ondemand.json" + bust).then(function (r) { return r.json(); }).catch(function () { return null; })
   ]).then(function (a) { state.sched[1] = a[0]; state.sched[2] = a[1]; state.od = a[2]; });
 }
+
+/* ---------- focus: stable identity so refreshes never reset it ---------- */
+function focusKey(el) {
+  if (!el || el === document.body) return null;
+  if (el.id) return "id:" + el.id;
+  var parts = [el.className || "",
+    el.getAttribute && (el.getAttribute("data-go") || el.getAttribute("data-screen") || ""),
+    el.getAttribute && (el.getAttribute("data-ch") || ""),
+    el.getAttribute && (el.getAttribute("data-show") || ""),
+    el.getAttribute && (el.getAttribute("data-ep") || ""),
+    (el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80)];
+  return parts.join("|");
+}
+function focusables() {
+  return Array.prototype.slice.call(document.querySelectorAll("button")).filter(function (b) {
+    return !b.disabled && b.style.display !== "none";
+  });
+}
+function restoreFocus(key) {
+  if (key) {
+    var items = focusables();
+    for (var i = 0; i < items.length; i++)
+      if (focusKey(items[i]) === key) { items[i].focus(); return true; }
+  }
+  return false;
+}
+function focusFirst() {
+  var el = document.getElementById("screen");
+  var pref = el.querySelector("#btn-playpause, #btn-odpp, .epcard, .odcard, .prog.now, button");
+  if (pref) pref.focus();
+}
+
+/* ---------- autoplay: unmuted -> muted fallback -> Press OK overlay ---- */
+function showUnlock(v, label, stealFocus) {
+  var wrap = v.parentNode; if (!wrap) return;
+  var btn = wrap.querySelector(".playoverlay");
+  if (!btn) {
+    btn = document.createElement("button");
+    btn.className = "playoverlay";
+    btn.onclick = function () { unlockPlay(v); };
+    wrap.appendChild(btn);
+  }
+  btn.textContent = label;
+  btn.style.display = "block";
+  if (stealFocus) btn.focus();
+}
+function hideUnlock(v) {
+  var wrap = v && v.parentNode, btn = wrap && wrap.querySelector(".playoverlay");
+  if (btn) btn.style.display = "none";
+}
+function unlockPlay(v) {
+  if (!v) return;
+  state.userPaused = false;
+  v.muted = false;
+  var p = v.play();
+  if (p && p.catch) p.catch(function () { /* stay on overlay */ });
+  hideUnlock(v);
+  var pp = document.getElementById(state.screen === "odplay" ? "btn-odpp" : "btn-playpause");
+  if (pp) pp.focus();
+}
+function tryPlay(v, stealFocus) {
+  if (!v || state.userPaused) return;
+  v.muted = false;
+  var p;
+  try { p = v.play(); } catch (e) { p = null; }
+  if (p && p.catch) {
+    p.then(function () { hideUnlock(v); }).catch(function () {
+      /* Autoplay with sound blocked (desktop / strict firmware): keep the
+         picture moving muted and offer one OK press for sound. */
+      v.muted = true;
+      var p2;
+      try { p2 = v.play(); } catch (e2) { p2 = null; }
+      if (p2 && p2.catch) {
+        p2.then(function () { showUnlock(v, "▶ Press OK for sound", stealFocus); })
+          .catch(function () { showUnlock(v, "▶ Press OK to play", stealFocus); });
+      } else {
+        showUnlock(v, "▶ Press OK to play", stealFocus);
+      }
+    });
+  }
+}
+
+/* ---------- rendering (website look, TV format) ---------- */
 function header(kicker, title, meta, rating, live) {
   return '<header class="info"><div><div class="sub">' + esc(kicker) + '</div><h1>' + esc(title) +
     '</h1><div class="sub">' + esc(meta) + '</div><div class="badges"><span>' + esc(rating || "TV-G") +
@@ -114,19 +207,80 @@ function renderShows() {
     '</div></section><section><h2>2 HUNT</h2><div class="cardrow">' + card(2, guideNow(state.sched[2], sec)) + '</div></section></div>';
   return html;
 }
-function renderOD() {
-  var sec = etSec();
-  if (isOnAir(sec)) /* locked during broadcast: exact bilingual lock image */
-    return '<img class="lockimg" src="' + BASE + 'ondemand-locked-exact.jpg" alt="Désolé, mon chum! Mauvais temps! Sorry, bub! Wrong time!">' +
-      '<p class="note">On Demand unlocks 11:30 PM–3:00 AM ET.</p>';
-  var html = header("On Demand", "On Demand", "Unlocked 11:30 PM–3:00 AM ET", "TV-G", false) + '<div class="cardrow">';
-  var shows = (state.od && state.od.shows) || [];
-  shows.slice(0, 8).forEach(function (s) {
-    html += '<button class="showcard"><img src="' + BASE + 'yowen-tv-logo.jpg" alt=""><b>' +
-      esc(s.title || s.name || "YOwen TV") + '</b><small>On Demand</small></button>';
-  });
-  return html + '</div>';
+
+/* ---------- On Demand: browse shows -> episodes -> play ---------- */
+function odShows() { return (state.od && state.od.shows) || []; }
+function odLocked() {
+  return '<img class="lockimg" src="' + BASE + 'ondemand-locked-exact.jpg" alt="Désolé, mon chum! Mauvais temps! Sorry, bub! Wrong time!">' +
+    '<p class="note">On Demand unlocks 11:30 PM–3:00 AM ET.</p>' +
+    '<div class="controls"><button data-go="home">Home</button><button data-go="live" data-ch="1">Watch Live</button></div>';
 }
+function renderOD() {
+  if (isOnAir(etSec())) return odLocked();
+  var shows = odShows();
+  if (state.odShow >= 0 && shows[state.odShow]) {
+    var s = shows[state.odShow];
+    var html = header("On Demand", s.show, (s.desc || "") + " · " + (s.rating || ""), s.rating, false) +
+      '<div class="controls"><button id="btn-odback">← All Shows</button></div><div class="cardrow odgrid">';
+    (s.episodes || []).forEach(function (ep, i) {
+      html += '<button class="showcard epcard" data-ep="' + i + '"><img src="' + BASE +
+        esc(ep.thumb || s.poster || "yowen-tv-logo.jpg") + '" alt=""><b>' + esc(ep.episode) +
+        '</b><small>' + esc(ep.rating || s.rating || "") + ' · On Demand</small></button>';
+    });
+    return html + '</div>';
+  }
+  var out = header("On Demand", "On Demand", "Unlocked 11:30 PM–3:00 AM ET · Pick a show", "TV-G", false) +
+    '<div class="cardrow odgrid">';
+  shows.forEach(function (s, i) {
+    out += '<button class="showcard odcard" data-show="' + i + '"><img src="' + BASE +
+      esc(s.poster || s.logo || "yowen-tv-logo.jpg") + '" alt=""><b>' + esc(s.show) +
+      '</b><small>' + esc(s.rating || "") + ' · ' + ((s.episodes || []).length) + ' episodes</small></button>';
+  });
+  return out + '</div>';
+}
+function odCurrent() {
+  var s = odShows()[state.odShow];
+  if (!s || !state.odEp) return null;
+  var ep = (s.episodes || [])[state.odEp.ep];
+  if (!ep) return null;
+  var parts = ep.parts && ep.parts.length ? ep.parts : [ep.asset];
+  return { show: s, ep: ep, parts: parts, part: state.odEp.part || 0,
+    asset: safeAsset(parts[state.odEp.part || 0], s.show + " " + ep.episode) };
+}
+function renderODPlay() {
+  if (isOnAir(etSec())) return odLocked();
+  var cur = odCurrent();
+  if (!cur) { state.screen = "od"; return renderOD(); }
+  var html = header("On Demand", cur.show.show, cur.ep.episode +
+      (cur.parts.length > 1 ? " · Part " + (cur.part + 1) + " of " + cur.parts.length : ""),
+      cur.ep.rating || cur.show.rating, false);
+  html += '<div class="player-wrap"><video class="channel" id="odvideo" autoplay playsinline preload="auto"></video></div>' +
+    '<div class="controls"><button id="btn-odpp">Play / Pause</button>' +
+    '<button id="btn-odnext">Next ▶</button><button id="btn-odeps">← Episodes</button></div>';
+  return html;
+}
+function playOD() {
+  var v = document.getElementById("odvideo"), cur = odCurrent();
+  if (!v || !cur) return;
+  state.userPaused = false;
+  v.src = BASE + cur.asset;
+  v.onended = function () { odAdvance(); };
+  v.onerror = function () { showUnlock(v, "⚠ Could not load — press OK to retry", false); };
+  tryPlay(v, true);
+}
+function odAdvance() {
+  var cur = odCurrent(); if (!cur) return;
+  if (cur.part + 1 < cur.parts.length) {
+    state.odEp.part = cur.part + 1; render(); return;
+  }
+  var eps = cur.show.episodes || [];
+  if (state.odEp.ep + 1 < eps.length) {
+    state.odEp = { ep: state.odEp.ep + 1, part: 0 }; render(); return;
+  }
+  state.screen = "od"; state.odEp = null; render();
+}
+
+/* ---------- Live ---------- */
 function renderLive() {
   var ch = state.ch, sec = etSec(), st = eventAt(state.sched[ch], sec);
   var g = guideNow(state.sched[ch], sec), cur = g.cur;
@@ -138,7 +292,7 @@ function renderLive() {
   if (st.offAir) {
     html += '<div class="err">Off air for overnight maintenance — programming resumes 3:00 AM ET. On Demand is open 11:30 PM–3:00 AM ET.</div>';
   } else {
-    html += '<div class="player-wrap"><video class="channel" id="channel" autoplay playsinline></video></div>' +
+    html += '<div class="player-wrap"><video class="channel" id="channel" autoplay playsinline preload="auto"></video></div>' +
       '<div class="nowbar"><div><strong id="now-title"></strong><div class="muted" id="now-meta"></div></div>' +
       '<span class="badge rating" id="now-rating"></span></div><p class="muted" id="next-line"></p>';
   }
@@ -151,18 +305,24 @@ function playCurrent() {
   var v = document.getElementById("channel"); if (!v) return;
   var sec = etSec(), st = eventAt(state.sched[state.ch], sec);
   if (st.offAir || !st.event) { render(); return; }
-  var asset = st.event.asset || "";
-  if (/^(https?:)?\/\//i.test(asset) || /five-minute mayor/i.test(asset + st.event.title)) asset = "media/fallback-slate.mp4";
+  var asset = safeAsset(st.event.asset, st.event.title);
   if (state.curAsset !== asset) {
     state.curAsset = asset;
     v.src = BASE + asset;
+    v.onerror = function () { showUnlock(v, "⚠ Could not load — press OK to retry", false); };
     v.addEventListener("loadedmetadata", function seek() {
       v.removeEventListener("loadedmetadata", seek);
-      var off = (st.event.asset_start_s || 0) + st.offset;
-      if (st.event.loop && v.duration) off = st.offset % v.duration;
+      /* Recompute at metadata time so a slow load does not join late/early,
+         and bail to the watchdog if the event rolled over meanwhile. */
+      var now = eventAt(state.sched[state.ch], etSec());
+      if (!now.event || safeAsset(now.event.asset, now.event.title) !== asset) { playCurrent(); return; }
+      var off = (now.event.asset_start_s || 0) + now.offset;
+      if (now.event.loop && v.duration) off = now.offset % v.duration;
       try { v.currentTime = Math.min(off, Math.max(0, (v.duration || off + 1) - 0.25)); } catch (e) {}
-      v.play().catch(function () {});
+      tryPlay(v, true);
     });
+  } else if (v.paused && !state.userPaused && v.readyState >= 2) {
+    tryPlay(v, false); /* watchdog retry, never steals focus */
   }
   var t = document.getElementById("now-title"), m = document.getElementById("now-meta"),
       r = document.getElementById("now-rating"), n = document.getElementById("next-line");
@@ -171,40 +331,88 @@ function playCurrent() {
   if (r) r.textContent = st.event.rating || "";
   if (n) n.textContent = st.next ? "Up next: " + (st.next.title || "") + " at " + fmt(st.next.start_s) + " ET" : "";
 }
-function render() {
-  clearInterval(state.timer); state.curAsset = null;
+
+/* ---------- render / navigation ---------- */
+function render(preserveFocus) {
+  var key = preserveFocus ? focusKey(document.activeElement) : null;
+  clearInterval(state.timer);
+  if (!preserveFocus) { state.curAsset = null; state.userPaused = false; }
   var el = document.getElementById("screen");
   el.innerHTML = state.screen === "live" ? renderLive() : state.screen === "guide" ? renderGuide() :
-    state.screen === "shows" ? renderShows() : state.screen === "od" ? renderOD() : renderHome();
+    state.screen === "shows" ? renderShows() : state.screen === "od" ? renderOD() :
+    state.screen === "odplay" ? renderODPlay() : renderHome();
   document.querySelectorAll(".railbtn").forEach(function (b) {
-    b.classList.toggle("on", b.getAttribute("data-screen") === state.screen);
+    b.classList.toggle("on", b.getAttribute("data-screen") === state.screen ||
+      (state.screen === "odplay" && b.getAttribute("data-screen") === "od"));
   });
   bind();
   if (state.screen === "live") {
-    playCurrent();
+    if (!preserveFocus || !document.getElementById("channel")) playCurrent();
     state.timer = setInterval(playCurrent, 2000); /* watchdog: force bumper/next transitions */
+  } else if (state.screen === "odplay") {
+    if (!preserveFocus) playOD();
+    state.timer = setInterval(function () {
+      if (isOnAir(etSec())) { state.screen = "od"; state.odEp = null; render(); }
+    }, 15000);
   } else {
-    state.timer = setInterval(function () { render(); }, 60000);
+    /* Refresh clock/guide every minute WITHOUT resetting focus or video. */
+    state.timer = setInterval(function () { render(true); }, 60000);
   }
-  var first = el.querySelector("button"); if (first) first.focus();
+  if (!restoreFocus(key)) focusFirst();
 }
-function go(screen, ch) { state.screen = screen; if (ch) state.ch = parseInt(ch, 10); render(); }
+function go(screen, ch) {
+  state.screen = screen;
+  if (ch) state.ch = parseInt(ch, 10);
+  if (screen === "od") { state.odShow = -1; state.odEp = null; }
+  render(false);
+}
 function bind() {
   document.querySelectorAll("[data-go]").forEach(function (b) {
     b.onclick = function () { go(b.getAttribute("data-go"), b.getAttribute("data-ch")); };
   });
+  document.querySelectorAll("[data-show]").forEach(function (b) {
+    b.onclick = function () { state.odShow = parseInt(b.getAttribute("data-show"), 10); render(false); };
+  });
+  document.querySelectorAll("[data-ep]").forEach(function (b) {
+    b.onclick = function () {
+      state.odEp = { ep: parseInt(b.getAttribute("data-ep"), 10), part: 0 };
+      state.screen = "odplay"; render(false);
+    };
+  });
   var pp = document.getElementById("btn-playpause");
   if (pp) pp.onclick = togglePlay;
+  var odp = document.getElementById("btn-odpp");
+  if (odp) odp.onclick = togglePlay;
+  var nx = document.getElementById("btn-odnext");
+  if (nx) nx.onclick = odAdvance;
+  var back = document.getElementById("btn-odback");
+  if (back) back.onclick = function () { state.odShow = -1; render(false); };
+  var eps = document.getElementById("btn-odeps");
+  if (eps) eps.onclick = function () { state.screen = "od"; state.odEp = null; render(false); };
 }
-function togglePlay() { var v = document.getElementById("channel"); if (v) { v.paused ? v.play() : v.pause(); } }
-/* Remote: arrows move focus spatially, Enter selects, Back returns home. */
+function activeVideo() {
+  return document.getElementById("channel") || document.getElementById("odvideo");
+}
+function togglePlay() {
+  var v = activeVideo(); if (!v) return;
+  var overlay = v.parentNode && v.parentNode.querySelector(".playoverlay");
+  if (overlay && overlay.style.display !== "none" && overlay.style.display !== "") { unlockPlay(v); return; }
+  if (v.paused) { state.userPaused = false; tryPlay(v, false); }
+  else { state.userPaused = true; v.pause(); }
+}
+function goBack() {
+  if (state.screen === "odplay") { state.screen = "od"; state.odEp = null; render(false); }
+  else if (state.screen === "od" && state.odShow >= 0) { state.odShow = -1; render(false); }
+  else go("home");
+}
+/* Remote: arrows move focus spatially, Enter selects, Back steps back. */
 document.addEventListener("keydown", function (e) {
   var k = e.keyCode;
-  if (k === 8 || k === 27 || k === 461 || k === 10009) { e.preventDefault(); go("home"); return; }
+  if (k === 8 || k === 27 || k === 461 || k === 10009) { e.preventDefault(); goBack(); return; }
   if (k === 415 || k === 19 || k === 179) { e.preventDefault(); togglePlay(); return; }
   if (k < 37 || k > 40) return;
   e.preventDefault();
-  var items = Array.prototype.slice.call(document.querySelectorAll("button"));
+  var items = focusables();
   var cur = document.activeElement, ci = items.indexOf(cur);
   if (ci < 0) { if (items[0]) items[0].focus(); return; }
   var r = cur.getBoundingClientRect(), best = null, bestScore = 1e18;
@@ -218,12 +426,19 @@ document.addEventListener("keydown", function (e) {
     if (k === 40 && dy > 4) { ok = true; score = dy + Math.abs(dx) * 3; }
     if (ok && score < bestScore) { bestScore = score; best = el; }
   });
-  if (best) best.focus();
+  if (best) {
+    best.focus();
+    if (best.scrollIntoView) { try { best.scrollIntoView({ block: "nearest" }); } catch (err) {} }
+  }
 });
 document.querySelectorAll(".railbtn").forEach(function (b) {
   b.onclick = function () { go(b.getAttribute("data-screen"), b.getAttribute("data-ch")); };
 });
-load().then(render).catch(function (err) {
+/* Exposed for automated tests; harmless on the TV. */
+window.__yowen = { state: state, render: render, go: go, goBack: goBack,
+  eventAt: eventAt, guideNow: guideNow, etSec: etSec, isOnAir: isOnAir,
+  playCurrent: playCurrent, playOD: playOD, odAdvance: odAdvance, tryPlay: tryPlay };
+load().then(function () { render(false); }).catch(function (err) {
   document.getElementById("screen").innerHTML =
     '<div class="err">YOwen TV could not load the live schedule. Check the TV internet connection and reopen the app.<br>' + esc(err && err.message) + '</div>';
 });

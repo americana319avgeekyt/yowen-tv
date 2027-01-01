@@ -1,6 +1,6 @@
 # YOwen TV — Vizio SmartCast
 
-Milestone 001 foundation, version 0.1.0. Hosted HTML5 app that mirrors the
+Milestone 001 foundation, version 0.1.1. Hosted HTML5 app that mirrors the
 YOwen TV website (left rail, info header, pills, two-channel guide grid,
 cards, footer — exact site palette) in a 1920×1080 10-foot TV layout.
 
@@ -31,3 +31,11 @@ bilingual lock image, no Master Control, no analytics/secrets.
   arrow keys / Enter / Back / Play-Pause are handled.
 - Physical Vizio: requires VIZIO developer whitelisting / dev mode or the
   partner program; not yet verified on hardware.
+
+## v0.1.1 fixes
+- Focus no longer resets on the 60-second clock/guide refresh (stable focus
+  identity restored after re-render; rail and card focus survive).
+- Autoplay: unmuted attempt, muted fallback so the picture moves, then a
+  focused "Press OK for sound" overlay; watchdog never fights a user pause.
+- On Demand actually plays: shows -> episodes -> video, multi-part episodes
+  auto-advance, Back steps episodes -> shows -> home; lock window unchanged.
